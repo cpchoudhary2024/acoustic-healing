@@ -1,0 +1,54 @@
+{
+  "name": "acoustic-healing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Calm sound for sleep, focus and rest: field recordings, classical music and steady sound that play smoothly all night.",
+  "engines": {
+    "node": ">=20.9"
+  },
+  "scripts": {
+    "build:worklet": "node scripts/build-worklet.mjs",
+    "dev": "npm run build:worklet && next dev",
+    "build": "npm run build:worklet && npm run validate:data && next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "validate:data": "tsx scripts/validate-data.ts",
+    "check": "npm run lint && npm run typecheck && npm run validate:data && npm run test && npm run qa:audio && npm run build && npm run test:e2e",
+    "soak:dsp": "tsx scripts/audio-analysis/soak-dsp.ts",
+    "qa:audio": "tsx scripts/audio-analysis/render.ts 120 && python3 scripts/independent-qa/analyze.py && python3 scripts/independent-qa/joins.py public/audio/rain-calm-v2.m4a 8 && python3 scripts/independent-qa/joins.py public/audio/stream-slatna-v1.m4a 6",
+    "preview:cf": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
+    "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy"
+  },
+  "dependencies": {
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@opennextjs/cloudflare": "^1.21.2",
+    "@playwright/test": "1.66.1",
+    "@testing-library/jest-dom": "7.0.1",
+    "@testing-library/react": "16.3.3",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "ajv": "8.20.0",
+    "ajv-formats": "3.0.1",
+    "esbuild": "0.28.2",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.5.3",
+    "fake-indexeddb": "6.2.9",
+    "jsdom": "29.1.1",
+    "tsx": "4.23.16",
+    "typescript": "5.9.3",
+    "vitest": "5.1.2",
+    "wrangler": "^4.176.0"
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "version": "0.2.0",
+  "source": "PROJECT_CONSTITUTION.md §5 and PRODUCT_BLUEPRINT.md §Three entry doors. Navigation labels only; no claims.",
+  "conditions": [
+    {
+      "slug": "tinnitus",
+      "label": "Tinnitus",
+      "group": "Hearing",
+      "summary": "How background sound can make ringing in the ears less noticeable.",
+      "protocolIds": [],
+      "wellnessIds": []
+    },
+    {
+      "slug": "sound-sensitivity",
+      "label": "Sound sensitivity (hyperacusis)",
+      "group": "Hearing",
+      "summary": "When everyday sounds feel too loud, and why a slow, guided approach helps.",
+      "protocolIds": [],
+      "wellnessIds": []
+    },
+    {
+      "slug": "sleep-difficulty",
+      "label": "Sleep difficulty",
+      "group": "Sleep",
+      "summary": "What studies found about steady sound and music at bedtime.",
+      "protocolIds": [],
+      "wellnessIds": []
+    },
+    {
+      "slug": "stress-anxiety",
+      "label": "Stress and anxiety symptoms",
+      "group": "Stress",
+      "summary": "How music and nature sound affected stress in studies, and where they didn't.",
+      "protocolIds": [],
+      "wellnessIds": []
+    },
+    {
+      "slug": "pain",
+      "label": "Pain",
+      "group": "Pain",
+      "summary": "Music alongside pain relief, mostly around surgery.",
+      "protocolIds": [],
+      "wellnessIds": []
+    },
+    {
+      "slug": "parkinson-gait",
+      "label": "Parkinson-related walking difficulty",
+      "group": "Movement",
+      "summary": "How a steady beat helps walking practice with a physiotherapist.",
+      "protocolIds": [],
+      "wellnessIds": []
+    },
+    {
+      "slug": "low-mood",
+      "label": "Low mood",
+      "group": "Mood",
+      "summary": "How music therapy differs from listening, and how both can fit in.",
+      "protocolIds": [],
+      "wellnessIds": []
+    },
+    {
+      "slug": "attention",
+      "label": "Attention and focus difficulty",
+      "group": "Focus",
+      "summary": "Background sound while concentrating: who it helped and who it didn't.",
+      "protocolIds": [],
+      "wellnessIds": []
+    },
+    {
+      "slug": "dementia-music",
+      "label": "Dementia (music with caregivers)",
+      "group": "Memory",
+      "summary": "Sharing familiar music with someone living with dementia.",
+      "protocolIds": [],
+      "wellnessIds": []
+    }
+  ],
+  "goals": [
+    {
+      "slug": "settle-down",
+      "label": "Settle down",
+      "group": "Calm",
+      "summary": "Quiet sounds to help you slow down.",
+      "protocolIds": [],
+      "wellnessIds": [
+        "wl-calm-rain",
+        "wl-mountain-stream",
+        "wl-quiet-classical",
+        "wl-ocean-waves",
+        "wl-woodland-birdsong",
+        "wl-rain-forest-leaves",
+        "wl-night-piano",
+        "wl-evening-strings"
+      ]
+    },
+    {
+      "slug": "mask-noise",
+      "label": "Mask distracting noise",
+      "group": "Environment",
+      "summary": "Steady sound that covers noise around you.",
+      "protocolIds": [],
+      "wellnessIds": [
+        "wl-steady-cover",
+        "wl-pink-noise",
+        "wl-brown-noise",
+        "wl-ocean-waves",
+        "wl-wind-trees",
+        "wl-stream-stones"
+      ]
+    },
+    {
+      "slug": "prepare-for-sleep",
+      "label": "Prepare for sleep",
+      "group": "Sleep",
+      "summary": "Soft sounds for winding down at night.",
+      "protocolIds": [],
+      "wellnessIds": [
+        "wl-brown-noise",
+        "wl-mountain-stream",
+        "wl-quiet-classical",
+        "wl-night-insects",
+        "wl-rain-forest-leaves",
+        "wl-fireplace",
+        "wl-waterfall-valley",
+        "wl-rain-roof",
+        "wl-forest-storm",
+        "wl-lake-shore",
+        "wl-deep-forest",
+        "wl-gentle-shore",
+        "wl-night-piano",
+        "wl-evening-strings"
+      ]
+    },
+    {
+      "slug": "focus",
+      "label": "Focus",
+      "group": "Attention",
+      "summary": "Background sound for work or study.",
+      "protocolIds": [],
+      "wellnessIds": []
+    },
+    {
+      "slug": "walking-rhythm",
+      "label": "Walk to a steadier rhythm",
+      "group": "Movement",
+      "summary": "A steady beat for walking practice.",
+      "protocolIds": [],
+      "wellnessIds": []
+    },
+    {
+      "slug": "tinnitus-distress",
+      "label": "Ease tinnitus distress",
+      "group": "Hearing",
+      "summary": "Sounds people use when tinnitus is bothering them.",
+      "protocolIds": [],
+      "wellnessIds": []
+    }
+  ],
+  "modalities": [
+    {
+      "slug": "white-noise",
+      "label": "White noise",
+      "group": "Broadband noise",
+      "summary": "Equal energy across all frequencies. Bright and hissy, like a fan or radio static.",
+      "protocolIds": [],
+      "wellnessIds": [
+        "wl-white-noise"
+      ]
+    },
+    {
+      "slug": "pink-noise",
+      "label": "Pink noise",
+      "group": "Broadband noise",
+      "summary": "Less energy in the high frequencies than white noise, so it sounds softer, like steady rain.",
+      "protocolIds": [],
+      "wellnessIds": [
+        "wl-pink-noise",
+        "wl-steady-cover"
+      ]
+    },
+    {
+      "slug": "brown-noise",
+      "label": "Brown noise",
+      "group": "Broadband noise",
+      "summary": "Most of its energy is in the low frequencies. Deep, like a distant waterfall.",
+      "protocolIds": [],
+      "wellnessIds": [
+        "wl-brown-noise"
+      ]
+    },
+    {
+      "slug": "nature-sound",
+      "label": "Nature sound",
+      "group": "Soundscapes",
+      "summary": "Recorded natural environments such as rain or wind.",
+      "protocolIds": [],
+      "wellnessIds": [
+        "wl-calm-rain",
+        "wl-mountain-stream",
+        "wl-ocean-waves",
+        "wl-woodland-birdsong",
+        "wl-wind-trees",
+        "wl-night-insects",
+        "wl-stream-stones",
+        "wl-rain-forest-leaves"
+      ]
+    },
+    {
+      "slug": "music",
+      "label": "Music-based sessions",
+      "group": "Music",
+      "summary": "Recorded music to listen to. Sessions led by a trained music professional are a different thing.",
+      "protocolIds": [],
+      "wellnessIds": [
+        "wl-quiet-classical",
+        "wl-night-piano",
+        "wl-evening-strings"
+      ]
+    },
+    {
+      "slug": "rhythmic-cueing",
+      "label": "Rhythmic cueing",
+      "group": "Rhythm",
+      "summary": "A steady beat used as a timing cue for movement.",
+      "protocolIds": [],
+      "wellnessIds": []
+    },
+    {
+      "slug": "binaural-beats",
+      "label": "Binaural beats",
+      "group": "Experimental",
+      "summary": "A slightly different tone in each ear, so you need headphones. Research results are mixed.",
+      "protocolIds": [],
+      "wellnessIds": []
+    }
+  ]
+}

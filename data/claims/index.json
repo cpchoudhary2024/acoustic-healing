@@ -1,0 +1,346 @@
+[
+  {
+    "id": "CL-A-MASKING-WELLNESS",
+    "family": "A",
+    "approvedWording": "A steady sound can make changing sounds nearby less noticeable.",
+    "claimType": "wellness",
+    "population": "Adults",
+    "outcome": "Perceived distraction from environmental sound",
+    "evidenceIds": [
+      "EV-A-CAPEZUTI2022",
+      "EV-A-RIEDY2021"
+    ],
+    "limitations": [
+      "Describes acoustic masking, not sleep improvement",
+      "Evidence for sleep benefit is very low certainty"
+    ],
+    "prohibitedWording": [
+      "improves sleep",
+      "treats insomnia",
+      "cures",
+      "clinically proven",
+      "sleep aid"
+    ],
+    "regulatoryRisk": "low",
+    "status": "draft",
+    "lastReviewed": null,
+    "reviewFlags": [
+      "DRAFT",
+      "REQUIRES_REGULATORY_REVIEW",
+      "REQUIRES_ACOUSTIC_REVIEW"
+    ],
+    "reviewerQuestion": "Is masking a psychoacoustic description (no claim record needed) or a wellness claim?"
+  },
+  {
+    "id": "CL-A-SLEEP-NOCLAIM",
+    "family": "A",
+    "approvedWording": "Research has not shown that background noise reliably improves sleep.",
+    "claimType": "wellness",
+    "population": "Adults",
+    "outcome": "Sleep",
+    "evidenceIds": [
+      "EV-A-RIEDY2021",
+      "EV-A-CAPEZUTI2022",
+      "EV-A-DING2025"
+    ],
+    "limitations": [
+      "Mixed findings; some studies suggest noise may disrupt sleep"
+    ],
+    "prohibitedWording": [
+      "helps you sleep",
+      "improves sleep quality",
+      "treats insomnia"
+    ],
+    "regulatoryRisk": "low",
+    "status": "draft",
+    "lastReviewed": null,
+    "reviewFlags": [
+      "DRAFT",
+      "REQUIRES_CLINICAL_REVIEW"
+    ]
+  },
+  {
+    "id": "CL-A-NATURE-RELAX",
+    "family": "A",
+    "approvedWording": "Early research suggests natural sounds may help some people feel more relaxed in the short term.",
+    "claimType": "wellness",
+    "population": "Adults (study populations require full-text check)",
+    "outcome": "Short-term relaxation",
+    "evidenceIds": [
+      "EV-A-FAN2024",
+      "EV-A-ZHU2024"
+    ],
+    "limitations": [
+      "Perceived stress not different from quiet in one meta-analysis",
+      "High heterogeneity",
+      "Recorded nature sound studied; synthesized textures not tested"
+    ],
+    "prohibitedWording": [
+      "reduces anxiety",
+      "treats stress",
+      "lowers blood pressure"
+    ],
+    "regulatoryRisk": "low",
+    "status": "draft",
+    "lastReviewed": null,
+    "reviewFlags": [
+      "DRAFT",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ]
+  },
+  {
+    "id": "CL-B-TINNITUS-DISTRESS",
+    "family": "B",
+    "approvedWording": "Sound therapy, usually as part of care with a hearing professional, may help reduce how bothersome tinnitus feels. It does not cure tinnitus.",
+    "claimType": "symptom-support",
+    "population": "Adults with chronic bothersome tinnitus",
+    "outcome": "Tinnitus-related distress (e.g. THI)",
+    "evidenceIds": [
+      "EV-B-PARK2026",
+      "EV-B-SEREDA2018",
+      "EV-B-CHEN2025",
+      "EV-B-ALBANNAI2026",
+      "EV-B-VADOD2025"
+    ],
+    "limitations": [
+      "No evidence device sound therapy beats placebo",
+      "Benefits are on distress, not loudness",
+      "Clinical sound therapy uses fitted devices and counselling"
+    ],
+    "prohibitedWording": [
+      "cures tinnitus",
+      "stops the ringing",
+      "silences tinnitus",
+      "clinically proven"
+    ],
+    "regulatoryRisk": "high",
+    "status": "draft",
+    "lastReviewed": null,
+    "reviewFlags": [
+      "DRAFT",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ]
+  },
+  {
+    "id": "CL-C-PD-GAIT",
+    "family": "C",
+    "approvedWording": "In supervised walking training, rhythmic sound cues may slightly improve walking speed for some people with Parkinson's disease.",
+    "claimType": "symptom-support",
+    "population": "Ambulatory adults with Parkinson's disease in walking training",
+    "outcome": "Walking speed",
+    "evidenceIds": [
+      "EV-C-NASCIMENTO2024",
+      "EV-C-STONSAOVAPAK2026",
+      "EV-C-YE2022",
+      "EV-C-HARRISON2023"
+    ],
+    "limitations": [
+      "Low-quality evidence",
+      "Wrong cue rates can increase gait variability (fall risk)",
+      "Supervised programs only"
+    ],
+    "prohibitedWording": [
+      "improves Parkinson's",
+      "prevents falls",
+      "treats freezing",
+      "walk better with this app"
+    ],
+    "regulatoryRisk": "high",
+    "status": "draft",
+    "lastReviewed": null,
+    "reviewFlags": [
+      "DRAFT",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW",
+      "REQUIRES_PHYSIOTHERAPY_REVIEW"
+    ]
+  },
+  {
+    "id": "CL-C-STROKE-GAIT",
+    "family": "C",
+    "approvedWording": "In rehabilitation programs after stroke, rhythmic sound cues may help walking measures such as speed.",
+    "claimType": "symptom-support",
+    "population": "Stroke survivors in supervised rehabilitation",
+    "outcome": "Gait velocity, cadence",
+    "evidenceIds": [
+      "EV-C-WANG2022",
+      "EV-C-GONZALEZ2024",
+      "EV-D-MAGEE2017"
+    ],
+    "limitations": [
+      "Low-to-moderate certainty",
+      "Does not transfer to Parkinson's or other populations"
+    ],
+    "prohibitedWording": [
+      "restores walking",
+      "treats stroke"
+    ],
+    "regulatoryRisk": "high",
+    "status": "draft",
+    "lastReviewed": null,
+    "reviewFlags": [
+      "DRAFT",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ]
+  },
+  {
+    "id": "CL-D-PERIOP",
+    "family": "D",
+    "approvedWording": "Listening to music around the time of surgery may reduce anxiety and pain, alongside usual care.",
+    "claimType": "symptom-support",
+    "population": "Adult surgical patients",
+    "outcome": "Perioperative anxiety and pain",
+    "evidenceIds": [
+      "EV-D-HOLE2015",
+      "EV-D-KUHLMANN2018",
+      "EV-D-BRADT2013"
+    ],
+    "limitations": [
+      "High risk of bias from lack of blinding",
+      "Clinical perioperative setting only"
+    ],
+    "prohibitedWording": [
+      "replaces pain medication",
+      "treats anxiety",
+      "reduces chronic pain"
+    ],
+    "regulatoryRisk": "medium",
+    "status": "draft",
+    "lastReviewed": null,
+    "reviewFlags": [
+      "DRAFT",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ]
+  },
+  {
+    "id": "CL-D-DEMENTIA",
+    "family": "D",
+    "approvedWording": "Structured music activities in dementia care may improve mood in the short term. They do not slow dementia.",
+    "claimType": "symptom-support",
+    "population": "People with dementia in care settings",
+    "outcome": "Depressive symptoms, behaviour (end of treatment)",
+    "evidenceIds": [
+      "EV-D-VANDERSTEEN2025"
+    ],
+    "limitations": [
+      "No long-term effects",
+      "Therapist/caregiver structured"
+    ],
+    "prohibitedWording": [
+      "slows dementia",
+      "improves memory",
+      "reverses dementia"
+    ],
+    "regulatoryRisk": "high",
+    "status": "draft",
+    "lastReviewed": null,
+    "reviewFlags": [
+      "DRAFT",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ]
+  },
+  {
+    "id": "CL-E-BINAURAL-EXPERIMENTAL",
+    "family": "E",
+    "approvedWording": "Binaural beats are experimental. Studies are mixed, and they have not been shown to reliably change brain activity.",
+    "claimType": "experimental",
+    "population": "Adults",
+    "outcome": "n/a (disclosure)",
+    "evidenceIds": [
+      "EV-E-INGENDOH2023",
+      "EV-E-GARCIA2018",
+      "EV-E-XIONG2025",
+      "EV-E-SHAMSI2024"
+    ],
+    "limitations": [
+      "Heterogeneous studies",
+      "Entrainment not consistently shown"
+    ],
+    "prohibitedWording": [
+      "brainwave entrainment",
+      "puts your brain into",
+      "alpha state",
+      "theta state",
+      "treats anxiety",
+      "relieves pain"
+    ],
+    "regulatoryRisk": "medium",
+    "status": "draft",
+    "lastReviewed": null,
+    "reviewFlags": [
+      "DRAFT",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ]
+  },
+  {
+    "id": "CL-F-40HZ-RESEARCH",
+    "family": "F",
+    "approvedWording": "40 Hz sound and light stimulation is being studied in Alzheimer's disease. It has not been shown to improve memory or daily functioning, and it is not a treatment.",
+    "claimType": "experimental",
+    "population": "People with AD or MCI (research)",
+    "outcome": "n/a (education only)",
+    "evidenceIds": [
+      "EV-F-ANG2025",
+      "EV-F-WU2025",
+      "EV-F-CHAN2022",
+      "EV-F-DA2024"
+    ],
+    "limitations": [
+      "Conflicting meta-analyses",
+      "Tinnitus risk signal",
+      "Dedicated audiovisual devices, not audio alone"
+    ],
+    "prohibitedWording": [
+      "treats Alzheimer's",
+      "reverses dementia",
+      "clears amyloid",
+      "improves memory"
+    ],
+    "regulatoryRisk": "high",
+    "status": "draft",
+    "lastReviewed": null,
+    "reviewFlags": [
+      "DRAFT",
+      "EDUCATION_ONLY",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ]
+  },
+  {
+    "id": "CL-G-VAT-HARDWARE",
+    "family": "G",
+    "approvedWording": "Vibroacoustic therapy uses special equipment that vibrates against the body. Phones and headphones cannot deliver it, and evidence is early.",
+    "claimType": "experimental",
+    "population": "n/a (education)",
+    "outcome": "n/a",
+    "evidenceIds": [
+      "EV-G-KANTOR2022",
+      "EV-G-TIELL2025",
+      "EV-G-BAE2025"
+    ],
+    "limitations": [
+      "Pilot-level evidence",
+      "Hardware-dependent parameters rarely reported"
+    ],
+    "prohibitedWording": [
+      "vibroacoustic therapy on your phone",
+      "treats pain",
+      "treats Parkinson's"
+    ],
+    "regulatoryRisk": "medium",
+    "status": "draft",
+    "lastReviewed": null,
+    "reviewFlags": [
+      "DRAFT",
+      "EDUCATION_ONLY",
+      "REQUIRES_CLINICAL_REVIEW"
+    ]
+  }
+]

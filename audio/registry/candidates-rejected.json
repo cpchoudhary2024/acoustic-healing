@@ -1,0 +1,121 @@
+[
+  {
+    "file": "Light Rain Distant Thunder July 5th 2016.wav",
+    "url": "https://commons.wikimedia.org/wiki/File:Light_Rain_Distant_Thunder_July_5th_2016.wav",
+    "license": "CC0",
+    "reason": [
+      "clipping",
+      "frequent sudden transients",
+      "abrupt level jump",
+      "short (<5 min): needs layering"
+    ],
+    "metrics": {
+      "durationSec": 110.1,
+      "sourceRate": 48000,
+      "channels": 2,
+      "peakDbfs": 0.99,
+      "startlePerMin": 11.44,
+      "maxJump_1s_db": 12.4,
+      "highestLiveHz": 23997,
+      "stereoCorrelation": 0.072
+    }
+  },
+  {
+    "file": "Urban Street on a Rainy Afternoon.flac",
+    "url": "https://commons.wikimedia.org/wiki/File:Urban_Street_on_a_Rainy_Afternoon.flac",
+    "license": "CC0",
+    "reason": [
+      "mono / no real stereo",
+      "abrupt level jump"
+    ],
+    "metrics": {
+      "durationSec": 1800.0,
+      "sourceRate": 48000,
+      "channels": 2,
+      "peakDbfs": -22.33,
+      "startlePerMin": 0.5,
+      "maxJump_1s_db": 13.3,
+      "highestLiveHz": 24000,
+      "stereoCorrelation": 1.0
+    }
+  },
+  {
+    "file": "433589 jackthemurray stream-river-water-up-close.wav",
+    "url": "https://commons.wikimedia.org/wiki/File:433589_jackthemurray_stream-river-water-up-close.wav",
+    "license": "CC0",
+    "reason": [
+      "frequent sudden transients",
+      "abrupt level jump",
+      "wind/handling rumble (subsonic)",
+      "short (<5 min): needs layering"
+    ],
+    "metrics": {
+      "durationSec": 68.9,
+      "sourceRate": 48000,
+      "channels": 2,
+      "peakDbfs": -25.24,
+      "startlePerMin": 4.35,
+      "maxJump_1s_db": 8.7,
+      "highestLiveHz": 24000,
+      "stereoCorrelation": -0.107
+    }
+  },
+  {
+    "file": "NausetBeach.ogg",
+    "url": "https://commons.wikimedia.org/wiki/File:NausetBeach.ogg",
+    "license": "CC BY-SA 4.0",
+    "reason": [
+      "lossy source (not a master)",
+      "mono / no real stereo",
+      "abrupt level jump"
+    ],
+    "metrics": {
+      "durationSec": 343.5,
+      "sourceRate": 44100,
+      "channels": 1,
+      "peakDbfs": -8.24,
+      "startlePerMin": 0.0,
+      "maxJump_1s_db": 11.5,
+      "highestLiveHz": 15393,
+      "stereoCorrelation": 1.0
+    }
+  },
+  {
+    "file": "Ocean Waves on a Tropical Beach.ogg",
+    "url": "https://commons.wikimedia.org/wiki/File:Ocean_Waves_on_a_Tropical_Beach.ogg",
+    "license": "CC0",
+    "reason": [
+      "clipping",
+      "lossy source (not a master)"
+    ],
+    "metrics": {
+      "durationSec": 384.3,
+      "sourceRate": 44100,
+      "channels": 2,
+      "peakDbfs": 0.12,
+      "startlePerMin": 0.0,
+      "maxJump_1s_db": 5.1,
+      "highestLiveHz": 15867,
+      "stereoCorrelation": 0.761
+    }
+  },
+  {
+    "file": "Early morning Birdsong Leersum.wav",
+    "url": "https://commons.wikimedia.org/wiki/File:Early_morning_Birdsong_Leersum.wav",
+    "license": "CC BY-SA 3.0 nl",
+    "reason": [
+      "frequent sudden transients",
+      "abrupt level jump"
+    ],
+    "metrics": {
+      "durationSec": 406.9,
+      "sourceRate": 44100,
+      "channels": 2,
+      "peakDbfs": -12.78,
+      "startlePerMin": 5.6,
+      "maxJump_1s_db": 17.3,
+      "highestLiveHz": 21302,
+      "stereoCorrelation": 0.14
+    }
+  }
+]

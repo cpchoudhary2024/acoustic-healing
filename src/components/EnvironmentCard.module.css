@@ -1,0 +1,9 @@
+.destination { position: absolute; inset: 0; display: block; color: #fff; text-decoration: none; border-radius: inherit; }
+.destination:hover { color: #fff; }
+.destination:focus-visible { outline-offset: -5px; }
+.preview { position: absolute; z-index: 4; top: 1rem; right: 1rem; display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 48px; padding: .5rem 1rem; border: 1px solid #7d8d8a; border-radius: 2rem; background: #172023; color: #e5ecea; font: inherit; font-size: .8rem; cursor: pointer; }
+.preview:hover, .preview[aria-pressed="true"] { background: #1f3431; border-color: #83c7be; }
+.preview:focus-visible { outline-offset: 3px; }
+:global(html[data-low-stim="true"]) .preview { display: none; }
+@media (prefers-reduced-motion: reduce), (forced-colors: active) { .preview { display: none; } }
+@media (max-width: 540px) { .preview { top: .75rem; right: .75rem; padding-inline: .75rem; } }

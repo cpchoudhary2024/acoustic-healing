@@ -1,0 +1,5 @@
+[
+  { "id": "eng-white-noise", "label": "White noise (engineering test)", "generator": { "type": "noise", "color": "white" }, "description": "Procedurally generated white noise used to test the audio engine. It is not a therapeutic session.", "testDurationsMin": [5, 10, 15, 30, 60], "fadeInSeconds": 4, "fadeOutSeconds": 6, "nominalRmsDbfs": -20, "version": "1.0.0" },
+  { "id": "eng-pink-noise", "label": "Pink noise (engineering test)", "generator": { "type": "noise", "color": "pink" }, "description": "Procedurally generated pink noise used to test the audio engine. It is not a therapeutic session.", "testDurationsMin": [5, 10, 15, 30, 60], "fadeInSeconds": 4, "fadeOutSeconds": 6, "nominalRmsDbfs": -20, "version": "1.0.0" },
+  { "id": "eng-brown-noise", "label": "Brown noise (engineering test)", "generator": { "type": "noise", "color": "brown" }, "description": "Procedurally generated brown noise used to test the audio engine. It is not a therapeutic session.", "testDurationsMin": [5, 10, 15, 30, 60], "fadeInSeconds": 4, "fadeOutSeconds": 6, "nominalRmsDbfs": -20, "version": "1.0.0" }
+]

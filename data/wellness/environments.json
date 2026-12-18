@@ -1,0 +1,1916 @@
+[
+  {
+    "id": "wl-calm-rain",
+    "name": "Calm rain",
+    "purpose": "For relaxation",
+    "description": "A real field recording of steady, calm rainfall, captured in high resolution. It plays as one long, unbroken rain with no repeating loop.",
+    "origin": "licensed-recording",
+    "source": {
+      "kind": "recording",
+      "src": "/audio/rain-calm-v2.m4a",
+      "durationSec": 581.0,
+      "crossfadeSec": 8,
+      "srcOpus": "/audio/rain-calm-v2.webm"
+    },
+    "levelTrimDb": 0,
+    "provenanceId": "PV-rain-calm",
+    "delivery": "either",
+    "durationsMin": [
+      5,
+      10,
+      15,
+      30,
+      45,
+      60,
+      90
+    ],
+    "defaultDurationMin": 10,
+    "continuousAllowed": true,
+    "fadeInSeconds": 6,
+    "fadeOutSeconds": 15,
+    "bright": false,
+    "status": "published",
+    "version": "2.0.0",
+    "category": "rain"
+  },
+  {
+    "id": "wl-mountain-stream",
+    "name": "Mountain stream",
+    "purpose": "For a calmer listening environment",
+    "description": "A real field recording of a small stream flowing over stones, recorded in the Slovenian hills. Natural surges in the water come and go.",
+    "origin": "licensed-recording",
+    "source": {
+      "kind": "recording",
+      "src": "/audio/stream-slatna-v1.m4a",
+      "durationSec": 675.0,
+      "crossfadeSec": 6,
+      "srcOpus": "/audio/stream-slatna-v1.webm"
+    },
+    "levelTrimDb": -3.5,
+    "provenanceId": "PV-stream-slatna",
+    "delivery": "either",
+    "durationsMin": [
+      10,
+      15,
+      30,
+      45,
+      60,
+      90,
+      120
+    ],
+    "defaultDurationMin": 15,
+    "continuousAllowed": true,
+    "fadeInSeconds": 6,
+    "fadeOutSeconds": 15,
+    "bright": false,
+    "status": "published",
+    "version": "1.0.0",
+    "category": "water"
+  },
+  {
+    "id": "wl-quiet-classical",
+    "name": "Quiet classical",
+    "purpose": "For winding down",
+    "description": "A gentle playlist of slow public-domain classical recordings: Satie on guitar, Bach, Haydn, Chopin, Schubert and Mozart. No vocals and no sudden loud passages.",
+    "origin": "music-recording",
+    "source": {
+      "kind": "recording",
+      "src": "/audio/music/satie-gymnopedie-1-laucke-v1.m4a",
+      "srcOpus": "/audio/music/satie-gymnopedie-1-laucke-v1.webm",
+      "durationSec": 171.91,
+      "crossfadeSec": 3,
+      "tracks": [
+        {
+          "src": "/audio/music/satie-gymnopedie-1-laucke-v1.m4a",
+          "srcOpus": "/audio/music/satie-gymnopedie-1-laucke-v1.webm",
+          "durationSec": 171.91
+        },
+        {
+          "src": "/audio/music/satie-gymnopedie-2-laucke-v1.m4a",
+          "srcOpus": "/audio/music/satie-gymnopedie-2-laucke-v1.webm",
+          "durationSec": 147.23
+        },
+        {
+          "src": "/audio/music/bach-goldberg-aria-katz-v1.m4a",
+          "srcOpus": "/audio/music/bach-goldberg-aria-katz-v1.webm",
+          "durationSec": 292.43
+        },
+        {
+          "src": "/audio/music/haydn-lark-adagio-cantabile-v1.m4a",
+          "srcOpus": "/audio/music/haydn-lark-adagio-cantabile-v1.webm",
+          "durationSec": 291.76
+        },
+        {
+          "src": "/audio/music/chopin-nocturne-op55-2-xuanhe-v1.m4a",
+          "srcOpus": "/audio/music/chopin-nocturne-op55-2-xuanhe-v1.webm",
+          "durationSec": 309.94
+        },
+        {
+          "src": "/audio/music/schubert-d664-andante-v1.m4a",
+          "srcOpus": "/audio/music/schubert-d664-andante-v1.webm",
+          "durationSec": 290.84
+        },
+        {
+          "src": "/audio/music/mozart-k465-andante-cantabile-v1.m4a",
+          "srcOpus": "/audio/music/mozart-k465-andante-cantabile-v1.webm",
+          "durationSec": 461.29
+        },
+        {
+          "src": "/audio/music/chopin-nocturne-op72-1-faulkner-v1.m4a",
+          "srcOpus": "/audio/music/chopin-nocturne-op72-1-faulkner-v1.webm",
+          "durationSec": 272.66
+        },
+        {
+          "src": "/audio/music/bach-goldberg-var13-katz-v1.m4a",
+          "srcOpus": "/audio/music/bach-goldberg-var13-katz-v1.webm",
+          "durationSec": 338.84
+        },
+        {
+          "src": "/audio/music2/romance-anonimo-guitar-v1.m4a",
+          "srcOpus": "/audio/music2/romance-anonimo-guitar-v1.webm",
+          "durationSec": 167.16
+        }
+      ]
+    },
+    "levelTrimDb": 0,
+    "provenanceId": "MU-playlist-quiet-classical",
+    "delivery": "either",
+    "durationsMin": [
+      10,
+      15,
+      30,
+      45
+    ],
+    "defaultDurationMin": 30,
+    "continuousAllowed": true,
+    "fadeInSeconds": 4,
+    "fadeOutSeconds": 12,
+    "bright": false,
+    "status": "published",
+    "version": "1.0.0",
+    "category": "music"
+  },
+  {
+    "id": "wl-gentle-rain",
+    "name": "Gentle rain",
+    "purpose": "For relaxation",
+    "description": "A soft, rain-like texture: a steady hush with scattered light droplets that never repeat in a pattern. It is synthesized, not recorded outdoors.",
+    "origin": "synthesized-soundscape",
+    "source": {
+      "kind": "soundscape",
+      "preset": "rain"
+    },
+    "delivery": "either",
+    "durationsMin": [
+      5,
+      10,
+      15,
+      30,
+      45,
+      60
+    ],
+    "defaultDurationMin": 10,
+    "continuousAllowed": false,
+    "fadeInSeconds": 6,
+    "fadeOutSeconds": 12,
+    "bright": false,
+    "status": "draft",
+    "version": "1.0.0",
+    "levelTrimDb": -9.7,
+    "category": "rain"
+  },
+  {
+    "id": "wl-steady-cover",
+    "name": "Steady cover",
+    "purpose": "For reducing distraction from changing environmental sounds",
+    "description": "A smooth, even pink-noise sound with the brightest highs softened. Its steadiness can make changing sounds nearby, like traffic or voices, less noticeable.",
+    "origin": "procedural-noise",
+    "source": {
+      "kind": "noise",
+      "color": "pink",
+      "lowpassHz": 6000
+    },
+    "delivery": "either",
+    "durationsMin": [
+      15,
+      30,
+      60,
+      90,
+      120
+    ],
+    "defaultDurationMin": 30,
+    "continuousAllowed": true,
+    "fadeInSeconds": 8,
+    "fadeOutSeconds": 20,
+    "bright": false,
+    "status": "published",
+    "version": "1.0.0",
+    "levelTrimDb": -6.0,
+    "category": "noise"
+  },
+  {
+    "id": "wl-soft-surf",
+    "name": "Soft surf",
+    "purpose": "For a calmer listening environment",
+    "description": "Slow, irregular swells like distant surf over a low, even background. Each swell differs in timing and height. It is synthesized, not recorded at the sea.",
+    "origin": "synthesized-soundscape",
+    "source": {
+      "kind": "soundscape",
+      "preset": "surf"
+    },
+    "delivery": "either",
+    "durationsMin": [
+      10,
+      15,
+      30,
+      45,
+      60,
+      90
+    ],
+    "defaultDurationMin": 15,
+    "continuousAllowed": true,
+    "fadeInSeconds": 8,
+    "fadeOutSeconds": 20,
+    "bright": false,
+    "status": "draft",
+    "version": "1.0.0",
+    "levelTrimDb": -6.6,
+    "category": "ocean"
+  },
+  {
+    "id": "wl-white-noise",
+    "name": "White noise",
+    "purpose": "For creating a steadier sound environment",
+    "description": "Even energy across all pitches. It sounds bright and hissy, like steady air from a vent. Some people find it sharp, so start quietly.",
+    "origin": "procedural-noise",
+    "source": {
+      "kind": "noise",
+      "color": "white"
+    },
+    "delivery": "either",
+    "durationsMin": [
+      15,
+      30,
+      60,
+      90,
+      120
+    ],
+    "defaultDurationMin": 30,
+    "continuousAllowed": true,
+    "fadeInSeconds": 8,
+    "fadeOutSeconds": 20,
+    "bright": true,
+    "status": "published",
+    "version": "1.0.0",
+    "levelTrimDb": -10.0,
+    "category": "noise"
+  },
+  {
+    "id": "wl-pink-noise",
+    "name": "Pink noise",
+    "purpose": "For creating a steadier sound environment",
+    "description": "Equal energy in every octave, so it sounds softer and fuller than white noise, like steady rainfall.",
+    "origin": "procedural-noise",
+    "source": {
+      "kind": "noise",
+      "color": "pink"
+    },
+    "delivery": "either",
+    "durationsMin": [
+      15,
+      30,
+      60,
+      90,
+      120
+    ],
+    "defaultDurationMin": 30,
+    "continuousAllowed": true,
+    "fadeInSeconds": 8,
+    "fadeOutSeconds": 20,
+    "bright": false,
+    "status": "published",
+    "version": "1.0.0",
+    "levelTrimDb": -7.9,
+    "category": "noise"
+  },
+  {
+    "id": "wl-brown-noise",
+    "name": "Brown noise",
+    "purpose": "For winding down",
+    "description": "Energy weighted toward low pitches, so it sounds deep and rumbling, like a distant waterfall.",
+    "origin": "procedural-noise",
+    "source": {
+      "kind": "noise",
+      "color": "brown"
+    },
+    "delivery": "either",
+    "durationsMin": [
+      15,
+      30,
+      60,
+      90,
+      120
+    ],
+    "defaultDurationMin": 30,
+    "continuousAllowed": true,
+    "fadeInSeconds": 8,
+    "fadeOutSeconds": 20,
+    "bright": false,
+    "status": "published",
+    "version": "1.0.0",
+    "levelTrimDb": -3.9,
+    "category": "noise"
+  },
+  {
+    "id": "wl-ocean-waves",
+    "name": "Ocean waves",
+    "purpose": "For a calmer listening environment",
+    "description": "A real recording of waves rolling onto a beach in Cornwall, England. The swells rise and fall at their own natural pace.",
+    "origin": "licensed-recording",
+    "source": {
+      "kind": "recording",
+      "src": "/audio/freesound/ocean-gylly-gentle-v1.m4a",
+      "srcOpus": "/audio/freesound/ocean-gylly-gentle-v1.webm",
+      "durationSec": 932.0,
+      "crossfadeSec": 8
+    },
+    "levelTrimDb": 0,
+    "provenanceId": "FS-ocean-gylly-gentle",
+    "delivery": "either",
+    "durationsMin": [
+      10,
+      15,
+      30,
+      45,
+      60,
+      90,
+      120
+    ],
+    "defaultDurationMin": 15,
+    "continuousAllowed": true,
+    "fadeInSeconds": 6,
+    "fadeOutSeconds": 15,
+    "bright": false,
+    "category": "ocean",
+    "status": "published",
+    "version": "1.0.0"
+  },
+  {
+    "id": "wl-woodland-birdsong",
+    "name": "Woodland birdsong",
+    "purpose": "For relaxation",
+    "description": "A real recording of a quiet woodland in Edinburgh, Scotland, with distant birds singing among the trees. Chosen because no bird calls close by.",
+    "origin": "licensed-recording",
+    "source": {
+      "kind": "recording",
+      "src": "/audio/freesound/birds-duddingston-woodland-v1.m4a",
+      "srcOpus": "/audio/freesound/birds-duddingston-woodland-v1.webm",
+      "durationSec": 370.0,
+      "crossfadeSec": 8
+    },
+    "levelTrimDb": 0,
+    "provenanceId": "FS-birds-duddingston-woodland",
+    "delivery": "either",
+    "durationsMin": [
+      10,
+      15,
+      30,
+      45,
+      60,
+      90,
+      120
+    ],
+    "defaultDurationMin": 15,
+    "continuousAllowed": true,
+    "fadeInSeconds": 6,
+    "fadeOutSeconds": 15,
+    "bright": false,
+    "category": "forest",
+    "status": "published",
+    "version": "1.0.0"
+  },
+  {
+    "id": "wl-wind-trees",
+    "name": "Wind in the trees",
+    "purpose": "For a calmer listening environment",
+    "description": "A real recording of a steady breeze moving through trees on a plateau in southern France. It is soft and even, with no gusts.",
+    "origin": "licensed-recording",
+    "source": {
+      "kind": "recording",
+      "src": "/audio/freesound/wind-larzac-tree-v1.m4a",
+      "srcOpus": "/audio/freesound/wind-larzac-tree-v1.webm",
+      "durationSec": 382.0,
+      "crossfadeSec": 8
+    },
+    "levelTrimDb": 0,
+    "provenanceId": "FS-wind-larzac-tree",
+    "delivery": "either",
+    "durationsMin": [
+      10,
+      15,
+      30,
+      45,
+      60,
+      90,
+      120
+    ],
+    "defaultDurationMin": 15,
+    "continuousAllowed": true,
+    "fadeInSeconds": 6,
+    "fadeOutSeconds": 15,
+    "bright": false,
+    "category": "wind",
+    "status": "published",
+    "version": "1.0.0"
+  },
+  {
+    "id": "wl-wind-chimes",
+    "name": "Wind chimes",
+    "purpose": "For a calmer listening environment",
+    "description": "Six tuned chimes in a soft breeze. Notes arrive in small clusters when the wind picks up, then settle back to the air. An original recording made for this site.",
+    "origin": "synthesized-soundscape",
+    "source": {
+      "kind": "recording",
+      "src": "/audio/chimes/wind-chimes-v1.m4a",
+      "srcOpus": "/audio/chimes/wind-chimes-v1.webm",
+      "durationSec": 600,
+      "crossfadeSec": 8
+    },
+    "levelTrimDb": 0,
+    "provenanceId": "PV-original-wind-chimes",
+    "delivery": "either",
+    "durationsMin": [
+      10,
+      15,
+      30,
+      45,
+      60,
+      90,
+      120
+    ],
+    "defaultDurationMin": 15,
+    "continuousAllowed": true,
+    "fadeInSeconds": 6,
+    "fadeOutSeconds": 15,
+    "bright": false,
+    "category": "wind",
+    "status": "published",
+    "version": "1.0.0"
+  },
+  {
+    "id": "wl-night-insects",
+    "name": "Forest at night",
+    "purpose": "For winding down",
+    "description": "A real night-time recording from a forest in Mexico, filled with crickets and cicadas. The high insect chorus is steady, so keep the volume low.",
+    "origin": "licensed-recording",
+    "source": {
+      "kind": "recording",
+      "src": "/audio/freesound/night-insects-siankaan-v1.m4a",
+      "srcOpus": "/audio/freesound/night-insects-siankaan-v1.webm",
+      "durationSec": 294.0,
+      "crossfadeSec": 8
+    },
+    "levelTrimDb": 0,
+    "provenanceId": "FS-night-insects-siankaan",
+    "delivery": "either",
+    "durationsMin": [
+      10,
+      15,
+      30,
+      45,
+      60,
+      90,
+      120
+    ],
+    "defaultDurationMin": 15,
+    "continuousAllowed": true,
+    "fadeInSeconds": 6,
+    "fadeOutSeconds": 15,
+    "bright": true,
+    "category": "night",
+    "status": "published",
+    "version": "1.0.0"
+  },
+  {
+    "id": "wl-stream-stones",
+    "name": "Stream over stones",
+    "purpose": "For creating a steadier sound environment",
+    "description": "A real recording of a shallow stream running over stones. It is fuller and more steady than the mountain stream.",
+    "origin": "licensed-recording",
+    "source": {
+      "kind": "recording",
+      "src": "/audio/freesound/stream-stones-field-v1.m4a",
+      "srcOpus": "/audio/freesound/stream-stones-field-v1.webm",
+      "durationSec": 827.0,
+      "crossfadeSec": 8
+    },
+    "levelTrimDb": 0,
+    "provenanceId": "FS-stream-stones-field",
+    "delivery": "either",
+    "durationsMin": [
+      10,
+      15,
+      30,
+      45,
+      60,
+      90,
+      120
+    ],
+    "defaultDurationMin": 15,
+    "continuousAllowed": true,
+    "fadeInSeconds": 6,
+    "fadeOutSeconds": 15,
+    "bright": false,
+    "category": "water",
+    "status": "published",
+    "version": "1.0.0"
+  },
+  {
+    "id": "wl-rain-forest-leaves",
+    "name": "Rain on forest leaves",
+    "purpose": "For relaxation",
+    "description": "A real recording of cold December rain falling on leaves in a forest in the American Midwest. It is lighter and closer than Calm rain.",
+    "origin": "licensed-recording",
+    "source": {
+      "kind": "recording",
+      "src": "/audio/freesound/rain-cold-forest-leaves-v1.m4a",
+      "srcOpus": "/audio/freesound/rain-cold-forest-leaves-v1.webm",
+      "durationSec": 583.0,
+      "crossfadeSec": 8
+    },
+    "levelTrimDb": 0,
+    "provenanceId": "FS-rain-cold-forest-leaves",
+    "delivery": "either",
+    "durationsMin": [
+      10,
+      15,
+      30,
+      45,
+      60,
+      90,
+      120
+    ],
+    "defaultDurationMin": 15,
+    "continuousAllowed": true,
+    "fadeInSeconds": 6,
+    "fadeOutSeconds": 15,
+    "bright": false,
+    "category": "rain",
+    "status": "published",
+    "version": "1.0.0"
+  },
+  {
+    "id": "wl-fireplace",
+    "name": "Fireplace",
+    "purpose": "For relaxation",
+    "description": "A real recording of a fire burning, with warm crackles and a quiet background.",
+    "origin": "licensed-recording",
+    "source": {
+      "kind": "recording",
+      "src": "/audio/nature2/fireplace-crackle-v1.m4a",
+      "srcOpus": "/audio/nature2/fireplace-crackle-v1.webm",
+      "durationSec": 319.0,
+      "crossfadeSec": 8
+    },
+    "levelTrimDb": 0,
+    "provenanceId": "FS-fireplace-crackle",
+    "delivery": "either",
+    "durationsMin": [
+      10,
+      15,
+      30,
+      45,
+      60,
+      90,
+      120
+    ],
+    "defaultDurationMin": 15,
+    "continuousAllowed": true,
+    "fadeInSeconds": 6,
+    "fadeOutSeconds": 15,
+    "bright": false,
+    "category": "fire",
+    "status": "published",
+    "version": "1.0.0"
+  },
+  {
+    "id": "wl-waterfall-valley",
+    "name": "Waterfall valley",
+    "purpose": "For relaxation",
+    "description": "A real recording of flowing water, with natural movement and a steady background.",
+    "origin": "licensed-recording",
+    "source": {
+      "kind": "recording",
+      "src": "/audio/nature2/waterfall-distant-v1.m4a",
+      "srcOpus": "/audio/nature2/waterfall-distant-v1.webm",
+      "durationSec": 350.29,
+      "crossfadeSec": 8
+    },
+    "levelTrimDb": 0,
+    "provenanceId": "FS-waterfall-distant",
+    "delivery": "either",
+    "durationsMin": [
+      10,
+      15,
+      30,
+      45,
+      60,
+      90,
+      120
+    ],
+    "defaultDurationMin": 15,
+    "continuousAllowed": true,
+    "fadeInSeconds": 6,
+    "fadeOutSeconds": 15,
+    "bright": false,
+    "category": "water",
+    "status": "published",
+    "version": "1.0.0"
+  },
+  {
+    "id": "wl-rain-roof",
+    "name": "Rain outside",
+    "purpose": "For relaxation",
+    "description": "A real recording of rainfall, with a spacious, changing natural texture.",
+    "origin": "licensed-recording",
+    "source": {
+      "kind": "recording",
+      "src": "/audio/nature2/heavy-rain-roof-v1.m4a",
+      "srcOpus": "/audio/nature2/heavy-rain-roof-v1.webm",
+      "durationSec": 465.0,
+      "crossfadeSec": 8
+    },
+    "levelTrimDb": 0,
+    "provenanceId": "FS-heavy-rain-roof",
+    "delivery": "either",
+    "durationsMin": [
+      10,
+      15,
+      30,
+      45,
+      60,
+      90,
+      120
+    ],
+    "defaultDurationMin": 15,
+    "continuousAllowed": true,
+    "fadeInSeconds": 6,
+    "fadeOutSeconds": 15,
+    "bright": false,
+    "category": "rain",
+    "status": "published",
+    "version": "1.0.0"
+  },
+  {
+    "id": "wl-forest-storm",
+    "name": "Deep forest storm",
+    "purpose": "For relaxation",
+    "description": "A real recording of rainfall, with a spacious, changing natural texture.",
+    "origin": "licensed-recording",
+    "source": {
+      "kind": "recording",
+      "src": "/audio/nature2/distant-thunder-rain-v1.m4a",
+      "srcOpus": "/audio/nature2/distant-thunder-rain-v1.webm",
+      "durationSec": 414.0,
+      "crossfadeSec": 8
+    },
+    "levelTrimDb": 0,
+    "provenanceId": "FS-distant-thunder-rain",
+    "delivery": "either",
+    "durationsMin": [
+      10,
+      15,
+      30,
+      45,
+      60,
+      90,
+      120
+    ],
+    "defaultDurationMin": 15,
+    "continuousAllowed": true,
+    "fadeInSeconds": 6,
+    "fadeOutSeconds": 15,
+    "bright": false,
+    "category": "rain",
+    "status": "published",
+    "version": "1.0.0"
+  },
+  {
+    "id": "wl-lake-shore",
+    "name": "Quiet lake shore",
+    "purpose": "For relaxation",
+    "description": "A real recording of flowing water, with natural movement and a steady background.",
+    "origin": "licensed-recording",
+    "source": {
+      "kind": "recording",
+      "src": "/audio/nature2/lake-shore-v1.m4a",
+      "srcOpus": "/audio/nature2/lake-shore-v1.webm",
+      "durationSec": 515.0,
+      "crossfadeSec": 8
+    },
+    "levelTrimDb": 0,
+    "provenanceId": "FS-lake-shore",
+    "delivery": "either",
+    "durationsMin": [
+      10,
+      15,
+      30,
+      45,
+      60,
+      90,
+      120
+    ],
+    "defaultDurationMin": 15,
+    "continuousAllowed": true,
+    "fadeInSeconds": 6,
+    "fadeOutSeconds": 15,
+    "bright": false,
+    "category": "water",
+    "status": "published",
+    "version": "1.0.0"
+  },
+  {
+    "id": "wl-ocean-dusk",
+    "name": "Ocean shore at dusk",
+    "purpose": "For a calmer listening environment",
+    "description": "A real recording of rolling ocean surf paired with a quiet shore at golden hour.",
+    "origin": "licensed-recording",
+    "source": {
+      "kind": "recording",
+      "src": "/audio/freesound/ocean-gylly-gentle-v1.m4a",
+      "srcOpus": "/audio/freesound/ocean-gylly-gentle-v1.webm",
+      "durationSec": 932.0,
+      "crossfadeSec": 8
+    },
+    "levelTrimDb": 0,
+    "provenanceId": "FS-ocean-gylly-gentle",
+    "delivery": "either",
+    "durationsMin": [
+      10,
+      15,
+      30,
+      45,
+      60,
+      90,
+      120
+    ],
+    "defaultDurationMin": 15,
+    "continuousAllowed": true,
+    "fadeInSeconds": 6,
+    "fadeOutSeconds": 15,
+    "bright": false,
+    "category": "ocean",
+    "status": "published",
+    "version": "1.0.0"
+  },
+  {
+    "id": "wl-underwater-calm",
+    "name": "Underwater calm",
+    "purpose": "For a calmer listening environment",
+    "description": "Soft, low-frequency generated sound accompanies real underwater light. The sound is synthesized, rather than a hydrophone recording.",
+    "origin": "procedural-noise",
+    "source": {
+      "kind": "noise",
+      "color": "brown",
+      "lowpassHz": 1000
+    },
+    "levelTrimDb": 0,
+    "delivery": "either",
+    "durationsMin": [
+      10,
+      15,
+      30,
+      45,
+      60,
+      90,
+      120
+    ],
+    "defaultDurationMin": 15,
+    "continuousAllowed": true,
+    "fadeInSeconds": 6,
+    "fadeOutSeconds": 15,
+    "bright": false,
+    "category": "water",
+    "status": "published",
+    "version": "1.0.0"
+  },
+  {
+    "id": "wl-fireside-rain",
+    "name": "Fireside, while it rains",
+    "purpose": "For relaxation",
+    "description": "A softly crackling fire beside the steady patter of rain. Shape the balance of both real recordings.",
+    "origin": "licensed-recording",
+    "source": {
+      "kind": "blend",
+      "layers": [
+        {
+          "id": "fireplace",
+          "label": "Fire crackles",
+          "source": {
+            "kind": "recording",
+            "src": "/audio/nature2/fireplace-crackle-v1.m4a",
+            "srcOpus": "/audio/nature2/fireplace-crackle-v1.webm",
+            "durationSec": 319.0,
+            "crossfadeSec": 8
+          },
+          "gain": 0.65,
+          "provenanceId": "FS-fireplace-crackle"
+        },
+        {
+          "id": "rain-roof",
+          "label": "Rain outside",
+          "source": {
+            "kind": "recording",
+            "src": "/audio/nature2/heavy-rain-roof-v1.m4a",
+            "srcOpus": "/audio/nature2/heavy-rain-roof-v1.webm",
+            "durationSec": 465.0,
+            "crossfadeSec": 8
+          },
+          "gain": 0.25,
+          "provenanceId": "FS-heavy-rain-roof"
+        }
+      ]
+    },
+    "levelTrimDb": 0,
+    "provenanceId": "FS-fireplace-crackle",
+    "delivery": "either",
+    "durationsMin": [
+      10,
+      15,
+      30,
+      45,
+      60,
+      90,
+      120
+    ],
+    "defaultDurationMin": 15,
+    "continuousAllowed": true,
+    "fadeInSeconds": 6,
+    "fadeOutSeconds": 15,
+    "bright": false,
+    "category": "fire",
+    "status": "published",
+    "version": "1.0.0"
+  },
+  {
+    "id": "wl-moonlit-meadow",
+    "name": "Moonlit meadow",
+    "purpose": "For winding down",
+    "description": "Tuned wind chimes over a soft breeze in the trees and a distant night chorus. Shape the balance of all three layers.",
+    "origin": "licensed-recording",
+    "source": {
+      "kind": "blend",
+      "layers": [
+        {
+          "id": "chimes",
+          "label": "Wind chimes",
+          "source": {
+            "kind": "recording",
+            "src": "/audio/chimes/wind-chimes-v1.m4a",
+            "srcOpus": "/audio/chimes/wind-chimes-v1.webm",
+            "durationSec": 600,
+            "crossfadeSec": 8
+          },
+          "gain": 0.55,
+          "provenanceId": "PV-original-wind-chimes"
+        },
+        {
+          "id": "breeze",
+          "label": "Breeze in the trees",
+          "source": {
+            "kind": "recording",
+            "src": "/audio/freesound/wind-larzac-tree-v1.m4a",
+            "srcOpus": "/audio/freesound/wind-larzac-tree-v1.webm",
+            "durationSec": 382.0,
+            "crossfadeSec": 8
+          },
+          "gain": 0.3,
+          "provenanceId": "FS-wind-larzac-tree"
+        },
+        {
+          "id": "night",
+          "label": "Night chorus",
+          "source": {
+            "kind": "recording",
+            "src": "/audio/freesound/night-insects-siankaan-v1.m4a",
+            "srcOpus": "/audio/freesound/night-insects-siankaan-v1.webm",
+            "durationSec": 294.0,
+            "crossfadeSec": 8
+          },
+          "gain": 0.12,
+          "provenanceId": "FS-night-insects-siankaan"
+        }
+      ]
+    },
+    "levelTrimDb": 0,
+    "provenanceId": "PV-original-wind-chimes",
+    "delivery": "either",
+    "durationsMin": [
+      10,
+      15,
+      30,
+      45,
+      60,
+      90,
+      120
+    ],
+    "defaultDurationMin": 30,
+    "continuousAllowed": true,
+    "fadeInSeconds": 6,
+    "fadeOutSeconds": 15,
+    "bright": false,
+    "category": "night",
+    "status": "published",
+    "version": "1.0.0"
+  },
+  {
+    "id": "wl-forest-stream-birds",
+    "name": "A stream through the woods",
+    "purpose": "For a calmer listening environment",
+    "description": "Flowing mountain water with woodland birdsong. Two real recordings, gently blended and independently adjustable.",
+    "origin": "licensed-recording",
+    "source": {
+      "kind": "blend",
+      "layers": [
+        {
+          "id": "mountain-stream",
+          "label": "Flowing stream",
+          "source": {
+            "kind": "recording",
+            "src": "/audio/stream-slatna-v1.m4a",
+            "durationSec": 675.0,
+            "crossfadeSec": 6,
+            "srcOpus": "/audio/stream-slatna-v1.webm"
+          },
+          "gain": 0.65,
+          "provenanceId": "PV-stream-slatna"
+        },
+        {
+          "id": "woodland-birdsong",
+          "label": "Woodland birds",
+          "source": {
+            "kind": "recording",
+            "src": "/audio/freesound/birds-duddingston-woodland-v1.m4a",
+            "srcOpus": "/audio/freesound/birds-duddingston-woodland-v1.webm",
+            "durationSec": 370.0,
+            "crossfadeSec": 8
+          },
+          "gain": 0.25,
+          "provenanceId": "FS-birds-duddingston-woodland"
+        }
+      ]
+    },
+    "levelTrimDb": 0,
+    "provenanceId": "PV-stream-slatna",
+    "delivery": "either",
+    "durationsMin": [
+      10,
+      15,
+      30,
+      45,
+      60,
+      90,
+      120
+    ],
+    "defaultDurationMin": 15,
+    "continuousAllowed": true,
+    "fadeInSeconds": 6,
+    "fadeOutSeconds": 15,
+    "bright": false,
+    "status": "published",
+    "version": "1.0.0",
+    "category": "water"
+  },
+  {
+    "id": "wl-canopy-breeze",
+    "name": "Beneath the green canopy",
+    "purpose": "For a calmer listening environment",
+    "description": "Rustling leaves and unhurried woodland birdsong, layered from real recordings.",
+    "origin": "licensed-recording",
+    "source": {
+      "kind": "blend",
+      "layers": [
+        {
+          "id": "wind-trees",
+          "label": "Wind in trees",
+          "source": {
+            "kind": "recording",
+            "src": "/audio/freesound/wind-larzac-tree-v1.m4a",
+            "srcOpus": "/audio/freesound/wind-larzac-tree-v1.webm",
+            "durationSec": 382.0,
+            "crossfadeSec": 8
+          },
+          "gain": 0.65,
+          "provenanceId": "FS-wind-larzac-tree"
+        },
+        {
+          "id": "woodland-birdsong",
+          "label": "Birdsong",
+          "source": {
+            "kind": "recording",
+            "src": "/audio/freesound/birds-duddingston-woodland-v1.m4a",
+            "srcOpus": "/audio/freesound/birds-duddingston-woodland-v1.webm",
+            "durationSec": 370.0,
+            "crossfadeSec": 8
+          },
+          "gain": 0.25,
+          "provenanceId": "FS-birds-duddingston-woodland"
+        }
+      ]
+    },
+    "levelTrimDb": 0,
+    "provenanceId": "FS-wind-larzac-tree",
+    "delivery": "either",
+    "durationsMin": [
+      10,
+      15,
+      30,
+      45,
+      60,
+      90,
+      120
+    ],
+    "defaultDurationMin": 15,
+    "continuousAllowed": true,
+    "fadeInSeconds": 6,
+    "fadeOutSeconds": 15,
+    "bright": false,
+    "category": "forest",
+    "status": "published",
+    "version": "1.0.0"
+  },
+  {
+    "id": "wl-rainwater-retreat",
+    "name": "Rainwater retreat",
+    "purpose": "For relaxation",
+    "description": "Rainfall on leaves with water flowing over stones. Adjust each real recording to make the setting your own.",
+    "origin": "licensed-recording",
+    "source": {
+      "kind": "blend",
+      "layers": [
+        {
+          "id": "rain-forest-leaves",
+          "label": "Rain on leaves",
+          "source": {
+            "kind": "recording",
+            "src": "/audio/freesound/rain-cold-forest-leaves-v1.m4a",
+            "srcOpus": "/audio/freesound/rain-cold-forest-leaves-v1.webm",
+            "durationSec": 583.0,
+            "crossfadeSec": 8
+          },
+          "gain": 0.65,
+          "provenanceId": "FS-rain-cold-forest-leaves"
+        },
+        {
+          "id": "stream-stones",
+          "label": "Water over stones",
+          "source": {
+            "kind": "recording",
+            "src": "/audio/freesound/stream-stones-field-v1.m4a",
+            "srcOpus": "/audio/freesound/stream-stones-field-v1.webm",
+            "durationSec": 827.0,
+            "crossfadeSec": 8
+          },
+          "gain": 0.25,
+          "provenanceId": "FS-stream-stones-field"
+        }
+      ]
+    },
+    "levelTrimDb": 0,
+    "provenanceId": "FS-rain-cold-forest-leaves",
+    "delivery": "either",
+    "durationsMin": [
+      10,
+      15,
+      30,
+      45,
+      60,
+      90,
+      120
+    ],
+    "defaultDurationMin": 15,
+    "continuousAllowed": true,
+    "fadeInSeconds": 6,
+    "fadeOutSeconds": 15,
+    "bright": false,
+    "category": "rain",
+    "status": "published",
+    "version": "1.0.0"
+  },
+  {
+    "id": "wl-lake-at-night",
+    "name": "A lakeside evening",
+    "purpose": "For relaxation",
+    "description": "Small shoreline waves and a soft night-insect chorus, blended from two real recordings.",
+    "origin": "licensed-recording",
+    "source": {
+      "kind": "blend",
+      "layers": [
+        {
+          "id": "lake-shore",
+          "label": "Lake water",
+          "source": {
+            "kind": "recording",
+            "src": "/audio/nature2/lake-shore-v1.m4a",
+            "srcOpus": "/audio/nature2/lake-shore-v1.webm",
+            "durationSec": 515.0,
+            "crossfadeSec": 8
+          },
+          "gain": 0.65,
+          "provenanceId": "FS-lake-shore"
+        },
+        {
+          "id": "night-insects",
+          "label": "Night insects",
+          "source": {
+            "kind": "recording",
+            "src": "/audio/freesound/night-insects-siankaan-v1.m4a",
+            "srcOpus": "/audio/freesound/night-insects-siankaan-v1.webm",
+            "durationSec": 294.0,
+            "crossfadeSec": 8
+          },
+          "gain": 0.25,
+          "provenanceId": "FS-night-insects-siankaan"
+        }
+      ]
+    },
+    "levelTrimDb": 0,
+    "provenanceId": "FS-lake-shore",
+    "delivery": "either",
+    "durationsMin": [
+      10,
+      15,
+      30,
+      45,
+      60,
+      90,
+      120
+    ],
+    "defaultDurationMin": 15,
+    "continuousAllowed": true,
+    "fadeInSeconds": 6,
+    "fadeOutSeconds": 15,
+    "bright": false,
+    "category": "night",
+    "status": "published",
+    "version": "1.0.0"
+  },
+  {
+    "id": "wl-original-velvet-horizon",
+    "name": "Velvet horizon",
+    "purpose": "For relaxation",
+    "description": "Warm piano over slow, open chords, like the last light on the water. An original composition.",
+    "origin": "music-recording",
+    "source": {
+      "kind": "recording",
+      "src": "/audio/originals/velvet-horizon-v2.m4a",
+      "srcOpus": "/audio/originals/velvet-horizon-v2.webm",
+      "durationSec": 600,
+      "crossfadeSec": 8
+    },
+    "levelTrimDb": 0,
+    "provenanceId": "PV-original-velvet-horizon",
+    "delivery": "either",
+    "durationsMin": [
+      5,
+      10,
+      15,
+      20,
+      30
+    ],
+    "defaultDurationMin": 10,
+    "continuousAllowed": false,
+    "fadeInSeconds": 8,
+    "fadeOutSeconds": 15,
+    "bright": false,
+    "category": "music",
+    "status": "published",
+    "version": "2.0.0"
+  },
+  {
+    "id": "wl-original-quiet-piano",
+    "name": "Quiet piano",
+    "purpose": "For relaxation",
+    "description": "A simple piano melody in a slow three, with plenty of space between phrases. An original composition.",
+    "origin": "music-recording",
+    "source": {
+      "kind": "recording",
+      "src": "/audio/originals/quiet-piano-v2.m4a",
+      "srcOpus": "/audio/originals/quiet-piano-v2.webm",
+      "durationSec": 600,
+      "crossfadeSec": 8
+    },
+    "levelTrimDb": 0,
+    "provenanceId": "PV-original-quiet-piano",
+    "delivery": "either",
+    "durationsMin": [
+      5,
+      10,
+      15,
+      20,
+      30
+    ],
+    "defaultDurationMin": 10,
+    "continuousAllowed": false,
+    "fadeInSeconds": 8,
+    "fadeOutSeconds": 15,
+    "bright": false,
+    "category": "music",
+    "status": "published",
+    "version": "2.0.0"
+  },
+  {
+    "id": "wl-original-floating-garden",
+    "name": "Floating garden",
+    "purpose": "For relaxation",
+    "description": "Bright, airy harmony and a light music-box melody that drifts and returns. An original composition.",
+    "origin": "music-recording",
+    "source": {
+      "kind": "recording",
+      "src": "/audio/originals/floating-garden-v2.m4a",
+      "srcOpus": "/audio/originals/floating-garden-v2.webm",
+      "durationSec": 600,
+      "crossfadeSec": 8
+    },
+    "levelTrimDb": 0,
+    "provenanceId": "PV-original-floating-garden",
+    "delivery": "either",
+    "durationsMin": [
+      5,
+      10,
+      15,
+      20,
+      30
+    ],
+    "defaultDurationMin": 10,
+    "continuousAllowed": false,
+    "fadeInSeconds": 8,
+    "fadeOutSeconds": 15,
+    "bright": false,
+    "category": "music",
+    "status": "published",
+    "version": "2.0.0"
+  },
+  {
+    "id": "wl-original-soft-amber",
+    "name": "Soft amber",
+    "purpose": "For relaxation",
+    "description": "Low, dark warmth: a cello line over deep sustained chords. An original composition.",
+    "origin": "music-recording",
+    "source": {
+      "kind": "recording",
+      "src": "/audio/originals/soft-amber-v2.m4a",
+      "srcOpus": "/audio/originals/soft-amber-v2.webm",
+      "durationSec": 600,
+      "crossfadeSec": 8
+    },
+    "levelTrimDb": 0,
+    "provenanceId": "PV-original-soft-amber",
+    "delivery": "either",
+    "durationsMin": [
+      5,
+      10,
+      15,
+      20,
+      30
+    ],
+    "defaultDurationMin": 10,
+    "continuousAllowed": false,
+    "fadeInSeconds": 8,
+    "fadeOutSeconds": 15,
+    "bright": false,
+    "category": "music",
+    "status": "published",
+    "version": "2.0.0"
+  },
+  {
+    "id": "wl-original-still-blue",
+    "name": "Still blue",
+    "purpose": "For relaxation",
+    "description": "Soft plucked notes over a slowly moving harmony, calm and clear. An original composition.",
+    "origin": "music-recording",
+    "source": {
+      "kind": "recording",
+      "src": "/audio/originals/still-blue-v2.m4a",
+      "srcOpus": "/audio/originals/still-blue-v2.webm",
+      "durationSec": 600,
+      "crossfadeSec": 8
+    },
+    "levelTrimDb": 0,
+    "provenanceId": "PV-original-still-blue",
+    "delivery": "either",
+    "durationsMin": [
+      5,
+      10,
+      15,
+      20,
+      30
+    ],
+    "defaultDurationMin": 10,
+    "continuousAllowed": false,
+    "fadeInSeconds": 8,
+    "fadeOutSeconds": 15,
+    "bright": false,
+    "category": "music",
+    "status": "published",
+    "version": "2.0.0"
+  },
+  {
+    "id": "wl-original-distant-lanterns",
+    "name": "Distant lanterns",
+    "purpose": "For relaxation",
+    "description": "A gentle music-box tune with long pauses, like lights far away at night. An original composition.",
+    "origin": "music-recording",
+    "source": {
+      "kind": "recording",
+      "src": "/audio/originals/distant-lanterns-v2.m4a",
+      "srcOpus": "/audio/originals/distant-lanterns-v2.webm",
+      "durationSec": 600,
+      "crossfadeSec": 8
+    },
+    "levelTrimDb": 0,
+    "provenanceId": "PV-original-distant-lanterns",
+    "delivery": "either",
+    "durationsMin": [
+      5,
+      10,
+      15,
+      20,
+      30
+    ],
+    "defaultDurationMin": 10,
+    "continuousAllowed": false,
+    "fadeInSeconds": 8,
+    "fadeOutSeconds": 15,
+    "bright": false,
+    "category": "music",
+    "status": "published",
+    "version": "2.0.0"
+  },
+  {
+    "id": "wl-original-open-window",
+    "name": "Open window",
+    "purpose": "For relaxation",
+    "description": "Wide, unhurried chords and a wandering piano line with room to breathe. An original composition.",
+    "origin": "music-recording",
+    "source": {
+      "kind": "recording",
+      "src": "/audio/originals/open-window-v2.m4a",
+      "srcOpus": "/audio/originals/open-window-v2.webm",
+      "durationSec": 600,
+      "crossfadeSec": 8
+    },
+    "levelTrimDb": 0,
+    "provenanceId": "PV-original-open-window",
+    "delivery": "either",
+    "durationsMin": [
+      5,
+      10,
+      15,
+      20,
+      30
+    ],
+    "defaultDurationMin": 10,
+    "continuousAllowed": false,
+    "fadeInSeconds": 8,
+    "fadeOutSeconds": 15,
+    "bright": false,
+    "category": "music",
+    "status": "published",
+    "version": "2.0.0"
+  },
+  {
+    "id": "wl-original-evening-cello",
+    "name": "Evening cello",
+    "purpose": "For relaxation",
+    "description": "A slow, singing cello melody with warm strings underneath. An original composition.",
+    "origin": "music-recording",
+    "source": {
+      "kind": "recording",
+      "src": "/audio/originals/evening-cello-v2.m4a",
+      "srcOpus": "/audio/originals/evening-cello-v2.webm",
+      "durationSec": 600,
+      "crossfadeSec": 8
+    },
+    "levelTrimDb": 0,
+    "provenanceId": "PV-original-evening-cello",
+    "delivery": "either",
+    "durationsMin": [
+      5,
+      10,
+      15,
+      20,
+      30
+    ],
+    "defaultDurationMin": 10,
+    "continuousAllowed": false,
+    "fadeInSeconds": 8,
+    "fadeOutSeconds": 15,
+    "bright": false,
+    "category": "music",
+    "status": "published",
+    "version": "2.0.0"
+  },
+  {
+    "id": "wl-deep-forest",
+    "name": "Deep forest morning",
+    "purpose": "For relaxation",
+    "description": "A long, spacious recording made in a French forest with a stereo microphone pair. Soft birdsong, leaves and open air.",
+    "origin": "licensed-recording",
+    "source": {
+      "kind": "recording",
+      "src": "/audio/freesound2/forest-gergueil-v1.m4a",
+      "srcOpus": "/audio/freesound2/forest-gergueil-v1.webm",
+      "durationSec": 638.0,
+      "crossfadeSec": 8
+    },
+    "levelTrimDb": 0,
+    "provenanceId": "FS-forest-gergueil",
+    "delivery": "either",
+    "durationsMin": [
+      10,
+      15,
+      30,
+      45,
+      60,
+      90,
+      120
+    ],
+    "defaultDurationMin": 15,
+    "continuousAllowed": true,
+    "fadeInSeconds": 6,
+    "fadeOutSeconds": 15,
+    "bright": false,
+    "category": "forest",
+    "status": "published",
+    "version": "1.0.0"
+  },
+  {
+    "id": "wl-gentle-shore",
+    "name": "Gentle shoreline",
+    "purpose": "For relaxation",
+    "description": "A real recording of waves rolling onto the shore, unhurried and steady. Mastered to stay smooth for long listening.",
+    "origin": "licensed-recording",
+    "source": {
+      "kind": "recording",
+      "src": "/audio/freesound2/surf-shore-v1.m4a",
+      "srcOpus": "/audio/freesound2/surf-shore-v1.webm",
+      "durationSec": 709.0,
+      "crossfadeSec": 8
+    },
+    "levelTrimDb": 0,
+    "provenanceId": "FS-surf-shore",
+    "delivery": "either",
+    "durationsMin": [
+      10,
+      15,
+      30,
+      45,
+      60,
+      90,
+      120
+    ],
+    "defaultDurationMin": 15,
+    "continuousAllowed": true,
+    "fadeInSeconds": 6,
+    "fadeOutSeconds": 15,
+    "bright": false,
+    "category": "ocean",
+    "status": "published",
+    "version": "1.0.0"
+  },
+  {
+    "id": "wl-night-piano",
+    "name": "Night piano",
+    "purpose": "For winding down",
+    "description": "Slow solo piano for late evenings: Debussy's Clair de lune, Chopin nocturnes, Satie, Mendelssohn, Brahms and Schubert. Loudness-matched and joined with soft crossfades. Solo piano only, so the style never changes.",
+    "origin": "music-recording",
+    "source": {
+      "kind": "recording",
+      "src": "/audio/music2/debussy-clair-de-lune-v1.m4a",
+      "srcOpus": "/audio/music2/debussy-clair-de-lune-v1.webm",
+      "durationSec": 304.09,
+      "crossfadeSec": 4,
+      "tracks": [
+        {
+          "src": "/audio/music2/debussy-clair-de-lune-v1.m4a",
+          "srcOpus": "/audio/music2/debussy-clair-de-lune-v1.webm",
+          "durationSec": 304.09
+        },
+        {
+          "src": "/audio/music2/chopin-nocturne-op9-2-levy-v1.m4a",
+          "srcOpus": "/audio/music2/chopin-nocturne-op9-2-levy-v1.webm",
+          "durationSec": 271.47
+        },
+        {
+          "src": "/audio/music2/satie-gymnopedie-3-laucke-v1.m4a",
+          "srcOpus": "/audio/music2/satie-gymnopedie-3-laucke-v1.webm",
+          "durationSec": 123.11
+        },
+        {
+          "src": "/audio/music2/chopin-nocturne-op15-2-faulkner-v1.m4a",
+          "srcOpus": "/audio/music2/chopin-nocturne-op15-2-faulkner-v1.webm",
+          "durationSec": 204.0
+        },
+        {
+          "src": "/audio/music2/chopin-nocturne-op9-3-xuanhe-v1.m4a",
+          "srcOpus": "/audio/music2/chopin-nocturne-op9-3-xuanhe-v1.webm",
+          "durationSec": 417.5
+        },
+        {
+          "src": "/audio/music2/satie-gnossienne-1-v1.m4a",
+          "srcOpus": "/audio/music2/satie-gnossienne-1-v1.webm",
+          "durationSec": 218.0
+        },
+        {
+          "src": "/audio/music2/chopin-berceuse-hartley-v1.m4a",
+          "srcOpus": "/audio/music2/chopin-berceuse-hartley-v1.webm",
+          "durationSec": 313.31
+        },
+        {
+          "src": "/audio/music2/chopin-nocturne-op32-1-levy-v1.m4a",
+          "srcOpus": "/audio/music2/chopin-nocturne-op32-1-levy-v1.webm",
+          "durationSec": 301.04
+        },
+        {
+          "src": "/audio/music2/mendelssohn-swow-op67-3-fae-v1.m4a",
+          "srcOpus": "/audio/music2/mendelssohn-swow-op67-3-fae-v1.webm",
+          "durationSec": 173.65
+        },
+        {
+          "src": "/audio/music2/mendelssohn-swow-op19-1-fae-v1.m4a",
+          "srcOpus": "/audio/music2/mendelssohn-swow-op19-1-fae-v1.webm",
+          "durationSec": 214.53
+        },
+        {
+          "src": "/audio/music2/chopin-nocturne-op62-1-gurevich-v1.m4a",
+          "srcOpus": "/audio/music2/chopin-nocturne-op62-1-gurevich-v1.webm",
+          "durationSec": 379.64
+        },
+        {
+          "src": "/audio/music2/brahms-intermezzo-op118-2-musopen-v1.m4a",
+          "srcOpus": "/audio/music2/brahms-intermezzo-op118-2-musopen-v1.webm",
+          "durationSec": 328.05
+        },
+        {
+          "src": "/audio/music2/chopin-nocturne-b108-hughes-v1.m4a",
+          "srcOpus": "/audio/music2/chopin-nocturne-b108-hughes-v1.webm",
+          "durationSec": 193.06
+        },
+        {
+          "src": "/audio/music2/chopin-nocturne-op62-2-faulkner-v1.m4a",
+          "srcOpus": "/audio/music2/chopin-nocturne-op62-2-faulkner-v1.webm",
+          "durationSec": 339.53
+        },
+        {
+          "src": "/audio/music2/satie-gnossienne-3-v1.m4a",
+          "srcOpus": "/audio/music2/satie-gnossienne-3-v1.webm",
+          "durationSec": 162.66
+        },
+        {
+          "src": "/audio/music2/chopin-nocturne-op27-2-levy-v1.m4a",
+          "srcOpus": "/audio/music2/chopin-nocturne-op27-2-levy-v1.webm",
+          "durationSec": 377.77
+        },
+        {
+          "src": "/audio/music2/chopin-nocturne-op37-1-sarro-v1.m4a",
+          "srcOpus": "/audio/music2/chopin-nocturne-op37-1-sarro-v1.webm",
+          "durationSec": 424.15
+        },
+        {
+          "src": "/audio/music2/chopin-nocturne-op32-2-gurevich-v1.m4a",
+          "srcOpus": "/audio/music2/chopin-nocturne-op32-2-gurevich-v1.webm",
+          "durationSec": 343.15
+        },
+        {
+          "src": "/audio/music2/chopin-nocturne-b49-levy-v1.m4a",
+          "srcOpus": "/audio/music2/chopin-nocturne-b49-levy-v1.webm",
+          "durationSec": 225.01
+        },
+        {
+          "src": "/audio/music2/mendelssohn-swow-op62-1-fae-v1.m4a",
+          "srcOpus": "/audio/music2/mendelssohn-swow-op62-1-fae-v1.webm",
+          "durationSec": 130.96
+        },
+        {
+          "src": "/audio/music2/schubert-impromptu-d899-3-bertoglio-v1.m4a",
+          "srcOpus": "/audio/music2/schubert-impromptu-d899-3-bertoglio-v1.webm",
+          "durationSec": 357.84
+        },
+        {
+          "src": "/audio/music2/chopin-nocturne-op9-1-gurevich-v1.m4a",
+          "srcOpus": "/audio/music2/chopin-nocturne-op9-1-gurevich-v1.webm",
+          "durationSec": 337.05
+        }
+      ]
+    },
+    "levelTrimDb": 0,
+    "provenanceId": "MU-playlist-night-piano",
+    "delivery": "either",
+    "durationsMin": [
+      15,
+      30,
+      45,
+      60,
+      90,
+      120
+    ],
+    "defaultDurationMin": 45,
+    "continuousAllowed": true,
+    "fadeInSeconds": 6,
+    "fadeOutSeconds": 20,
+    "bright": false,
+    "status": "published",
+    "version": "1.0.0",
+    "category": "music"
+  },
+  {
+    "id": "wl-evening-strings",
+    "name": "Evening strings",
+    "purpose": "For winding down",
+    "description": "Warm, slow string music: Bach's Air and Cello Sarabande, Borodin's Notturno, Beethoven, Mozart, Handel, Dvořák and Pachelbel. Loudness-matched and joined with soft crossfades. Strings only, so the mood stays even.",
+    "origin": "music-recording",
+    "source": {
+      "kind": "recording",
+      "src": "/audio/music2/bach-air-bwv1068-1920-v1.m4a",
+      "srcOpus": "/audio/music2/bach-air-bwv1068-1920-v1.webm",
+      "durationSec": 259.9,
+      "crossfadeSec": 4,
+      "tracks": [
+        {
+          "src": "/audio/music2/bach-air-bwv1068-1920-v1.m4a",
+          "srcOpus": "/audio/music2/bach-air-bwv1068-1920-v1.webm",
+          "durationSec": 259.9
+        },
+        {
+          "src": "/audio/music2/borodin-sq2-notturno-musopen-v1.m4a",
+          "srcOpus": "/audio/music2/borodin-sq2-notturno-musopen-v1.webm",
+          "durationSec": 547.36
+        },
+        {
+          "src": "/audio/music2/handel-op6-7-largo-arcomagico-v1.m4a",
+          "srcOpus": "/audio/music2/handel-op6-7-largo-arcomagico-v1.webm",
+          "durationSec": 162.66
+        },
+        {
+          "src": "/audio/music2/dvorak-sq10-romanza-musopen-v1.m4a",
+          "srcOpus": "/audio/music2/dvorak-sq10-romanza-musopen-v1.webm",
+          "durationSec": 367.13
+        },
+        {
+          "src": "/audio/music2/pachelbel-canon-3vn-bc-mollard-v1.m4a",
+          "srcOpus": "/audio/music2/pachelbel-canon-3vn-bc-mollard-v1.webm",
+          "durationSec": 247.46
+        },
+        {
+          "src": "/audio/music2/mendelssohn-sq6-adagio-musopen-v1.m4a",
+          "srcOpus": "/audio/music2/mendelssohn-sq6-adagio-musopen-v1.webm",
+          "durationSec": 486.49
+        },
+        {
+          "src": "/audio/music2/borodin-sq1-andante-musopen-v1.m4a",
+          "srcOpus": "/audio/music2/borodin-sq1-andante-musopen-v1.webm",
+          "durationSec": 517.83
+        },
+        {
+          "src": "/audio/music2/bach-cello-sarabande-bwv1007-v1.m4a",
+          "srcOpus": "/audio/music2/bach-cello-sarabande-bwv1007-v1.webm",
+          "durationSec": 143.91
+        },
+        {
+          "src": "/audio/music2/beethoven-sq6-adagio-musopen-v1.m4a",
+          "srcOpus": "/audio/music2/beethoven-sq6-adagio-musopen-v1.webm",
+          "durationSec": 421.81
+        },
+        {
+          "src": "/audio/music2/mozart-k421-andante-musopen-v1.m4a",
+          "srcOpus": "/audio/music2/mozart-k421-andante-musopen-v1.webm",
+          "durationSec": 315.21
+        }
+      ]
+    },
+    "levelTrimDb": 0,
+    "provenanceId": "MU-playlist-evening-strings",
+    "delivery": "either",
+    "durationsMin": [
+      15,
+      30,
+      45,
+      60,
+      90,
+      120
+    ],
+    "defaultDurationMin": 45,
+    "continuousAllowed": true,
+    "fadeInSeconds": 6,
+    "fadeOutSeconds": 20,
+    "bright": false,
+    "status": "published",
+    "version": "1.0.0",
+    "category": "music"
+  },
+  {
+    "id": "wl-tone-dream-drift",
+    "name": "Dream drift · 6 Hz binaural",
+    "purpose": "For a calmer listening environment",
+    "description": "A soft, floating drone with a gentle 6 Hz binaural beat. Use headphones, and keep it quiet.",
+    "origin": "synthesized-soundscape",
+    "source": {
+      "kind": "recording",
+      "src": "/audio/tones/binaural-theta-6hz-v1.m4a",
+      "srcOpus": "/audio/tones/binaural-theta-6hz-v1.webm",
+      "durationSec": 600.0,
+      "crossfadeSec": 8
+    },
+    "levelTrimDb": 0,
+    "provenanceId": "OR-binaural-theta-6hz",
+    "delivery": "headphones",
+    "durationsMin": [
+      10,
+      15,
+      30,
+      45,
+      60,
+      90,
+      120
+    ],
+    "defaultDurationMin": 30,
+    "continuousAllowed": true,
+    "fadeInSeconds": 10,
+    "fadeOutSeconds": 30,
+    "bright": false,
+    "status": "published",
+    "version": "1.0.0",
+    "category": "tones"
+  },
+  {
+    "id": "wl-tone-calm-focus",
+    "name": "Calm focus · 10 Hz binaural",
+    "purpose": "For a calmer listening environment",
+    "description": "A clear, steady tone bed with a 10 Hz binaural beat, made for quiet concentration. Use headphones.",
+    "origin": "synthesized-soundscape",
+    "source": {
+      "kind": "recording",
+      "src": "/audio/tones/binaural-alpha-10hz-v1.m4a",
+      "srcOpus": "/audio/tones/binaural-alpha-10hz-v1.webm",
+      "durationSec": 600.0,
+      "crossfadeSec": 8
+    },
+    "levelTrimDb": 0,
+    "provenanceId": "OR-binaural-alpha-10hz",
+    "delivery": "headphones",
+    "durationsMin": [
+      10,
+      15,
+      30,
+      45,
+      60,
+      90,
+      120
+    ],
+    "defaultDurationMin": 30,
+    "continuousAllowed": true,
+    "fadeInSeconds": 10,
+    "fadeOutSeconds": 30,
+    "bright": false,
+    "status": "published",
+    "version": "1.0.0",
+    "category": "tones"
+  },
+  {
+    "id": "wl-tone-432",
+    "name": "Golden harmonic drone",
+    "purpose": "For a calmer listening environment",
+    "description": "A slow, shimmering drone built from a warm low fundamental and its harmonics, with gently moving overtones. It works on speakers or headphones.",
+    "origin": "synthesized-soundscape",
+    "source": {
+      "kind": "recording",
+      "src": "/audio/tones/drone-432-v1.m4a",
+      "srcOpus": "/audio/tones/drone-432-v1.webm",
+      "durationSec": 600.0,
+      "crossfadeSec": 8
+    },
+    "levelTrimDb": 0,
+    "provenanceId": "OR-drone-432",
+    "delivery": "either",
+    "durationsMin": [
+      10,
+      15,
+      30,
+      45,
+      60,
+      90,
+      120
+    ],
+    "defaultDurationMin": 30,
+    "continuousAllowed": true,
+    "fadeInSeconds": 10,
+    "fadeOutSeconds": 30,
+    "bright": false,
+    "status": "published",
+    "version": "1.0.0",
+    "category": "tones"
+  },
+  {
+    "id": "wl-tone-528",
+    "name": "Soft light tone pad",
+    "purpose": "For a calmer listening environment",
+    "description": "A soft, bright-but-gentle pad with warm lower harmonics and a slow breathing swell. It works on speakers or headphones.",
+    "origin": "synthesized-soundscape",
+    "source": {
+      "kind": "recording",
+      "src": "/audio/tones/drone-528-v1.m4a",
+      "srcOpus": "/audio/tones/drone-528-v1.webm",
+      "durationSec": 600.0,
+      "crossfadeSec": 8
+    },
+    "levelTrimDb": 0,
+    "provenanceId": "OR-drone-528",
+    "delivery": "either",
+    "durationsMin": [
+      10,
+      15,
+      30,
+      45,
+      60,
+      90,
+      120
+    ],
+    "defaultDurationMin": 30,
+    "continuousAllowed": true,
+    "fadeInSeconds": 10,
+    "fadeOutSeconds": 30,
+    "bright": false,
+    "status": "published",
+    "version": "1.0.0",
+    "category": "tones"
+  },
+  {
+    "id": "wl-tone-om",
+    "name": "Om drone · 136.1 Hz",
+    "purpose": "For a calmer listening environment",
+    "description": "A deep, tanpura-like drone on 136.1 Hz with its fifth and octave, slowly beating like a held chant. It works on speakers or headphones.",
+    "origin": "synthesized-soundscape",
+    "source": {
+      "kind": "recording",
+      "src": "/audio/tones/om-136-v1.m4a",
+      "srcOpus": "/audio/tones/om-136-v1.webm",
+      "durationSec": 600.0,
+      "crossfadeSec": 8
+    },
+    "levelTrimDb": 0,
+    "provenanceId": "OR-om-136",
+    "delivery": "either",
+    "durationsMin": [
+      10,
+      15,
+      30,
+      45,
+      60,
+      90,
+      120
+    ],
+    "defaultDurationMin": 30,
+    "continuousAllowed": true,
+    "fadeInSeconds": 10,
+    "fadeOutSeconds": 30,
+    "bright": false,
+    "status": "draft",
+    "version": "1.0.0",
+    "category": "tones"
+  },
+  {
+    "id": "wl-tone-deep-rest",
+    "name": "Deep rest · 2 Hz binaural",
+    "purpose": "For a calmer listening environment",
+    "description": "A warm, low drone with a slow 2 Hz binaural beat, under a soft hush. Binaural beats are heard when each ear gets a slightly different tone, so use headphones.",
+    "origin": "synthesized-soundscape",
+    "source": {
+      "kind": "recording",
+      "src": "/audio/tones/binaural-delta-2hz-v1.m4a",
+      "srcOpus": "/audio/tones/binaural-delta-2hz-v1.webm",
+      "durationSec": 600.0,
+      "crossfadeSec": 8
+    },
+    "levelTrimDb": 0,
+    "provenanceId": "OR-binaural-delta-2hz",
+    "delivery": "headphones",
+    "durationsMin": [
+      10,
+      15,
+      30,
+      45,
+      60,
+      90,
+      120
+    ],
+    "defaultDurationMin": 30,
+    "continuousAllowed": true,
+    "fadeInSeconds": 10,
+    "fadeOutSeconds": 30,
+    "bright": false,
+    "status": "published",
+    "version": "1.0.0",
+    "category": "tones"
+  }
+]

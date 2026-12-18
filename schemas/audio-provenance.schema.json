@@ -1,0 +1,118 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AudioProvenance",
+  "description": "Mandatory for every recorded audio candidate, including prototypes (ACOUSTIC_QUALITY_MANDATE \u00a79).",
+  "type": "object",
+  "required": [
+    "assetId",
+    "sourceName",
+    "sourceUrl",
+    "creator",
+    "provider",
+    "originalFilename",
+    "downloadDate",
+    "licenseStatus",
+    "sampleRate",
+    "bitDepth",
+    "channels",
+    "durationSec",
+    "originalSha256",
+    "processing",
+    "technicalQa",
+    "humanListeningQa",
+    "approvedUse"
+  ],
+  "properties": {
+    "assetId": {
+      "type": "string"
+    },
+    "sourceName": {
+      "type": "string"
+    },
+    "sourceUrl": {
+      "type": "string"
+    },
+    "creator": {
+      "type": "string"
+    },
+    "provider": {
+      "type": "string"
+    },
+    "originalFilename": {
+      "type": "string"
+    },
+    "downloadDate": {
+      "type": "string",
+      "format": "date"
+    },
+    "licenseStatus": {
+      "enum": [
+        "public-domain",
+        "cc0",
+        "cc-by",
+        "commercial-licensed",
+        "unresolved",
+        "not-permitted",
+        "original"
+      ]
+    },
+    "sampleRate": {
+      "type": "number"
+    },
+    "bitDepth": {
+      "type": [
+        "number",
+        "string"
+      ]
+    },
+    "channels": {
+      "type": "integer"
+    },
+    "durationSec": {
+      "type": "number"
+    },
+    "originalSha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "processing": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "processedSha256": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "technicalQa": {
+      "enum": [
+        "pending",
+        "passed",
+        "failed"
+      ]
+    },
+    "humanListeningQa": {
+      "enum": [
+        "pending",
+        "passed",
+        "failed"
+      ]
+    },
+    "approvedUse": {
+      "enum": [
+        "prototype-only",
+        "production",
+        "rejected"
+      ]
+    },
+    "protocolAssociation": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}

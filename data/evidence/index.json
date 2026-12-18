@@ -1,0 +1,2690 @@
+[
+  {
+    "id": "EV-A-RIEDY2021",
+    "family": "A",
+    "title": "Continuous white or broadband noise as a sleep aid (systematic review, GRADE)",
+    "design": "Systematic review, 38 articles, GRADE",
+    "population": "Mixed populations across 38 studies (details require full text)",
+    "condition": null,
+    "goal": "sleep",
+    "intervention": "Continuous white noise or similar broadband noise during sleep",
+    "comparator": "Varied (heterogeneous control conditions)",
+    "parameters": {
+      "spectrum": "unknown: not reported in abstract; requires full-text extraction",
+      "carrierHz": "unknown: not reported in abstract; requires full-text extraction",
+      "modulationHz": "unknown: not reported in abstract; requires full-text extraction",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "Sleep onset latency, fragmentation, quality, sleep/wake duration",
+        "result": "Variable; from improvement to disruption",
+        "certainty": "very low (GRADE, as reported by authors)"
+      }
+    ],
+    "evidenceTier": "unsupported",
+    "limitations": [
+      "Heterogeneous noise characteristics and measurement methods",
+      "Authors note continuous noise may also negatively affect sleep and hearing"
+    ],
+    "adverseEvents": [
+      "Authors caution about possible negative effects on sleep and hearing (details require full text)"
+    ],
+    "sources": [
+      {
+        "citation": "Riedy SM, Smith MG, Rocha S et al. (2020). Noise as a sleep aid: A systematic review. Sleep medicine reviews. 55:101385.",
+        "doi": "10.1016/j.smrv.2020.101385",
+        "url": "https://doi.org/10.1016/j.smrv.2020.101385",
+        "pmid": "33007706"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "That evidence for continuous noise improving sleep is very low certainty.",
+      "whatItDoesNotSupport": "Any claim that noise improves sleep, treats insomnia, or is safe for all-night use at unknown levels.",
+      "applicabilityToPlatform": "Directly relevant to consumer broadband noise for sleep; argues against sleep-benefit claims."
+    }
+  },
+  {
+    "id": "EV-A-CAPEZUTI2022",
+    "family": "A",
+    "title": "White, pink and multi-audio stimulation and sleep in adults (systematic review)",
+    "design": "Systematic review, 34 studies, EPHPP risk-of-bias tool",
+    "population": "1,103 adults across 34 studies",
+    "condition": null,
+    "goal": "sleep",
+    "intervention": "White noise (18 studies), pink noise (11), multi-audio (6)",
+    "comparator": "Varied",
+    "parameters": {
+      "spectrum": "unknown: not reported in abstract; requires full-text extraction",
+      "carrierHz": "unknown: not reported in abstract; requires full-text extraction",
+      "modulationHz": "unknown: not reported in abstract; requires full-text extraction",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "Sleep outcomes",
+        "result": "19/34 studies positive (white 6/18, pink 9/11, multi-audio 4/6); no strong evidence overall",
+        "certainty": "not GRADE-rated; moderate-to-weak study quality"
+      }
+    ],
+    "evidenceTier": "emerging",
+    "limitations": [
+      "Counts of positive studies (vote counting), not pooled effects",
+      "Noise sensitivity and other confounders not accounted for"
+    ],
+    "adverseEvents": [
+      "No adverse effects reported with short-term use during sleep (as reported)"
+    ],
+    "sources": [
+      {
+        "citation": "Capezuti E, Pain K, Alamag E et al. (2022). Systematic review: auditory stimulation and sleep. Journal of clinical sleep medicine : JCSM : official publication of the American Academy of Sleep Medicine. 18:1697-1709.",
+        "doi": "10.5664/jcsm.9860",
+        "url": "https://doi.org/10.5664/jcsm.9860",
+        "pmid": "34964434"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "That short-term broadband sound during sleep had no reported adverse effects, and that findings were mixed.",
+      "whatItDoesNotSupport": "That pink noise is proven to improve sleep; vote counting cannot establish effect size.",
+      "applicabilityToPlatform": "Adults; relevant to consumer masking. Does not establish exposure level or duration."
+    }
+  },
+  {
+    "id": "EV-A-DING2025",
+    "family": "A",
+    "title": "White noise and sleep quality across ages and ICU/non-ICU settings (meta-analysis of RCTs)",
+    "design": "Systematic review and meta-analysis of RCTs",
+    "population": "Infants/toddlers, adults, older adults; ICU and non-ICU patients",
+    "condition": null,
+    "goal": "sleep",
+    "intervention": "White noise",
+    "comparator": "Varied",
+    "parameters": {
+      "spectrum": "unknown: not reported in abstract; requires full-text extraction",
+      "carrierHz": "unknown: not reported in abstract; requires full-text extraction",
+      "modulationHz": "unknown: not reported in abstract; requires full-text extraction",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "PSQI (adults/older adults)",
+        "result": "Significantly lower PSQI reported",
+        "certainty": "not stated in abstract; authors note heterogeneity and methodological quality limits"
+      },
+      {
+        "measure": "Infant 24-h TST, SE, awakenings",
+        "result": "Some benefits; no effect on nocturnal TST, overall SE, WASO",
+        "certainty": "not stated"
+      }
+    ],
+    "evidenceTier": "emerging",
+    "limitations": [
+      "Pools very different populations (infants to ICU patients)",
+      "Heterogeneity and methodological quality limitations"
+    ],
+    "adverseEvents": [
+      "unknown: not reported in abstract; requires full-text extraction"
+    ],
+    "sources": [
+      {
+        "citation": "Ding Y, Sun X, Yin J et al. (2025). Impact of white noise on sleep quality across age groups and in critically ill/non-critically ill patients: A systematic review and meta-analysis of randomized controlled trials. Sleep medicine. 136:106869.",
+        "doi": "10.1016/j.sleep.2025.106869",
+        "url": "https://doi.org/10.1016/j.sleep.2025.106869",
+        "pmid": "41151421"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "Low-certainty signal for subjective sleep quality in studied adult groups.",
+      "whatItDoesNotSupport": "Any pediatric use on this platform (infant findings must not be generalized); home insomnia treatment.",
+      "applicabilityToPlatform": "Mixed; ICU findings do not transfer to healthy adults at home (Constitution §1.6)."
+    }
+  },
+  {
+    "id": "EV-A-HU2015",
+    "family": "A",
+    "title": "Non-pharmacological sleep promotion in ICU (Cochrane)",
+    "design": "Cochrane systematic review",
+    "population": "Critically ill adults in ICU",
+    "condition": "ICU sleep",
+    "goal": null,
+    "intervention": "Earplugs, eye masks, other non-drug interventions",
+    "comparator": "Usual care",
+    "parameters": {
+      "spectrum": "unknown: not reported in abstract; requires full-text extraction",
+      "carrierHz": "unknown: not reported in abstract; requires full-text extraction",
+      "modulationHz": "unknown: not reported in abstract; requires full-text extraction",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "Sleep, delirium",
+        "result": "Some evidence earplugs/eye masks may help sleep and delirium",
+        "certainty": "low or very low"
+      }
+    ],
+    "evidenceTier": "emerging",
+    "limitations": [
+      "ICU population only",
+      "Sound interventions here are mainly noise reduction (earplugs), not added sound"
+    ],
+    "adverseEvents": [
+      "unknown: not reported in abstract; requires full-text extraction"
+    ],
+    "sources": [
+      {
+        "citation": "Hu RF, Jiang XY, Chen J et al. (2015). Non-pharmacological interventions for sleep promotion in the intensive care unit. The Cochrane database of systematic reviews. 2015:CD008808.",
+        "doi": "10.1002/14651858.CD008808.pub2",
+        "url": "https://doi.org/10.1002/14651858.CD008808.pub2",
+        "pmid": "26439374"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "Low-certainty benefit of reducing noise in ICU.",
+      "whatItDoesNotSupport": "That adding sound helps home sleep; contrast case for population transfer.",
+      "applicabilityToPlatform": "Low: hospital ICU context."
+    }
+  },
+  {
+    "id": "EV-A-FANG2023",
+    "family": "A",
+    "title": "Sound and darkness interventions for ICU sleep (component network meta-analysis)",
+    "design": "Systematic review and component network meta-analysis of 24 RCTs",
+    "population": "1,507 critically ill patients",
+    "condition": "ICU sleep",
+    "goal": null,
+    "intervention": "Earplugs, eye masks, music, quiet time (combinations)",
+    "comparator": "Usual care / other interventions",
+    "parameters": {
+      "spectrum": "unknown: not reported in abstract; requires full-text extraction",
+      "carrierHz": "unknown: not reported in abstract; requires full-text extraction",
+      "modulationHz": "unknown: not reported in abstract; requires full-text extraction",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "Sleep quality",
+        "result": "Combination of earplugs, eye masks and music ranked best; music alone beneficial",
+        "certainty": "CINeMA-rated (details require full text)"
+      }
+    ],
+    "evidenceTier": "emerging",
+    "limitations": [
+      "ICU population only"
+    ],
+    "adverseEvents": [
+      "unknown: not reported in abstract; requires full-text extraction"
+    ],
+    "sources": [
+      {
+        "citation": "Fang CS, Tu YK, Chang SL et al. (2023). Effectiveness of sound and darkness interventions for critically ill patients' sleep quality: A systematic review and component network meta-analysis. Nursing in critical care. 29:134-143.",
+        "doi": "10.1111/nicc.12883",
+        "url": "https://doi.org/10.1111/nicc.12883",
+        "pmid": "37017370"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "Music as part of ICU sleep bundles.",
+      "whatItDoesNotSupport": "Consumer home sleep claims.",
+      "applicabilityToPlatform": "Low: hospital ICU context."
+    }
+  },
+  {
+    "id": "EV-A-FAN2024",
+    "family": "A",
+    "title": "Natural sounds vs quiet for stress reduction (meta-analysis)",
+    "design": "Systematic review and meta-analysis",
+    "population": "Not specified in abstract",
+    "condition": null,
+    "goal": "relaxation",
+    "intervention": "Exposure to natural sounds",
+    "comparator": "Quiet environment",
+    "parameters": {
+      "spectrum": "unknown: not reported in abstract; requires full-text extraction",
+      "carrierHz": "unknown: not reported in abstract; requires full-text extraction",
+      "modulationHz": "unknown: not reported in abstract; requires full-text extraction",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "Heart rate, blood pressure, respiratory rate",
+        "result": "Statistically significant differences favouring natural sounds",
+        "certainty": "not rated in abstract"
+      },
+      {
+        "measure": "Perceived stress, MAP, SpO2",
+        "result": "No significant difference",
+        "certainty": "not rated"
+      }
+    ],
+    "evidenceTier": "emerging",
+    "limitations": [
+      "Evidence 'slightly inconsistent' per authors",
+      "Short laboratory exposures likely (requires full text)"
+    ],
+    "adverseEvents": [
+      "unknown: not reported in abstract; requires full-text extraction"
+    ],
+    "sources": [
+      {
+        "citation": "Fan L, Baharum MR (2024). The effect of exposure to natural sounds on stress reduction: a systematic review and meta-analysis. Stress (Amsterdam, Netherlands). 27:2402519.",
+        "doi": "10.1080/10253890.2024.2402519",
+        "url": "https://doi.org/10.1080/10253890.2024.2402519",
+        "pmid": "39285764"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "Short-term physiological differences vs quiet in studied samples.",
+      "whatItDoesNotSupport": "Perceived-stress benefit (null in this analysis); anxiety-disorder treatment.",
+      "applicabilityToPlatform": "Relevant to wellness nature soundscapes; recorded vs synthesized sound not addressed."
+    }
+  },
+  {
+    "id": "EV-A-ZHU2024",
+    "family": "A",
+    "title": "Natural sound exposure and health recovery (meta-analysis)",
+    "design": "Systematic review and meta-analysis",
+    "population": "Not specified in abstract",
+    "condition": null,
+    "goal": "relaxation",
+    "intervention": "Natural sound exposure",
+    "comparator": "Varied",
+    "parameters": {
+      "spectrum": "unknown: not reported in abstract; requires full-text extraction",
+      "carrierHz": "unknown: not reported in abstract; requires full-text extraction",
+      "modulationHz": "unknown: not reported in abstract; requires full-text extraction",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "State anxiety (SAI)",
+        "result": "MD -12.22 (95% CI -22.46 to -1.98)",
+        "certainty": "not rated; significant heterogeneity"
+      },
+      {
+        "measure": "Heart rate",
+        "result": "MD -5.46 (95% CI -9.62 to -1.31)",
+        "certainty": "not rated"
+      }
+    ],
+    "evidenceTier": "emerging",
+    "limitations": [
+      "Significant heterogeneity attributed to populations and methods",
+      "No subgroup or meta-regression possible"
+    ],
+    "adverseEvents": [
+      "unknown: not reported in abstract; requires full-text extraction"
+    ],
+    "sources": [
+      {
+        "citation": "Zhu R, Yuan L, Pan Y et al. (2024). Effects of natural sound exposure on health recovery: A systematic review and meta-analysis. The Science of the total environment. 921:171052.",
+        "doi": "10.1016/j.scitotenv.2024.171052",
+        "url": "https://doi.org/10.1016/j.scitotenv.2024.171052",
+        "pmid": "38373459"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "Short-term self-reported anxiety and physiological changes in studied samples.",
+      "whatItDoesNotSupport": "Treatment of anxiety disorders; long-term effects.",
+      "applicabilityToPlatform": "Wellness relevance; populations must be checked in full text."
+    }
+  },
+  {
+    "id": "EV-B-VADOD2025",
+    "family": "B",
+    "title": "US VA/DoD clinical practice guideline for tinnitus management",
+    "design": "Clinical practice guideline (systematic review based, GRADE-type strength ratings)",
+    "population": "Adults with bothersome tinnitus",
+    "condition": "tinnitus",
+    "goal": null,
+    "intervention": "Evaluation and management options (20 key questions)",
+    "comparator": "n/a",
+    "parameters": {
+      "spectrum": "unknown: not reported in abstract; requires full-text extraction",
+      "carrierHz": "unknown: not reported in abstract; requires full-text extraction",
+      "modulationHz": "unknown: not reported in abstract; requires full-text extraction",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "Recommendations",
+        "result": "Specific sound-therapy recommendations are not in the abstract; full-text extraction required",
+        "certainty": "see guideline"
+      }
+    ],
+    "evidenceTier": "moderate",
+    "limitations": [
+      "Abstract does not state individual recommendations"
+    ],
+    "adverseEvents": [
+      "unknown: not reported in abstract; requires full-text extraction"
+    ],
+    "sources": [
+      {
+        "citation": "Sherlock LP, Ballard-Hernandez J, Boudin-George A et al. (2025). Clinical Practice Guideline for Management of Tinnitus: Recommendations From the US VA/DOD Clinical Practice Guideline Work Group. JAMA otolaryngology-- head & neck surgery. 151:513-520.",
+        "doi": "10.1001/jamaoto.2025.0052",
+        "url": "https://doi.org/10.1001/jamaoto.2025.0052",
+        "pmid": "40111327"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW",
+      "PRIORITY_FULL_TEXT"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "Authoritative US framework for tinnitus care, including education and self-management.",
+      "whatItDoesNotSupport": "Anything about specific sound settings until full text is extracted.",
+      "applicabilityToPlatform": "High priority: US jurisdiction. MUST be read in full before any tinnitus claim."
+    }
+  },
+  {
+    "id": "EV-B-CIMA2019",
+    "family": "B",
+    "title": "Multidisciplinary European guideline for tinnitus",
+    "design": "Clinical practice guideline",
+    "population": "Adults with tinnitus",
+    "condition": "tinnitus",
+    "goal": null,
+    "intervention": "Diagnostics, assessment and treatment",
+    "comparator": "n/a",
+    "parameters": {
+      "spectrum": "unknown: not reported in abstract; requires full-text extraction",
+      "carrierHz": "unknown: not reported in abstract; requires full-text extraction",
+      "modulationHz": "unknown: not reported in abstract; requires full-text extraction",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "Recommendations",
+        "result": "Abstract not available in PubMed; full-text extraction required",
+        "certainty": "see guideline"
+      }
+    ],
+    "evidenceTier": "moderate",
+    "limitations": [
+      "No abstract available"
+    ],
+    "adverseEvents": [
+      "unknown: not reported in abstract; requires full-text extraction"
+    ],
+    "sources": [
+      {
+        "citation": "Cima RFF, Mazurek B, Haider H et al. (2019). A multidisciplinary European guideline for tinnitus: diagnostics, assessment, and treatment. HNO. 67:10-42.",
+        "doi": "10.1007/s00106-019-0633-7",
+        "url": "https://doi.org/10.1007/s00106-019-0633-7",
+        "pmid": "30847513"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "unknown: not reported in abstract; requires full-text extraction",
+      "whatItDoesNotSupport": "unknown: not reported in abstract; requires full-text extraction",
+      "applicabilityToPlatform": "European guidance; cross-check with US guideline."
+    }
+  },
+  {
+    "id": "EV-B-PARK2026",
+    "family": "B",
+    "title": "Korean clinical practice guideline for tinnitus (GRADE, Delphi)",
+    "design": "Clinical practice guideline, GRADE",
+    "population": "Korean adults with tinnitus",
+    "condition": "tinnitus",
+    "goal": null,
+    "intervention": "Sound therapy; TRT; CBT; neuromodulation; supplements",
+    "comparator": "n/a",
+    "parameters": {
+      "spectrum": "unknown: not reported in abstract; requires full-text extraction",
+      "carrierHz": "unknown: not reported in abstract; requires full-text extraction",
+      "modulationHz": "unknown: not reported in abstract; requires full-text extraction",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "Sound therapy to reduce tinnitus-related distress",
+        "result": "Conditionally recommended (Grade B)",
+        "certainty": "most evidence low or very low certainty"
+      }
+    ],
+    "evidenceTier": "emerging",
+    "limitations": [
+      "Non-US guideline; adapted to Korean health system"
+    ],
+    "adverseEvents": [
+      "unknown: not reported in abstract; requires full-text extraction"
+    ],
+    "sources": [
+      {
+        "citation": "Park E, Lee HY, Kim HJ et al. (2026). Clinical Practice Guideline for the Diagnosis and Management of Tinnitus in Korea. Clinical and experimental otorhinolaryngology. .",
+        "doi": "10.21053/ceo.2026-00130",
+        "url": "https://doi.org/10.21053/ceo.2026-00130",
+        "pmid": "42409067"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "Conditional recommendation for sound therapy targeting distress, not loudness or cure.",
+      "whatItDoesNotSupport": "Cure, loudness elimination, or unsupervised consumer equivalence to clinical sound therapy.",
+      "applicabilityToPlatform": "Clinical sound therapy is usually delivered with audiological assessment and counselling."
+    }
+  },
+  {
+    "id": "EV-B-SEREDA2018",
+    "family": "B",
+    "title": "Sound therapy (amplification devices and/or sound generators) for tinnitus: Cochrane review (summarised in Cochrane Corner)",
+    "design": "Cochrane systematic review (8 trials, 590 participants), via Cochrane Corner summary",
+    "population": "Adults with tinnitus",
+    "condition": "tinnitus",
+    "goal": null,
+    "intervention": "Hearing aids, sound generators, combination devices",
+    "comparator": "Each other; hearing aids alone",
+    "parameters": {
+      "spectrum": "unknown: not reported in abstract; requires full-text extraction",
+      "carrierHz": "unknown: not reported in abstract; requires full-text extraction",
+      "modulationHz": "unknown: not reported in abstract; requires full-text extraction",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "Tinnitus symptom severity",
+        "result": "Devices associated with clinically significant reduction, but no trials vs waiting list, placebo, or education alone",
+        "certainty": "insufficient evidence vs placebo"
+      }
+    ],
+    "evidenceTier": "emerging",
+    "limitations": [
+      "The primary Cochrane record (CD013094) was not retrieved in this pass; must be read directly",
+      "No placebo-controlled comparisons"
+    ],
+    "adverseEvents": [
+      "unknown: not reported in abstract; requires full-text extraction"
+    ],
+    "sources": [
+      {
+        "citation": "Brennan-Jones CG, Thomas A, Hoare DJ, Sereda M (2019). Cochrane corner: Sound therapy (using amplification devices and/or sound generators) for tinnitus. International journal of audiology. 59:161-165.",
+        "doi": "10.1080/14992027.2019.1643503",
+        "url": "https://doi.org/10.1080/14992027.2019.1643503",
+        "pmid": "31361173"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW",
+      "RETRIEVE_PRIMARY_COCHRANE_CD013094"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "That device-based sound therapy may help some patients; no evidence it beats placebo.",
+      "whatItDoesNotSupport": "That website noise equals ear-level sound generators or hearing aids.",
+      "applicabilityToPlatform": "Device-based, audiologist-fitted; applicability to browser audio is unknown."
+    }
+  },
+  {
+    "id": "EV-B-CHEN2025",
+    "family": "B",
+    "title": "Outcomes of tinnitus interventions: umbrella review (44 systematic reviews, AMSTAR-2)",
+    "design": "Umbrella review",
+    "population": "Adults with tinnitus",
+    "condition": "tinnitus",
+    "goal": null,
+    "intervention": "CBT, hearing aids, TRT, sound/music therapy, cochlear implants, neuromodulation, acupuncture",
+    "comparator": "Varied",
+    "parameters": {
+      "spectrum": "unknown: not reported in abstract; requires full-text extraction",
+      "carrierHz": "unknown: not reported in abstract; requires full-text extraction",
+      "modulationHz": "unknown: not reported in abstract; requires full-text extraction",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "THI and related outcomes",
+        "result": "CBT, hearing aids, TRT and sound/music therapy consistently improved outcomes (THI reductions up to -14.50)",
+        "certainty": "AMSTAR-2 rated (details in full text)"
+      }
+    ],
+    "evidenceTier": "emerging",
+    "limitations": [
+      "Umbrella reviews inherit bias of included reviews",
+      "'Sound/music therapy' is a broad category"
+    ],
+    "adverseEvents": [
+      "unknown: not reported in abstract; requires full-text extraction"
+    ],
+    "sources": [
+      {
+        "citation": "Chen K, Monaghan NP, Nguyen SA et al. (2025). Outcomes of Tinnitus Interventions: An Umbrella Review of Systematic Reviews with Meta-Analysis. The Annals of otology, rhinology, and laryngology. 135:342-355.",
+        "doi": "10.1177/00034894251394754",
+        "url": "https://doi.org/10.1177/00034894251394754",
+        "pmid": "41461570"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "Sound/music therapy is among options with consistent benefit on distress/handicap measures.",
+      "whatItDoesNotSupport": "Superiority of any sound type; benefit of passive web playback.",
+      "applicabilityToPlatform": "Moderate."
+    }
+  },
+  {
+    "id": "EV-B-ALASHRAM2024",
+    "family": "B",
+    "title": "Tinnitus retraining therapy: systematic review of RCTs",
+    "design": "Systematic review of 15 RCTs (PEDro 5–8)",
+    "population": "2,069 patients with tinnitus (mean age 52.93)",
+    "condition": "tinnitus",
+    "goal": null,
+    "intervention": "Tinnitus retraining therapy (TRT)",
+    "comparator": "Masking, education/counselling, notched music, usual care, others",
+    "parameters": {
+      "spectrum": "unknown: not reported in abstract; requires full-text extraction",
+      "carrierHz": "unknown: not reported in abstract; requires full-text extraction",
+      "modulationHz": "unknown: not reported in abstract; requires full-text extraction",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "Tinnitus outcomes",
+        "result": "TRT not superior to tinnitus masking, educational counselling, notched music and others",
+        "certainty": "not GRADE-rated"
+      }
+    ],
+    "evidenceTier": "emerging",
+    "limitations": [
+      "Heterogeneous comparators"
+    ],
+    "adverseEvents": [
+      "unknown: not reported in abstract; requires full-text extraction"
+    ],
+    "sources": [
+      {
+        "citation": "Alashram AR (2024). Effects of tinnitus retraining therapy on patients with tinnitus: a systematic review of randomized controlled trials. European archives of oto-rhino-laryngology : official journal of the European Federation of Oto-Rhino-Laryngological Societies (EUFOS) : affiliated with the German Society for Oto-Rhino-Laryngology - Head and Neck Surgery. 282:571-587.",
+        "doi": "10.1007/s00405-024-08907-3",
+        "url": "https://doi.org/10.1007/s00405-024-08907-3",
+        "pmid": "39153142"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "No clear superiority of TRT over masking or counselling.",
+      "whatItDoesNotSupport": "That masking or TRT is proven better than counselling alone.",
+      "applicabilityToPlatform": "TRT includes counselling a website cannot replace."
+    }
+  },
+  {
+    "id": "EV-B-JIANG2025",
+    "family": "B",
+    "title": "Notched music therapy vs conventional music therapy for chronic subjective tinnitus (meta-analysis)",
+    "design": "Systematic review and meta-analysis of 14 RCTs",
+    "population": "793 patients with chronic subjective tinnitus",
+    "condition": "tinnitus",
+    "goal": null,
+    "intervention": "Notched (frequency-notched) music",
+    "comparator": "Conventional music therapy",
+    "parameters": {
+      "spectrum": "Music with a notch around the individual tinnitus frequency (width/depth: unknown: not reported in abstract; requires full-text extraction)",
+      "carrierHz": "n/a",
+      "modulationHz": "n/a",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "3 months follow-up reported"
+    },
+    "outcomes": [
+      {
+        "measure": "THI at 3 months",
+        "result": "MD -8.62 (95% CI -17.01 to -0.23)",
+        "certainty": "not GRADE-rated; 5 studies 'some concerns'"
+      },
+      {
+        "measure": "VAS loudness at 3 months",
+        "result": "MD -1.13 (95% CI as reported: -2.49 to -0.11)",
+        "certainty": "not rated"
+      }
+    ],
+    "evidenceTier": "emerging",
+    "limitations": [
+      "THI confidence interval approaches null",
+      "Notching requires individual tinnitus pitch matching, which a website cannot perform reliably",
+      "Reported VAS CI appears inconsistent with its point estimate; verify in full text"
+    ],
+    "adverseEvents": [
+      "unknown: not reported in abstract; requires full-text extraction"
+    ],
+    "sources": [
+      {
+        "citation": "Jiang W, Zheng Y, Zheng C et al. (2025). The efficacy of notched music therapy vs conventional music therapy for chronic subjective tinnitus patients: a systematic review and meta-analysis. European archives of oto-rhino-laryngology : official journal of the European Federation of Oto-Rhino-Laryngological Societies (EUFOS) : affiliated with the German Society for Oto-Rhino-Laryngology - Head and Neck Surgery. 282:3431-3442.",
+        "doi": "10.1007/s00405-025-09260-9",
+        "url": "https://doi.org/10.1007/s00405-025-09260-9",
+        "pmid": "39992369"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "Small, uncertain advantage of notched over unnotched music.",
+      "whatItDoesNotSupport": "Consumer notched music without clinical pitch matching.",
+      "applicabilityToPlatform": "Low without clinical pitch matching."
+    }
+  },
+  {
+    "id": "EV-B-ALBANNAI2026",
+    "family": "B",
+    "title": "Combined CBT and sound therapy for chronic tinnitus (meta-analysis)",
+    "design": "Systematic review and meta-analysis (4 RCTs, 1 cohort)",
+    "population": "610 adults with chronic subjective tinnitus",
+    "condition": "tinnitus",
+    "goal": null,
+    "intervention": "CBT plus sound therapy",
+    "comparator": "Sound therapy alone / standard care",
+    "parameters": {
+      "spectrum": "unknown: not reported in abstract; requires full-text extraction",
+      "carrierHz": "unknown: not reported in abstract; requires full-text extraction",
+      "modulationHz": "unknown: not reported in abstract; requires full-text extraction",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "THI (RCTs only)",
+        "result": "MD -11.19 (95% CI -14.67 to -7.70) vs sound therapy alone, exceeding MCID",
+        "certainty": "preliminary per authors"
+      },
+      {
+        "measure": "Perceived loudness",
+        "result": "No significant difference (SMD -0.29, 95% CI -0.62 to 0.03)",
+        "certainty": "preliminary"
+      }
+    ],
+    "evidenceTier": "emerging",
+    "limitations": [
+      "Small number of studies",
+      "Includes one retrospective cohort"
+    ],
+    "adverseEvents": [
+      "unknown: not reported in abstract; requires full-text extraction"
+    ],
+    "sources": [
+      {
+        "citation": "Albannai N, Alraqum FF, Aladwani AN et al. (2026). Combined cognitive behavioral therapy and sound therapy for chronic tinnitus: a systematic review and meta-analysis. European archives of oto-rhino-laryngology : official journal of the European Federation of Oto-Rhino-Laryngological Societies (EUFOS) : affiliated with the German Society for Oto-Rhino-Laryngology - Head and Neck Surgery. 283:6201-6214.",
+        "doi": "10.1007/s00405-026-10445-z",
+        "url": "https://doi.org/10.1007/s00405-026-10445-z",
+        "pmid": "42472924"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "Sound therapy works best as part of care that includes CBT; benefits are on distress, not loudness.",
+      "whatItDoesNotSupport": "That sound alone reduces tinnitus loudness.",
+      "applicabilityToPlatform": "Supports signposting to CBT; sound alone is the weaker option."
+    }
+  },
+  {
+    "id": "EV-C-NASCIMENTO2024",
+    "family": "C",
+    "title": "Walking training with auditory cueing vs walking training alone in Parkinson's disease",
+    "design": "Systematic review and meta-analysis of 10 randomised trials (mean PEDro 5)",
+    "population": "309 ambulatory adults with Parkinson's disease",
+    "condition": "Parkinson's disease gait",
+    "goal": null,
+    "intervention": "Walking training plus auditory cueing",
+    "comparator": "Walking training alone",
+    "parameters": {
+      "spectrum": "n/a",
+      "carrierHz": "n/a",
+      "modulationHz": "n/a",
+      "tempoBpm": "unknown: not reported in abstract; requires full-text extraction (typically relative to baseline cadence; do not assume)",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "Walking speed",
+        "result": "+0.09 m/s (95% CI 0.02 to 0.15)",
+        "certainty": "low quality"
+      },
+      {
+        "measure": "Stride length",
+        "result": "~5 cm (95% CI -2 to 11), imprecise",
+        "certainty": "low"
+      }
+    ],
+    "evidenceTier": "emerging",
+    "limitations": [
+      "CI spans clinically trivial to worthwhile",
+      "Maintenance beyond intervention uncertain"
+    ],
+    "adverseEvents": [
+      "unknown: not reported in abstract; requires full-text extraction"
+    ],
+    "sources": [
+      {
+        "citation": "Nascimento LR, Boening A, Rocha RJ et al. (2024). Walking training with auditory cueing improves walking speed more than walking training alone in ambulatory people with Parkinson's disease: a systematic review. Journal of physiotherapy. 70:208-215.",
+        "doi": "10.1016/j.jphys.2024.06.004",
+        "url": "https://doi.org/10.1016/j.jphys.2024.06.004",
+        "pmid": "38897907"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "Auditory cueing added to supervised walking training may improve speed slightly.",
+      "whatItDoesNotSupport": "Unsupervised home cueing; freezing, falls, or balance benefit.",
+      "applicabilityToPlatform": "Evidence is within walking-training programs; fall risk makes unsupervised use a safety issue."
+    }
+  },
+  {
+    "id": "EV-C-STONSAOVAPAK2026",
+    "family": "C",
+    "title": "External sensory cueing on gait in Parkinson's disease (network meta-analysis)",
+    "design": "Systematic review and network meta-analysis of 33 RCTs",
+    "population": "1,118 people with Parkinson's disease",
+    "condition": "Parkinson's disease gait",
+    "goal": null,
+    "intervention": "Visual, auditory, somatosensory, combined cueing",
+    "comparator": "Control / other cue types",
+    "parameters": {
+      "spectrum": "unknown: not reported in abstract; requires full-text extraction",
+      "carrierHz": "unknown: not reported in abstract; requires full-text extraction",
+      "modulationHz": "unknown: not reported in abstract; requires full-text extraction",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "Stride length (auditory)",
+        "result": "MD 5.25 cm (95% CI 0.43 to 10.06)",
+        "certainty": "heterogeneity I² 64–90%"
+      },
+      {
+        "measure": "Gait velocity",
+        "result": "Significant for somatosensory and visual; auditory not reported as significant",
+        "certainty": "heterogeneity"
+      }
+    ],
+    "evidenceTier": "emerging",
+    "limitations": [
+      "Substantial heterogeneity",
+      "Auditory cues ranked below visual and somatosensory"
+    ],
+    "adverseEvents": [
+      "unknown: not reported in abstract; requires full-text extraction"
+    ],
+    "sources": [
+      {
+        "citation": "Stonsaovapak C, Koonalinthip N, Koonalintip P et al. (2026). External sensory cueing on gait in Parkinson's disease: a systematic review and network meta-analysis. Journal of neurology. 273.",
+        "doi": "10.1007/s00415-026-13857-3",
+        "url": "https://doi.org/10.1007/s00415-026-13857-3",
+        "pmid": "42174211"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "A small stride-length effect for auditory cues.",
+      "whatItDoesNotSupport": "Auditory cueing being the best cue type.",
+      "applicabilityToPlatform": "Contradicts assuming audio is the optimal modality."
+    }
+  },
+  {
+    "id": "EV-C-YE2022",
+    "family": "C",
+    "title": "RAS and gait recovery in Parkinson's disease (meta-analysis of 18 RCTs)",
+    "design": "Systematic review and meta-analysis",
+    "population": "774 people with Parkinson's disease",
+    "condition": "Parkinson's disease gait",
+    "goal": null,
+    "intervention": "Rhythmic auditory stimulation",
+    "comparator": "Control",
+    "parameters": {
+      "spectrum": "unknown: not reported in abstract; requires full-text extraction",
+      "carrierHz": "unknown: not reported in abstract; requires full-text extraction",
+      "modulationHz": "unknown: not reported in abstract; requires full-text extraction",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "Stride length, gait speed, freezing events, UPDRS-III, PDQL",
+        "result": "Statistically significant improvements reported",
+        "certainty": "not GRADE-rated in abstract"
+      }
+    ],
+    "evidenceTier": "emerging",
+    "limitations": [
+      "Effect sizes not given in abstract",
+      "p-values without magnitude"
+    ],
+    "adverseEvents": [
+      "unknown: not reported in abstract; requires full-text extraction"
+    ],
+    "sources": [
+      {
+        "citation": "Ye X, Li L, He R et al. (2022). Rhythmic auditory stimulation promotes gait recovery in Parkinson's patients: A systematic review and meta-analysis. Frontiers in neurology. 13:940419.",
+        "doi": "10.3389/fneur.2022.940419",
+        "url": "https://doi.org/10.3389/fneur.2022.940419",
+        "pmid": "35968291"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "Consistent direction of benefit in trials.",
+      "whatItDoesNotSupport": "Clinical meaningfulness (magnitudes absent in abstract).",
+      "applicabilityToPlatform": "Supervised protocols."
+    }
+  },
+  {
+    "id": "EV-C-HARRISON2023",
+    "family": "C",
+    "title": "Auditory cues and gait variability in Parkinson's disease and older adults (systematic review)",
+    "design": "Systematic review of 23 papers",
+    "population": "People with Parkinson's disease; healthy older adults",
+    "condition": "Parkinson's disease gait",
+    "goal": null,
+    "intervention": "External rhythmic auditory stimulation",
+    "comparator": "Uncued walking",
+    "parameters": {
+      "spectrum": "unknown: not reported in abstract; requires full-text extraction",
+      "carrierHz": "unknown: not reported in abstract; requires full-text extraction",
+      "modulationHz": "unknown: not reported in abstract; requires full-text extraction",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "Gait variability",
+        "result": "Varied response in PD; healthy older adults tended to increase variability; cue rates below preferred cadence tend to increase variability",
+        "certainty": "narrative"
+      }
+    ],
+    "evidenceTier": "emerging",
+    "limitations": [
+      "Narrative synthesis"
+    ],
+    "adverseEvents": [
+      "unknown: not reported in abstract; requires full-text extraction"
+    ],
+    "sources": [
+      {
+        "citation": "Harrison EC, Earhart GM (2023). The effect of auditory cues on gait variability in people with Parkinson's disease and older adults: a systematic review. Neurodegenerative disease management. 13:113-128.",
+        "doi": "10.2217/nmt-2021-0050",
+        "url": "https://doi.org/10.2217/nmt-2021-0050",
+        "pmid": "36695189"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "SAFETY: wrong cue rates can increase gait variability, which is linked to fall risk.",
+      "whatItDoesNotSupport": "That any fixed tempo is safe for everyone.",
+      "applicabilityToPlatform": "Key safety evidence against a self-serve tempo slider."
+    }
+  },
+  {
+    "id": "EV-C-COSENTINO2023",
+    "family": "C",
+    "title": "Cueing and freezing of gait in Parkinson's disease (meta-analysis)",
+    "design": "Systematic review with meta-analysis of 33 repeated-measures studies",
+    "population": "People with Parkinson's disease and freezing of gait",
+    "condition": "Parkinson's disease freezing of gait",
+    "goal": null,
+    "intervention": "Visual, auditory cues",
+    "comparator": "Uncued",
+    "parameters": {
+      "spectrum": "unknown: not reported in abstract; requires full-text extraction",
+      "carrierHz": "unknown: not reported in abstract; requires full-text extraction",
+      "modulationHz": "unknown: not reported in abstract; requires full-text extraction",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "Freezing-related parameters",
+        "result": "Some benefits (e.g. turning time) with auditory and visual cues; questions remain",
+        "certainty": "not rated"
+      }
+    ],
+    "evidenceTier": "emerging",
+    "limitations": [
+      "Repeated-measures designs, not RCTs"
+    ],
+    "adverseEvents": [
+      "unknown: not reported in abstract; requires full-text extraction"
+    ],
+    "sources": [
+      {
+        "citation": "Cosentino C, Putzolu M, Mezzarobba S et al. (2023). One cue does not fit all: A systematic review with meta-analysis of the effectiveness of cueing on freezing of gait in Parkinson's disease. Neuroscience and biobehavioral reviews. 150:105189.",
+        "doi": "10.1016/j.neubiorev.2023.105189",
+        "url": "https://doi.org/10.1016/j.neubiorev.2023.105189",
+        "pmid": "37086934"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "Cue effects differ by task and medication state.",
+      "whatItDoesNotSupport": "'One cue fits all'.",
+      "applicabilityToPlatform": "Personalization needs clinician input."
+    }
+  },
+  {
+    "id": "EV-C-WANG2022",
+    "family": "C",
+    "title": "RAS for motor function and balance after stroke (meta-analysis)",
+    "design": "Systematic review (22 studies) and meta-analysis (18)",
+    "population": "Stroke survivors",
+    "condition": "post-stroke gait",
+    "goal": null,
+    "intervention": "Rhythmic auditory stimulation",
+    "comparator": "Conventional treatment",
+    "parameters": {
+      "spectrum": "unknown: not reported in abstract; requires full-text extraction",
+      "carrierHz": "unknown: not reported in abstract; requires full-text extraction",
+      "modulationHz": "unknown: not reported in abstract; requires full-text extraction",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "Gait velocity",
+        "result": "SMD 0.99 (95% CI 0.43 to 1.55)",
+        "certainty": "GRADE low to moderate across outcomes"
+      },
+      {
+        "measure": "Step cadence",
+        "result": "MD 5.16 (95% CI 4.17 to 6.14)",
+        "certainty": "low/moderate"
+      }
+    ],
+    "evidenceTier": "emerging",
+    "limitations": [
+      "Funnel asymmetry; heterogeneity"
+    ],
+    "adverseEvents": [
+      "unknown: not reported in abstract; requires full-text extraction"
+    ],
+    "sources": [
+      {
+        "citation": "Wang L, Peng JL, Xiang W et al. (2022). Effects of rhythmic auditory stimulation on motor function and balance ability in stroke: A systematic review and meta-analysis of clinical randomized controlled studies. Frontiers in neuroscience. 16:1043575.",
+        "doi": "10.3389/fnins.2022.1043575",
+        "url": "https://doi.org/10.3389/fnins.2022.1043575",
+        "pmid": "36466174"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "Gait benefits of RAS in stroke rehabilitation programs.",
+      "whatItDoesNotSupport": "Transfer to Parkinson's or other populations; unsupervised home use.",
+      "applicabilityToPlatform": "Supervised rehabilitation."
+    }
+  },
+  {
+    "id": "EV-C-GONZALEZ2024",
+    "family": "C",
+    "title": "RAS and functional ambulation after stroke (systematic review)",
+    "design": "Systematic review of 21 articles",
+    "population": "948 stroke survivors",
+    "condition": "post-stroke gait",
+    "goal": null,
+    "intervention": "RAS / music-based RAS",
+    "comparator": "Conventional treatment; other complementary therapies",
+    "parameters": {
+      "spectrum": "unknown: not reported in abstract; requires full-text extraction",
+      "carrierHz": "unknown: not reported in abstract; requires full-text extraction",
+      "modulationHz": "unknown: not reported in abstract; requires full-text extraction",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "Walking and balance",
+        "result": "Improvements vs baseline and conventional care; functional ambulation inconsistently reported",
+        "certainty": "high risk of bias"
+      }
+    ],
+    "evidenceTier": "emerging",
+    "limitations": [
+      "High risk of bias",
+      "Heterogeneous interventions and durations"
+    ],
+    "adverseEvents": [
+      "unknown: not reported in abstract; requires full-text extraction"
+    ],
+    "sources": [
+      {
+        "citation": "Gonzalez-Hoelling S, Reig-García G, Bertran-Noguer C, Suñer-Soler R (2024). The effects of rhythmic auditory stimulation on functional ambulation after stroke: a systematic review. BMC complementary medicine and therapies. 24:45.",
+        "doi": "10.1186/s12906-023-04310-3",
+        "url": "https://doi.org/10.1186/s12906-023-04310-3",
+        "pmid": "38245704"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "Direction of benefit.",
+      "whatItDoesNotSupport": "Superiority over other complementary therapies.",
+      "applicabilityToPlatform": "Supervised rehabilitation."
+    }
+  },
+  {
+    "id": "EV-D-HOLE2015",
+    "family": "D",
+    "title": "Music for postoperative recovery in adults (Lancet meta-analysis, 73 RCTs)",
+    "design": "Systematic review and meta-analysis",
+    "population": "Adults undergoing surgery",
+    "condition": "perioperative pain and anxiety",
+    "goal": null,
+    "intervention": "Music (choice, timing and duration varied)",
+    "comparator": "Routine care, headphones without music, white noise, bed rest",
+    "parameters": {
+      "spectrum": "unknown: not reported in abstract; requires full-text extraction",
+      "carrierHz": "unknown: not reported in abstract; requires full-text extraction",
+      "modulationHz": "unknown: not reported in abstract; requires full-text extraction",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "Postoperative pain",
+        "result": "SMD -0.77 (95% CI -0.99 to -0.56)",
+        "certainty": "not GRADE-rated in abstract"
+      },
+      {
+        "measure": "Anxiety",
+        "result": "SMD -0.68 (95% CI -0.95 to -0.41)",
+        "certainty": ""
+      },
+      {
+        "measure": "Analgesia use",
+        "result": "SMD -0.37 (95% CI -0.54 to -0.20)",
+        "certainty": ""
+      },
+      {
+        "measure": "Length of stay",
+        "result": "No difference",
+        "certainty": ""
+      }
+    ],
+    "evidenceTier": "moderate",
+    "limitations": [
+      "Blinding largely impossible for subjective outcomes",
+      "Heterogeneous music and timing"
+    ],
+    "adverseEvents": [
+      "unknown: not reported in abstract; requires full-text extraction"
+    ],
+    "sources": [
+      {
+        "citation": "Hole J, Hirsch M, Ball E et al. (2015). Music as an aid for postoperative recovery in adults: a systematic review and meta-analysis. Lancet (London, England). 386:1659-71.",
+        "doi": "10.1016/S0140-6736(15)60169-6",
+        "url": "https://doi.org/10.1016/S0140-6736(15)60169-6",
+        "pmid": "26277246"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "Music listening as an adjunct around surgery, in clinical settings.",
+      "whatItDoesNotSupport": "Chronic pain treatment; replacement of analgesia; home consumer claims.",
+      "applicabilityToPlatform": "Perioperative clinical context; consumer app is not a surgical setting."
+    }
+  },
+  {
+    "id": "EV-D-KUHLMANN2018",
+    "family": "D",
+    "title": "Music interventions for anxiety and pain in surgery (meta-analysis, 92 RCTs)",
+    "design": "Systematic review (92 RCTs) and meta-analysis (81)",
+    "population": "7,385 adult surgical patients",
+    "condition": "perioperative pain and anxiety",
+    "goal": null,
+    "intervention": "Perioperative music",
+    "comparator": "Control",
+    "parameters": {
+      "spectrum": "unknown: not reported in abstract; requires full-text extraction",
+      "carrierHz": "unknown: not reported in abstract; requires full-text extraction",
+      "modulationHz": "unknown: not reported in abstract; requires full-text extraction",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "Anxiety",
+        "result": "SMD -0.69 (95% CI -0.88 to -0.50), ~21 mm on 100-mm VAS",
+        "certainty": "moderate-to-high risk of bias"
+      },
+      {
+        "measure": "Pain",
+        "result": "SMD -0.50 (95% CI -0.66 to -0.34), ~10 mm on VAS",
+        "certainty": "moderate-to-high risk of bias"
+      }
+    ],
+    "evidenceTier": "moderate",
+    "limitations": [
+      "Moderate-to-high risk of bias"
+    ],
+    "adverseEvents": [
+      "unknown: not reported in abstract; requires full-text extraction"
+    ],
+    "sources": [
+      {
+        "citation": "Kühlmann AYR, de Rooij A, Kroese LF et al. (2018). Meta-analysis evaluating music interventions for anxiety and pain in surgery. The British journal of surgery. 105:773-783.",
+        "doi": "10.1002/bjs.10853",
+        "url": "https://doi.org/10.1002/bjs.10853",
+        "pmid": "29665028"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "Consistent perioperative anxiety/pain reduction.",
+      "whatItDoesNotSupport": "Effects outside surgery.",
+      "applicabilityToPlatform": "Clinical perioperative context."
+    }
+  },
+  {
+    "id": "EV-D-BRADT2013",
+    "family": "D",
+    "title": "Music interventions for preoperative anxiety (Cochrane)",
+    "design": "Cochrane systematic review",
+    "population": "Adults awaiting surgery",
+    "condition": "preoperative anxiety",
+    "goal": null,
+    "intervention": "Music listening",
+    "comparator": "Standard care / other",
+    "parameters": {
+      "spectrum": "unknown: not reported in abstract; requires full-text extraction",
+      "carrierHz": "unknown: not reported in abstract; requires full-text extraction",
+      "modulationHz": "unknown: not reported in abstract; requires full-text extraction",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "Preoperative anxiety",
+        "result": "May have a beneficial effect",
+        "certainty": "high risk of bias (lack of blinding)"
+      }
+    ],
+    "evidenceTier": "moderate",
+    "limitations": [
+      "High risk of bias"
+    ],
+    "adverseEvents": [
+      "No adverse effects identified (as reported)"
+    ],
+    "sources": [
+      {
+        "citation": "Bradt J, Dileo C, Shim M (2013). Music interventions for preoperative anxiety. The Cochrane database of systematic reviews. 2013:CD006908.",
+        "doi": "10.1002/14651858.CD006908.pub2",
+        "url": "https://doi.org/10.1002/14651858.CD006908.pub2",
+        "pmid": "23740695"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "Music listening may reduce preoperative anxiety.",
+      "whatItDoesNotSupport": "Generalised anxiety disorder treatment (Constitution §1.6).",
+      "applicabilityToPlatform": "Clinical preoperative context."
+    }
+  },
+  {
+    "id": "EV-D-AALBERS2017",
+    "family": "D",
+    "title": "Music therapy for depression (Cochrane)",
+    "design": "Cochrane systematic review and meta-analysis",
+    "population": "People with depression",
+    "condition": "depression",
+    "goal": null,
+    "intervention": "Music therapy delivered by trained therapists, added to treatment as usual",
+    "comparator": "Treatment as usual",
+    "parameters": {
+      "spectrum": "unknown: not reported in abstract; requires full-text extraction",
+      "carrierHz": "unknown: not reported in abstract; requires full-text extraction",
+      "modulationHz": "unknown: not reported in abstract; requires full-text extraction",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "Depressive symptoms (short-term)",
+        "result": "Short-term benefit when added to treatment as usual",
+        "certainty": "see full text"
+      }
+    ],
+    "evidenceTier": "emerging",
+    "limitations": [
+      "Therapist-delivered music therapy, not passive listening"
+    ],
+    "adverseEvents": [
+      "unknown: not reported in abstract; requires full-text extraction"
+    ],
+    "sources": [
+      {
+        "citation": "Aalbers S, Fusar-Poli L, Freeman RE et al. (2017). Music therapy for depression. The Cochrane database of systematic reviews. 11:CD004517.",
+        "doi": "10.1002/14651858.CD004517.pub3",
+        "url": "https://doi.org/10.1002/14651858.CD004517.pub3",
+        "pmid": "29144545"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "Therapist-delivered music therapy as an add-on.",
+      "whatItDoesNotSupport": "Passive music listening in an app treating depression.",
+      "applicabilityToPlatform": "LOW: intervention is a clinical therapy, not playback."
+    }
+  },
+  {
+    "id": "EV-D-VANDERSTEEN2025",
+    "family": "D",
+    "title": "Music-based therapeutic interventions for people with dementia (Cochrane 2025)",
+    "design": "Cochrane systematic review",
+    "population": "People with dementia (mostly care settings)",
+    "condition": "dementia",
+    "goal": null,
+    "intervention": "At least five sessions of music-based therapeutic intervention",
+    "comparator": "Usual care; other activities",
+    "parameters": {
+      "spectrum": "unknown: not reported in abstract; requires full-text extraction",
+      "carrierHz": "unknown: not reported in abstract; requires full-text extraction",
+      "modulationHz": "unknown: not reported in abstract; requires full-text extraction",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "Depressive symptoms (end of treatment, vs usual care)",
+        "result": "Probably improves",
+        "certainty": "moderate (as worded 'probably')"
+      },
+      {
+        "measure": "Long-term (≥4 weeks after treatment)",
+        "result": "No evidence of effects",
+        "certainty": "low/very low"
+      }
+    ],
+    "evidenceTier": "moderate",
+    "limitations": [
+      "No long-term effects",
+      "Adverse effects inconsistently reported"
+    ],
+    "adverseEvents": [
+      "unknown: not reported in abstract; requires full-text extraction"
+    ],
+    "sources": [
+      {
+        "citation": "van der Steen JT, van der Wouden JC, Methley AM et al. (2025). Music-based therapeutic interventions for people with dementia. The Cochrane database of systematic reviews. 3:CD003477.",
+        "doi": "10.1002/14651858.CD003477.pub5",
+        "url": "https://doi.org/10.1002/14651858.CD003477.pub5",
+        "pmid": "40049590"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "Short-term mood/behaviour benefits of structured music-based interventions in dementia care.",
+      "whatItDoesNotSupport": "Slowing or reversing dementia; cognitive benefit.",
+      "applicabilityToPlatform": "Caregiver/therapist-structured; not autonomous app use."
+    }
+  },
+  {
+    "id": "EV-D-MAGEE2017",
+    "family": "D",
+    "title": "Music interventions for acquired brain injury (Cochrane)",
+    "design": "Cochrane systematic review",
+    "population": "People with acquired brain injury (mostly stroke)",
+    "condition": "acquired brain injury rehabilitation",
+    "goal": null,
+    "intervention": "Music interventions incl. RAS",
+    "comparator": "Standard care",
+    "parameters": {
+      "spectrum": "unknown: not reported in abstract; requires full-text extraction",
+      "carrierHz": "unknown: not reported in abstract; requires full-text extraction",
+      "modulationHz": "unknown: not reported in abstract; requires full-text extraction",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "Stroke-specific QoL with RAS",
+        "result": "0.89 SD improvement (95% CI 0.32 to 1.46; 2 trials, 53 participants)",
+        "certainty": "low"
+      }
+    ],
+    "evidenceTier": "emerging",
+    "limitations": [
+      "Most studies high risk of bias"
+    ],
+    "adverseEvents": [
+      "unknown: not reported in abstract; requires full-text extraction"
+    ],
+    "sources": [
+      {
+        "citation": "Magee WL, Clark I, Tamplin J et al. (2017). Music interventions for acquired brain injury. The Cochrane database of systematic reviews. 1:CD006787.",
+        "doi": "10.1002/14651858.CD006787.pub3",
+        "url": "https://doi.org/10.1002/14651858.CD006787.pub3",
+        "pmid": "28103638"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "Possible benefits for gait timing and communication after stroke.",
+      "whatItDoesNotSupport": "Recommendations for clinical practice (authors say more RCTs needed).",
+      "applicabilityToPlatform": "Clinical rehabilitation."
+    }
+  },
+  {
+    "id": "EV-D-PANDO2026",
+    "family": "D",
+    "title": "Music-based interventions for chronic pain (Cochrane protocol, 2026)",
+    "design": "Cochrane review PROTOCOL (no results)",
+    "population": "Adults with pain >12 weeks",
+    "condition": "chronic pain",
+    "goal": null,
+    "intervention": "Music-based interventions",
+    "comparator": "Active care, placebo, no treatment",
+    "parameters": {
+      "spectrum": "unknown: not reported in abstract; requires full-text extraction",
+      "carrierHz": "unknown: not reported in abstract; requires full-text extraction",
+      "modulationHz": "unknown: not reported in abstract; requires full-text extraction",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "n/a",
+        "result": "Protocol only; no results yet",
+        "certainty": "n/a"
+      }
+    ],
+    "evidenceTier": "unsupported",
+    "limitations": [
+      "No results; evidence gap"
+    ],
+    "adverseEvents": [
+      "unknown: not reported in abstract; requires full-text extraction"
+    ],
+    "sources": [
+      {
+        "citation": "Pando-Naude V, Howlin C, Bradt J et al. (2026). Music-based interventions for chronic pain management. The Cochrane database of systematic reviews. 5:CD016354.",
+        "doi": "10.1002/14651858.CD016354",
+        "url": "https://doi.org/10.1002/14651858.CD016354",
+        "pmid": "42138335"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "That a rigorous review is underway.",
+      "whatItDoesNotSupport": "Any chronic pain claim now.",
+      "applicabilityToPlatform": "Watch for publication; re-review trigger."
+    }
+  },
+  {
+    "id": "EV-E-INGENDOH2023",
+    "family": "E",
+    "title": "Binaural beats and EEG entrainment (systematic review)",
+    "design": "Systematic review of 14 EEG studies",
+    "population": "Human participants (details in full text)",
+    "condition": null,
+    "goal": "mechanism",
+    "intervention": "Binaural beat stimulation",
+    "comparator": "Varied",
+    "parameters": {
+      "spectrum": "unknown: not reported in abstract; requires full-text extraction",
+      "carrierHz": "unknown: not reported in abstract; requires full-text extraction",
+      "modulationHz": "unknown: not reported in abstract; requires full-text extraction",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "EEG entrainment at beat frequency",
+        "result": "5 studies consistent with entrainment, 8 contradictory, 1 mixed",
+        "certainty": "inconsistent; heterogeneous methods"
+      }
+    ],
+    "evidenceTier": "evidence-against",
+    "limitations": [
+      "Heterogeneous implementations and EEG analyses"
+    ],
+    "adverseEvents": [
+      "unknown: not reported in abstract; requires full-text extraction"
+    ],
+    "sources": [
+      {
+        "citation": "Ingendoh RM, Posny ES, Heine A (2023). Binaural beats to entrain the brain? A systematic review of the effects of binaural beat stimulation on brain oscillatory activity, and the implications for psychological research and intervention. PloS one. 18:e0286023.",
+        "doi": "10.1371/journal.pone.0286023",
+        "url": "https://doi.org/10.1371/journal.pone.0286023",
+        "pmid": "37205669"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "That brainwave entrainment by binaural beats is NOT consistently demonstrated.",
+      "whatItDoesNotSupport": "Any 'brainwave' or 'entrainment' claim.",
+      "applicabilityToPlatform": "Mechanism claims must not be made."
+    }
+  },
+  {
+    "id": "EV-E-GARCIA2018",
+    "family": "E",
+    "title": "Binaural beats for cognition, anxiety and pain perception (meta-analysis)",
+    "design": "Meta-analysis of 22 studies",
+    "population": "Varied (details in full text)",
+    "condition": null,
+    "goal": "cognition/anxiety/pain",
+    "intervention": "Binaural beats",
+    "comparator": "Varied",
+    "parameters": {
+      "spectrum": "unknown: not reported in abstract; requires full-text extraction",
+      "carrierHz": "unknown: not reported in abstract; requires full-text extraction",
+      "modulationHz": "unknown: not reported in abstract; requires full-text extraction",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "Combined outcomes",
+        "result": "g = 0.45 (35 effect sizes)",
+        "certainty": "not GRADE-rated"
+      }
+    ],
+    "evidenceTier": "emerging",
+    "limitations": [
+      "Mixed outcomes pooled",
+      "Publication bias not stated in abstract"
+    ],
+    "adverseEvents": [
+      "unknown: not reported in abstract; requires full-text extraction"
+    ],
+    "sources": [
+      {
+        "citation": "Garcia-Argibay M, Santed MA, Reales JM (2018). Efficacy of binaural auditory beats in cognition, anxiety, and pain perception: a meta-analysis. Psychological research. 83:357-372.",
+        "doi": "10.1007/s00426-018-1066-8",
+        "url": "https://doi.org/10.1007/s00426-018-1066-8",
+        "pmid": "30073406"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "A pooled moderate effect across mixed outcomes.",
+      "whatItDoesNotSupport": "Any specific clinical indication.",
+      "applicabilityToPlatform": "Low: mixed outcomes."
+    }
+  },
+  {
+    "id": "EV-E-XIONG2025",
+    "family": "E",
+    "title": "Binaural beats for perioperative anxiety and pain (meta-analysis, 15 RCTs)",
+    "design": "Systematic review and meta-analysis",
+    "population": "Surgical patients",
+    "condition": "perioperative anxiety",
+    "goal": null,
+    "intervention": "Perioperative binaural beat audio",
+    "comparator": "Blank audio; non-binaural audio",
+    "parameters": {
+      "spectrum": "unknown: not reported in abstract; requires full-text extraction",
+      "carrierHz": "unknown: not reported in abstract; requires full-text extraction",
+      "modulationHz": "unknown: not reported in abstract; requires full-text extraction",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "Anxiety vs blank audio",
+        "result": "SMD -1.38 (95% CI -1.89 to -0.87), I² 91.6%",
+        "certainty": "not GRADE-rated; very high heterogeneity"
+      },
+      {
+        "measure": "Anxiety vs non-BB audio",
+        "result": "SMD -1.01 (95% CI -1.99 to -0.03), I² 95.4%",
+        "certainty": "very high heterogeneity"
+      }
+    ],
+    "evidenceTier": "emerging",
+    "limitations": [
+      "Extreme heterogeneity",
+      "Effect vs non-binaural audio has a CI close to null"
+    ],
+    "adverseEvents": [
+      "unknown: not reported in abstract; requires full-text extraction"
+    ],
+    "sources": [
+      {
+        "citation": "Xiong J, Jiang X, Cai B et al. (2025). Binaural beats for perioperative anxiety and pain: A systematic review and meta-analysis. Complementary therapies in medicine. 95:103299.",
+        "doi": "10.1016/j.ctim.2025.103299",
+        "url": "https://doi.org/10.1016/j.ctim.2025.103299",
+        "pmid": "41176178"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "Low-confidence perioperative signal.",
+      "whatItDoesNotSupport": "Mechanism via 'cortical entrainment' (see EV-E-INGENDOH2023); general anxiety.",
+      "applicabilityToPlatform": "Clinical perioperative."
+    }
+  },
+  {
+    "id": "EV-E-SHAMSI2024",
+    "family": "E",
+    "title": "Binaural beats and pain perception (systematic review, GRADE)",
+    "design": "Systematic review of 16 RCTs, RoB 2, GRADE",
+    "population": "Adults with acute (13) or chronic (3) pain",
+    "condition": "pain",
+    "goal": null,
+    "intervention": "Binaural beats",
+    "comparator": "Varied",
+    "parameters": {
+      "spectrum": "unknown: not reported in abstract; requires full-text extraction",
+      "carrierHz": "unknown: not reported in abstract; requires full-text extraction",
+      "modulationHz": "unknown: not reported in abstract; requires full-text extraction",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "Pain perception",
+        "result": "Meta-analysis inappropriate; narrative",
+        "certainty": "low to very low; high risk of bias"
+      }
+    ],
+    "evidenceTier": "emerging",
+    "limitations": [
+      "High risk of bias",
+      "Too heterogeneous to pool"
+    ],
+    "adverseEvents": [
+      "unknown: not reported in abstract; requires full-text extraction"
+    ],
+    "sources": [
+      {
+        "citation": "Shamsi F, Azadinia F, Shaygan M (2024). Does brain entrainment using binaural auditory beats affect pain perception in acute and chronic pain?: a systematic review. BMC complementary medicine and therapies. 24:34.",
+        "doi": "10.1186/s12906-024-04339-y",
+        "url": "https://doi.org/10.1186/s12906-024-04339-y",
+        "pmid": "38216943"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "Insufficient basis for pain claims.",
+      "whatItDoesNotSupport": "Chronic pain benefit.",
+      "applicabilityToPlatform": "Low."
+    }
+  },
+  {
+    "id": "EV-E-BASU2022",
+    "family": "E",
+    "title": "Binaural beats for memory and attention (meta-analysis)",
+    "design": "Meta-analysis (15 studies) with systematic review",
+    "population": "Varied",
+    "condition": null,
+    "goal": "focus",
+    "intervention": "Binaural beats",
+    "comparator": "Varied",
+    "parameters": {
+      "spectrum": "unknown: not reported in abstract; requires full-text extraction",
+      "carrierHz": "unknown: not reported in abstract; requires full-text extraction",
+      "modulationHz": "unknown: not reported in abstract; requires full-text extraction",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "Memory/attention",
+        "result": "g = 0.40; conflicting results by frequency band",
+        "certainty": "not rated"
+      }
+    ],
+    "evidenceTier": "emerging",
+    "limitations": [
+      "Conflicting theta/beta findings"
+    ],
+    "adverseEvents": [
+      "unknown: not reported in abstract; requires full-text extraction"
+    ],
+    "sources": [
+      {
+        "citation": "Basu S, Banerjee B (2022). Potential of binaural beats intervention for improving memory and attention: insights from meta-analysis and systematic review. Psychological research. 87:951-963.",
+        "doi": "10.1007/s00426-022-01706-7",
+        "url": "https://doi.org/10.1007/s00426-022-01706-7",
+        "pmid": "35842538"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "Mixed, small-to-moderate lab effects.",
+      "whatItDoesNotSupport": "ADHD treatment.",
+      "applicabilityToPlatform": "Low."
+    }
+  },
+  {
+    "id": "EV-E-FATIMA2026",
+    "family": "E",
+    "title": "Theta binaural beats for pain, cognition and anxiety (meta-analysis of RCTs)",
+    "design": "Systematic review (13 RCTs) and meta-analysis (4 for pain)",
+    "population": "630 adults (173 in pain meta-analysis)",
+    "condition": "pain",
+    "goal": null,
+    "intervention": "Theta (4–8 Hz) binaural beats",
+    "comparator": "Controls",
+    "parameters": {
+      "spectrum": "n/a",
+      "carrierHz": "unknown: not reported in abstract; requires full-text extraction",
+      "modulationHz": "4–8 Hz (theta band, beat frequency range as defined by the review)",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "stereo headphones implied by method; unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "Pain",
+        "result": "SMD -0.53 (95% CI -0.84 to -0.23), I² 0%",
+        "certainty": "low (GRADE)"
+      }
+    ],
+    "evidenceTier": "emerging",
+    "limitations": [
+      "Only 4 trials pooled"
+    ],
+    "adverseEvents": [
+      "unknown: not reported in abstract; requires full-text extraction"
+    ],
+    "sources": [
+      {
+        "citation": "Fatima I, Zaidi S, Sundus H et al. (2026). Efficacy of theta binaural beat therapy on pain, cognition and anxiety in adults: A systematic review and meta-analysis of randomized controlled trials. Explore (New York, N.Y.). 22:103471.",
+        "doi": "10.1016/j.explore.2026.103471",
+        "url": "https://doi.org/10.1016/j.explore.2026.103471",
+        "pmid": "42349368"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "Low-certainty pain signal.",
+      "whatItDoesNotSupport": "Any specific carrier or beat frequency recommendation.",
+      "applicabilityToPlatform": "Low."
+    }
+  },
+  {
+    "id": "EV-F-ANG2025",
+    "family": "F",
+    "title": "Gamma frequency auditory and visual stimulation in Alzheimer's disease (meta-analysis)",
+    "design": "Systematic review and meta-analysis of 11 controlled trials",
+    "population": "341 adults ≥50 with AD or MCI",
+    "condition": "Alzheimer's disease / MCI",
+    "goal": null,
+    "intervention": "Gamma-frequency audiovisual stimulation (GFAVS)",
+    "comparator": "Controls/sham",
+    "parameters": {
+      "spectrum": "unknown: not reported in abstract; requires full-text extraction",
+      "carrierHz": "unknown: not reported in abstract; requires full-text extraction",
+      "modulationHz": "unknown: not reported in abstract; requires full-text extraction",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "Cognitive function",
+        "result": "No significant improvement (SMD 0.16, 95% CI -0.36 to 0.68)",
+        "certainty": "high heterogeneity"
+      },
+      {
+        "measure": "Activities of daily living",
+        "result": "No significant improvement (SMD 0.53, 95% CI -1.26 to 2.33)",
+        "certainty": ""
+      },
+      {
+        "measure": "Structural brain measures",
+        "result": "SMD 1.74 (p = 0.02)",
+        "certainty": ""
+      }
+    ],
+    "evidenceTier": "mechanistic",
+    "limitations": [
+      "High heterogeneity",
+      "Mostly combined audio-visual devices, not audio alone"
+    ],
+    "adverseEvents": [
+      "Tinnitus risk increased (RR 6.46, P = 0.08; RD 0.16, P = 0.01) as reported"
+    ],
+    "sources": [
+      {
+        "citation": "Ang S, Zhang X, Hong J et al. (2025). The safety and efficacy of gamma frequency auditory and visual stimulation in the treatment of alzheimer's disease: a systematic review and meta-analysis. Translational psychiatry. 15:523.",
+        "doi": "10.1038/s41398-025-03788-4",
+        "url": "https://doi.org/10.1038/s41398-025-03788-4",
+        "pmid": "41381439"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "Biomarker/structural signals only.",
+      "whatItDoesNotSupport": "Cognitive or functional benefit; disease modification.",
+      "applicabilityToPlatform": "EXPERIMENTAL only; tinnitus signal is a safety concern for an audio product."
+    }
+  },
+  {
+    "id": "EV-F-WU2025",
+    "family": "F",
+    "title": "Gamma rhythm stimulation (brain and sensory) and cognition in AD (meta-analysis)",
+    "design": "Systematic review and meta-analysis of 8 studies",
+    "population": "291 participants with AD",
+    "condition": "Alzheimer's disease",
+    "goal": null,
+    "intervention": "Gamma stimulation (brain stimulation and sensory stimulation combined)",
+    "comparator": "Sham",
+    "parameters": {
+      "spectrum": "unknown: not reported in abstract; requires full-text extraction",
+      "carrierHz": "unknown: not reported in abstract; requires full-text extraction",
+      "modulationHz": "unknown: not reported in abstract; requires full-text extraction",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "Cognitive scores",
+        "result": "Large effects reported (e.g. MMSE SMD 3.09)",
+        "certainty": "not GRADE-rated; implausibly large effects need scrutiny"
+      }
+    ],
+    "evidenceTier": "emerging",
+    "limitations": [
+      "Pools brain stimulation (e.g. tACS) with sensory stimulation",
+      "Conflicts with EV-F-ANG2025"
+    ],
+    "adverseEvents": [
+      "unknown: not reported in abstract; requires full-text extraction"
+    ],
+    "sources": [
+      {
+        "citation": "Wu L, Wei Y, He K et al. (2025). The Effects and Safety of Gamma Rhythm Stimulation on Cognitive Function in Alzheimer's Disease: A Systematic Review and Meta-Analysis. Neurorehabilitation and neural repair. 39:1046-1059.",
+        "doi": "10.1177/15459683251360733",
+        "url": "https://doi.org/10.1177/15459683251360733",
+        "pmid": "40855942"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "Nothing specific to audio alone.",
+      "whatItDoesNotSupport": "Audio-only 40 Hz benefit.",
+      "applicabilityToPlatform": "Low; conflicting evidence."
+    }
+  },
+  {
+    "id": "EV-F-CHAN2022",
+    "family": "F",
+    "title": "40 Hz sensory stimulation in mild probable AD: feasibility and pilot studies",
+    "design": "Phase 1 feasibility and Phase 2A pilot",
+    "population": "Mild probable Alzheimer's dementia",
+    "condition": "Alzheimer's disease",
+    "goal": null,
+    "intervention": "Daily 40 Hz light and sound (GENUS device), 3 months",
+    "comparator": "Control device",
+    "parameters": {
+      "spectrum": "unknown: not reported in abstract; requires full-text extraction",
+      "carrierHz": "unknown: not reported in abstract; requires full-text extraction",
+      "modulationHz": "unknown: not reported in abstract; requires full-text extraction",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "EEG entrainment; atrophy; face-name recall; daily activity rhythm",
+        "result": "Entrainment observed; less ventricular dilation and hippocampal atrophy; better delayed recall",
+        "certainty": "pilot"
+      }
+    ],
+    "evidenceTier": "mechanistic",
+    "limitations": [
+      "Small pilot",
+      "Dedicated light+sound device, not phone/web audio"
+    ],
+    "adverseEvents": [
+      "unknown: not reported in abstract; requires full-text extraction"
+    ],
+    "sources": [
+      {
+        "citation": "Chan D, Suk HJ, Jackson BL et al. (2022). Gamma frequency sensory stimulation in mild probable Alzheimer's dementia patients: Results of feasibility and pilot studies. PloS one. 17:e0278412.",
+        "doi": "10.1371/journal.pone.0278412",
+        "url": "https://doi.org/10.1371/journal.pone.0278412",
+        "pmid": "36454969"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "Feasibility and entrainment with a dedicated device.",
+      "whatItDoesNotSupport": "Clinical efficacy; audio-only equivalence.",
+      "applicabilityToPlatform": "None for consumer web audio."
+    }
+  },
+  {
+    "id": "EV-F-DA2024",
+    "family": "F",
+    "title": "Gamma sensory stimulation and white matter in AD (OVERTURE subset)",
+    "design": "Randomized, sham-controlled trial subset analysis (N = 36–38)",
+    "population": "People with AD",
+    "condition": "Alzheimer's disease",
+    "goal": null,
+    "intervention": "Daily combined visual and auditory 40 Hz, 6 months",
+    "comparator": "Sham",
+    "parameters": {
+      "spectrum": "unknown: not reported in abstract; requires full-text extraction",
+      "carrierHz": "unknown: not reported in abstract; requires full-text extraction",
+      "modulationHz": "unknown: not reported in abstract; requires full-text extraction",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "White matter atrophy, myelin content",
+        "result": "Reduced loss vs sham",
+        "certainty": "small subset"
+      }
+    ],
+    "evidenceTier": "mechanistic",
+    "limitations": [
+      "Imaging surrogate outcomes"
+    ],
+    "adverseEvents": [
+      "unknown: not reported in abstract; requires full-text extraction"
+    ],
+    "sources": [
+      {
+        "citation": "Da X, Hempel E, Ou Y et al. (2024). Noninvasive Gamma Sensory Stimulation May Reduce White Matter and Myelin Loss in Alzheimer's Disease. Journal of Alzheimer's disease : JAD. 97:359-372.",
+        "doi": "10.3233/JAD-230506",
+        "url": "https://doi.org/10.3233/JAD-230506",
+        "pmid": "38073386"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "Imaging signal.",
+      "whatItDoesNotSupport": "Clinical benefit.",
+      "applicabilityToPlatform": "None for consumer audio."
+    }
+  },
+  {
+    "id": "EV-F-CHAN2025",
+    "family": "F",
+    "title": "Gamma sensory stimulation in mild AD: 2-year open-label extension (n = 5)",
+    "design": "Open-label extension, n = 5, external matched controls",
+    "population": "Mild AD",
+    "condition": "Alzheimer's disease",
+    "goal": null,
+    "intervention": "Daily 40 Hz audiovisual stimulation for 2 years",
+    "comparator": "Matched registry controls",
+    "parameters": {
+      "spectrum": "unknown: not reported in abstract; requires full-text extraction",
+      "carrierHz": "unknown: not reported in abstract; requires full-text extraction",
+      "modulationHz": "unknown: not reported in abstract; requires full-text extraction",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "MMSE/CDR/FAS; pTau217",
+        "result": "Less decline in LOAD patients; pTau217 fell in 2 patients",
+        "certainty": "very low (n=5, open-label)"
+      }
+    ],
+    "evidenceTier": "mechanistic",
+    "limitations": [
+      "n = 5; open label; external controls"
+    ],
+    "adverseEvents": [
+      "unknown: not reported in abstract; requires full-text extraction"
+    ],
+    "sources": [
+      {
+        "citation": "Chan D, de Weck G, Jackson BL et al. (2025). Gamma sensory stimulation in mild Alzheimer's dementia: An open-label extension study. Alzheimer's & dementia : the journal of the Alzheimer's Association. 21:e70792.",
+        "doi": "10.1002/alz.70792",
+        "url": "https://doi.org/10.1002/alz.70792",
+        "pmid": "41137616"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "Hypothesis generation.",
+      "whatItDoesNotSupport": "Any efficacy claim.",
+      "applicabilityToPlatform": "None."
+    }
+  },
+  {
+    "id": "EV-G-KANTOR2022",
+    "family": "G",
+    "title": "Low-frequency sound vibration and acute stress in students (pilot RCT)",
+    "design": "Pilot double-blinded RCT",
+    "population": "54 international university students",
+    "condition": null,
+    "goal": "stress",
+    "intervention": "Low-frequency sound vibration combined with music (vibroacoustic bed)",
+    "comparator": "Control group",
+    "parameters": {
+      "transducer": "vibroacoustic bed ('Vibrobed' keyword); unknown: not reported in abstract; requires full-text extraction",
+      "frequencyHz": "unknown: not reported in abstract; requires full-text extraction",
+      "amplitude": "unknown: not reported in abstract; requires full-text extraction",
+      "bodyCoupling": "lying on bed; unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "HRV (LF/HF, pNN50)",
+        "result": "Between-group improvement only for HRV",
+        "certainty": "pilot"
+      },
+      {
+        "measure": "VAS stress, muscle relaxation",
+        "result": "No between-group difference",
+        "certainty": "pilot"
+      }
+    ],
+    "evidenceTier": "emerging",
+    "limitations": [
+      "Pilot size",
+      "LFS combined with music; effect of vibration alone unknown"
+    ],
+    "adverseEvents": [
+      "unknown: not reported in abstract; requires full-text extraction"
+    ],
+    "sources": [
+      {
+        "citation": "Kantor J, Vilímek Z, Vítězník M et al. (2022). Effect of low frequency sound vibration on acute stress response in university students-Pilot randomized controlled trial. Frontiers in psychology. 13:980756.",
+        "doi": "10.3389/fpsyg.2022.980756",
+        "url": "https://doi.org/10.3389/fpsyg.2022.980756",
+        "pmid": "36312194"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "Pilot physiological signal with dedicated hardware.",
+      "whatItDoesNotSupport": "Phone or headphone equivalence; any consumer VAT protocol.",
+      "applicabilityToPlatform": "Requires body-coupled hardware."
+    }
+  },
+  {
+    "id": "EV-G-TIELL2025",
+    "family": "G",
+    "title": "Vibrotactile stimulation devices in Parkinson's disease (literature review)",
+    "design": "Literature review (49 studies, n = 1,352)",
+    "population": "Idiopathic Parkinson's disease",
+    "condition": "Parkinson's disease",
+    "goal": null,
+    "intervention": "Local vibration, whole-body vibration, physioacoustic vibration",
+    "comparator": "Varied",
+    "parameters": {
+      "spectrum": "unknown: not reported in abstract; requires full-text extraction",
+      "carrierHz": "unknown: not reported in abstract; requires full-text extraction",
+      "modulationHz": "unknown: not reported in abstract; requires full-text extraction",
+      "intensity": "unknown: not reported in abstract; requires full-text extraction",
+      "equipment": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "unknown: not reported in abstract; requires full-text extraction",
+      "sessionsPerWeek": "unknown: not reported in abstract; requires full-text extraction",
+      "totalDuration": "unknown: not reported in abstract; requires full-text extraction"
+    },
+    "outcomes": [
+      {
+        "measure": "Gait, balance, freezing, UPDRS-III",
+        "result": "78% of studies reported significant improvements",
+        "certainty": "narrative; heterogeneous protocols"
+      }
+    ],
+    "evidenceTier": "emerging",
+    "limitations": [
+      "Not a systematic review with risk-of-bias rating",
+      "Mixed device types"
+    ],
+    "adverseEvents": [
+      "unknown: not reported in abstract; requires full-text extraction"
+    ],
+    "sources": [
+      {
+        "citation": "Tiell SM, Davis BL (2025). A literature review on vibrotactile stimulation devices for individuals with Parkinson's disease. Clinical biomechanics (Bristol, Avon). 130:106676.",
+        "doi": "10.1016/j.clinbiomech.2025.106676",
+        "url": "https://doi.org/10.1016/j.clinbiomech.2025.106676",
+        "pmid": "41106014"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "Short-term motor signals with varied devices.",
+      "whatItDoesNotSupport": "Any specific VAT frequency/dose; consumer use.",
+      "applicabilityToPlatform": "Hardware-dependent."
+    }
+  },
+  {
+    "id": "EV-G-BAE2025",
+    "family": "G",
+    "title": "Transcranial vibroacoustic stimulation 20 vs 40 Hz in older adults (randomized comparative trial)",
+    "design": "Double-blind randomized comparative trial (20 Hz vs 40 Hz; no sham arm stated in abstract)",
+    "population": "Older adults",
+    "condition": "cognitive ageing",
+    "goal": null,
+    "intervention": "tVAS at 20 or 40 Hz, 30 min/day for 8 weeks",
+    "comparator": "Other frequency (no sham)",
+    "parameters": {
+      "transducer": "novel tVAS device; unknown: not reported in abstract; requires full-text extraction",
+      "frequencyHz": "20 or 40 Hz (as reported)",
+      "amplitude": "unknown: not reported in abstract; requires full-text extraction",
+      "bodyCoupling": "transcranial; unknown: not reported in abstract; requires full-text extraction",
+      "sessionDuration": "30 min/day, 8 weeks (as reported)"
+    },
+    "outcomes": [
+      {
+        "measure": "CERAD-K total",
+        "result": "Improved vs baseline in both groups",
+        "certainty": "no sham control; within-group changes"
+      }
+    ],
+    "evidenceTier": "emerging",
+    "limitations": [
+      "No sham/placebo arm",
+      "Several authors affiliated with device company (AriBio): potential conflict of interest"
+    ],
+    "adverseEvents": [
+      "unknown: not reported in abstract; requires full-text extraction"
+    ],
+    "sources": [
+      {
+        "citation": "Bae JH, Ha JY, Choung JJ et al. (2025). Improvement of neuropsychological and cognitive functions in older adults through transcranial vibroacoustic stimulation: a double blind, randomized, comparative trial. Frontiers in aging neuroscience. 17:1526088.",
+        "doi": "10.3389/fnagi.2025.1526088",
+        "url": "https://doi.org/10.3389/fnagi.2025.1526088",
+        "pmid": "40860215"
+      }
+    ],
+    "lastReviewed": "2026-09-29",
+    "reviewStatus": "draft",
+    "reviewFlags": [
+      "DRAFT",
+      "UNAPPROVED",
+      "REQUIRES_FULL_TEXT_EXTRACTION",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "extraction": {
+      "by": "Abstract-level extraction; full-text check pending",
+      "date": "2026-09-29",
+      "tierIsProposal": true,
+      "whatItSupports": "Nothing beyond feasibility.",
+      "whatItDoesNotSupport": "Efficacy (no sham).",
+      "applicabilityToPlatform": "Device-specific; not reproducible with consumer audio."
+    }
+  }
+]

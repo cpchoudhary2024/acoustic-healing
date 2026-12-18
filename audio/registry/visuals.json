@@ -1,0 +1,268 @@
+[
+  {
+    "id": "leaves",
+    "sourceUrl": "https://mixkit.co/free-stock-video/very-close-shot-of-the-leaves-of-a-tree-wet-18310/",
+    "downloadUrl": "https://assets.mixkit.co/videos/18310/18310-720.mp4",
+    "license": "Mixkit Stock Video Free License",
+    "licenseUrl": "https://mixkit.co/license/#videoFree",
+    "downloadDate": "2026-09-30",
+    "originalSha256": "707531d64513d0db62fb5c4a3e80eee96a3a9ad8ecf24f90c3469a95f23fb4a9",
+    "durationSec": 12.012,
+    "width": 1280,
+    "height": 720,
+    "poster": "/visuals/leaves.jpg",
+    "video": "/visuals/leaves.mp4",
+    "lowVideo": "/visuals/leaves-low.mp4",
+    "processing": [
+      "H.264, 24fps, 1280px and 640px, audio removed, JPEG poster"
+    ],
+    "costUsd": 0
+  },
+  {
+    "id": "forest-rain",
+    "sourceUrl": "https://mixkit.co/free-stock-video/gloomy-forest-full-of-trees-during-a-rainy-afternoon-22729/",
+    "downloadUrl": "https://assets.mixkit.co/videos/22729/22729-720.mp4",
+    "license": "Mixkit Stock Video Free License",
+    "licenseUrl": "https://mixkit.co/license/#videoFree",
+    "downloadDate": "2026-09-30",
+    "originalSha256": "915604ab9c3f9d5c2819c62d7e13e93e6808aac6bcca2e08e2b3d77b159d5e96",
+    "durationSec": 11.292,
+    "width": 1280,
+    "height": 720,
+    "poster": "/visuals/forest-rain.jpg",
+    "video": "/visuals/forest-rain.mp4",
+    "lowVideo": "/visuals/forest-rain-low.mp4",
+    "processing": [
+      "H.264, 24fps, 1280px and 640px, audio removed, JPEG poster"
+    ],
+    "costUsd": 0
+  },
+  {
+    "id": "rainforest",
+    "sourceUrl": "https://mixkit.co/free-stock-video/rain-in-the-wild-2717/",
+    "downloadUrl": "https://assets.mixkit.co/videos/2717/2717-720.mp4",
+    "license": "Mixkit Stock Video Free License",
+    "licenseUrl": "https://mixkit.co/license/#videoFree",
+    "downloadDate": "2026-09-30",
+    "originalSha256": "616f397c868e1b21a0b5ab513202d2344671f177a7b467fbee2717d01ab5e4e2",
+    "durationSec": 13.347,
+    "width": 1280,
+    "height": 720,
+    "poster": "/visuals/rainforest.jpg",
+    "video": "/visuals/rainforest.mp4",
+    "lowVideo": "/visuals/rainforest-low.mp4",
+    "processing": [
+      "H.264, 24fps, 1280px and 640px, audio removed, JPEG poster"
+    ],
+    "costUsd": 0
+  },
+  {
+    "id": "woodland",
+    "sourceUrl": "https://mixkit.co/free-stock-video/abundant-trees-in-a-jungle-5039/",
+    "downloadUrl": "https://assets.mixkit.co/videos/5039/5039-720.mp4",
+    "license": "Mixkit Stock Video Free License",
+    "licenseUrl": "https://mixkit.co/license/#videoFree",
+    "downloadDate": "2026-09-30",
+    "originalSha256": "64564d3e0044db686450bb0cf923715864425ab382dd6fcda6ef40e009fcb206",
+    "durationSec": 30.533,
+    "width": 1280,
+    "height": 720,
+    "poster": "/visuals/woodland.jpg",
+    "video": "/visuals/woodland.mp4",
+    "lowVideo": "/visuals/woodland-low.mp4",
+    "processing": [
+      "H.264, 24fps, 1280px and 640px, audio removed, JPEG poster"
+    ],
+    "costUsd": 0
+  },
+  {
+    "id": "wind",
+    "sourceUrl": "https://mixkit.co/free-stock-video/branches-swaying-in-the-wind-95/",
+    "downloadUrl": "https://assets.mixkit.co/videos/95/95-720.mp4",
+    "license": "Mixkit Stock Video Free License",
+    "licenseUrl": "https://mixkit.co/license/#videoFree",
+    "downloadDate": "2026-09-30",
+    "originalSha256": "22565692976926ae2100a25b92ff3521dea4bf2868e1e3cfb6984554b73df574",
+    "durationSec": 33.2,
+    "width": 1280,
+    "height": 720,
+    "poster": "/visuals/wind.jpg",
+    "video": "/visuals/wind.mp4",
+    "lowVideo": "/visuals/wind-low.mp4",
+    "processing": [
+      "H.264, 24fps, 1280px and 640px, audio removed, JPEG poster"
+    ],
+    "costUsd": 0
+  },
+  {
+    "id": "stream",
+    "sourceUrl": "https://mixkit.co/free-stock-video/water-crashes-among-rocks-570/",
+    "downloadUrl": "https://assets.mixkit.co/videos/570/570-720.mp4",
+    "license": "Mixkit Stock Video Free License",
+    "licenseUrl": "https://mixkit.co/license/#videoFree",
+    "downloadDate": "2026-09-30",
+    "originalSha256": "32fbcf02e9e5d932943b0adf3ebb9673012b318610e89769ed14fa8eb0316c7b",
+    "durationSec": 16.058,
+    "width": 1280,
+    "height": 720,
+    "poster": "/visuals/stream.jpg",
+    "video": "/visuals/stream.mp4",
+    "lowVideo": "/visuals/stream-low.mp4",
+    "processing": [
+      "H.264, 24fps, 1280px and 640px, audio removed, JPEG poster"
+    ],
+    "costUsd": 0
+  },
+  {
+    "id": "waterfall",
+    "sourceUrl": "https://mixkit.co/free-stock-video/waterfall-in-forest-2213/",
+    "downloadUrl": "https://assets.mixkit.co/videos/2213/2213-720.mp4",
+    "license": "Mixkit Stock Video Free License",
+    "licenseUrl": "https://mixkit.co/license/#videoFree",
+    "downloadDate": "2026-09-30",
+    "originalSha256": "3c5d1f550ecda94db9e3d7bc42074270dc94a989d2b676d21cd929df2efed479",
+    "durationSec": 15.015,
+    "width": 1280,
+    "height": 720,
+    "poster": "/visuals/waterfall.jpg",
+    "video": "/visuals/waterfall.mp4",
+    "lowVideo": "/visuals/waterfall-low.mp4",
+    "processing": [
+      "H.264, 24fps, 1280px and 640px, audio removed, JPEG poster"
+    ],
+    "costUsd": 0
+  },
+  {
+    "id": "ocean",
+    "sourceUrl": "https://mixkit.co/free-stock-video/turquoise-ocean-background-with-foaming-waves-2091/",
+    "downloadUrl": "https://assets.mixkit.co/videos/2091/2091-720.mp4",
+    "license": "Mixkit Stock Video Free License",
+    "licenseUrl": "https://mixkit.co/license/#videoFree",
+    "downloadDate": "2026-09-30",
+    "originalSha256": "9ed740605b4fbdb70ae5c668f87959ebc8e8a86d396af834894c323b82551cbc",
+    "durationSec": 31.74,
+    "width": 1280,
+    "height": 720,
+    "poster": "/visuals/ocean.jpg",
+    "video": "/visuals/ocean.mp4",
+    "lowVideo": "/visuals/ocean-low.mp4",
+    "processing": [
+      "H.264, 24fps, 1280px and 640px, audio removed, JPEG poster"
+    ],
+    "costUsd": 0
+  },
+  {
+    "id": "dusk",
+    "sourceUrl": "https://mixkit.co/free-stock-video/sunset-from-a-peaceful-beach-44496/",
+    "downloadUrl": "https://assets.mixkit.co/videos/44496/44496-720.mp4",
+    "license": "Mixkit Stock Video Free License",
+    "licenseUrl": "https://mixkit.co/license/#videoFree",
+    "downloadDate": "2026-09-30",
+    "originalSha256": "7a2e747d71fd95b8c59e8fecc19d4debd14af7b455f664720d9ac3f8719fdf7a",
+    "durationSec": 8.091,
+    "width": 1280,
+    "height": 720,
+    "poster": "/visuals/dusk.jpg",
+    "video": "/visuals/dusk.mp4",
+    "lowVideo": "/visuals/dusk-low.mp4",
+    "processing": [
+      "H.264, 24fps, 1280px and 640px, audio removed, JPEG poster"
+    ],
+    "costUsd": 0
+  },
+  {
+    "id": "night",
+    "sourceUrl": "https://mixkit.co/free-stock-video/starry-sky-framed-by-trees-100824/",
+    "downloadUrl": "https://assets.mixkit.co/z33z1y23g88ac2quct06u7yk0gjh",
+    "license": "Mixkit Stock Video Free License",
+    "licenseUrl": "https://mixkit.co/license/#videoFree",
+    "downloadDate": "2026-09-30",
+    "originalSha256": "bab2bb25725cef3cfe4d066707ba526d5380bb1a21554133f6ca36fd800b53ef",
+    "durationSec": 9.917,
+    "width": 1280,
+    "height": 720,
+    "poster": "/visuals/night.jpg",
+    "video": "/visuals/night.mp4",
+    "lowVideo": "/visuals/night-low.mp4",
+    "processing": [
+      "H.264, 24fps, 1280px and 640px, audio removed, JPEG poster"
+    ],
+    "costUsd": 0
+  },
+  {
+    "id": "fire",
+    "sourceUrl": "https://mixkit.co/free-stock-video/closeup-view-of-a-fireplace-2709/",
+    "downloadUrl": "https://assets.mixkit.co/videos/2709/2709-720.mp4",
+    "license": "Mixkit Stock Video Free License",
+    "licenseUrl": "https://mixkit.co/license/#videoFree",
+    "downloadDate": "2026-09-30",
+    "originalSha256": "53329735d5e8b5d29f511702369a4d55083c6e546f75ca3723ad9328c98ae8cc",
+    "durationSec": 14.264,
+    "width": 1280,
+    "height": 720,
+    "poster": "/visuals/fire.jpg",
+    "video": "/visuals/fire.mp4",
+    "lowVideo": "/visuals/fire-low.mp4",
+    "processing": [
+      "H.264, 24fps, 1280px and 640px, audio removed, JPEG poster"
+    ],
+    "costUsd": 0
+  },
+  {
+    "id": "underwater",
+    "sourceUrl": "https://mixkit.co/free-stock-video/waves-lines-of-light-underwater-in-a-pool-1280/",
+    "downloadUrl": "https://assets.mixkit.co/videos/1280/1280-720.mp4",
+    "license": "Mixkit Stock Video Free License",
+    "licenseUrl": "https://mixkit.co/license/#videoFree",
+    "downloadDate": "2026-09-30",
+    "originalSha256": "8225981f660a7ffb4e4f3c53f2ae0e9de520f1e7890c5d5ad4c723a733c0f27e",
+    "durationSec": 24.858,
+    "width": 720,
+    "height": 1280,
+    "poster": "/visuals/underwater.jpg",
+    "video": "/visuals/underwater.mp4",
+    "lowVideo": "/visuals/underwater-low.mp4",
+    "processing": [
+      "H.264, 24fps, 1280px and 640px, audio removed, JPEG poster"
+    ],
+    "costUsd": 0
+  },
+  {
+    "id": "roof-rain",
+    "sourceUrl": "https://mixkit.co/free-stock-video/rain-falling-from-the-roof-on-a-rainy-day-2716/",
+    "downloadUrl": "https://assets.mixkit.co/videos/2716/2716-720.mp4",
+    "license": "Mixkit Stock Video Free License",
+    "licenseUrl": "https://mixkit.co/license/#videoFree",
+    "downloadDate": "2026-09-30",
+    "originalSha256": "153d9281223dbde2929fff6d3f44b3d58c80687f6628127342e5eb69449c7265",
+    "durationSec": 10.552,
+    "width": 1280,
+    "height": 720,
+    "poster": "/visuals/roof-rain.jpg",
+    "video": "/visuals/roof-rain.mp4",
+    "lowVideo": "/visuals/roof-rain-low.mp4",
+    "processing": [
+      "H.264, 24fps, 1280px and 640px, audio removed, JPEG poster"
+    ],
+    "costUsd": 0
+  },
+  {
+    "id": "lake",
+    "sourceUrl": "https://mixkit.co/free-stock-video/rain-falling-on-the-water-of-a-lake-seen-up-18312/",
+    "downloadUrl": "https://assets.mixkit.co/videos/18312/18312-720.mp4",
+    "license": "Mixkit Stock Video Free License",
+    "licenseUrl": "https://mixkit.co/license/#videoFree",
+    "downloadDate": "2026-09-30",
+    "originalSha256": "236ad7759d917661f151420c9d46f954e37c5a7397a1ba275c8a75613da7807b",
+    "durationSec": 15.015,
+    "width": 1280,
+    "height": 720,
+    "poster": "/visuals/lake.jpg",
+    "video": "/visuals/lake.mp4",
+    "lowVideo": "/visuals/lake-low.mp4",
+    "processing": [
+      "H.264, 24fps, 1280px and 640px, audio removed, JPEG poster"
+    ],
+    "costUsd": 0
+  }
+]

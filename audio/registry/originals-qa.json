@@ -1,0 +1,418 @@
+[
+  {
+    "file": "public/audio/originals/distant-lanterns-v2.m4a",
+    "durationSec": 600.0,
+    "peakDbfs": -11.043576437007713,
+    "rmsDbfs": -28.0284371211984,
+    "dc": [
+      -5.6531132886168094e-08,
+      -1.8183580588056475e-07
+    ],
+    "maxAdjacentStep": 0.06568559631705284,
+    "stepOfPeak": 0.23423347894352128,
+    "energyAbove5kHzFraction": 3.1645158763604005e-07,
+    "crossfadePeakDbfs": -14.371362714744183,
+    "checks": {
+      "finite": true,
+      "noClipping": true,
+      "headroom": true,
+      "quietRms": true,
+      "dc": true,
+      "noAbruptSteps": true,
+      "restrainedHighs": true,
+      "crossfadeHeadroom": true,
+      "crossfadeNoAbruptSteps": true
+    },
+    "passed": true
+  },
+  {
+    "file": "public/audio/originals/distant-lanterns-v2.webm",
+    "durationSec": 600.0,
+    "peakDbfs": -11.073266564268213,
+    "rmsDbfs": -28.001124467369163,
+    "dc": [
+      -6.305728001852741e-07,
+      2.3197638831696763e-07
+    ],
+    "maxAdjacentStep": 0.0654737800359726,
+    "stepOfPeak": 0.2342775875290283,
+    "energyAbove5kHzFraction": 2.5717103800921246e-07,
+    "crossfadePeakDbfs": -14.373283043294737,
+    "checks": {
+      "finite": true,
+      "noClipping": true,
+      "headroom": true,
+      "quietRms": true,
+      "dc": true,
+      "noAbruptSteps": true,
+      "restrainedHighs": true,
+      "crossfadeHeadroom": true,
+      "crossfadeNoAbruptSteps": true
+    },
+    "passed": true
+  },
+  {
+    "file": "public/audio/originals/evening-cello-v2.m4a",
+    "durationSec": 600.0,
+    "peakDbfs": -9.90890095209627,
+    "rmsDbfs": -28.498039988176274,
+    "dc": [
+      -9.823766733969663e-08,
+      -6.865852409334662e-08
+    ],
+    "maxAdjacentStep": 0.04590589553117752,
+    "stepOfPeak": 0.14365260689058565,
+    "energyAbove5kHzFraction": 4.1169746975062566e-07,
+    "crossfadePeakDbfs": -10.739297881638866,
+    "checks": {
+      "finite": true,
+      "noClipping": true,
+      "headroom": true,
+      "quietRms": true,
+      "dc": true,
+      "noAbruptSteps": true,
+      "restrainedHighs": true,
+      "crossfadeHeadroom": true,
+      "crossfadeNoAbruptSteps": true
+    },
+    "passed": true
+  },
+  {
+    "file": "public/audio/originals/evening-cello-v2.webm",
+    "durationSec": 600.0,
+    "peakDbfs": -9.900546111127898,
+    "rmsDbfs": -28.472679624021072,
+    "dc": [
+      -2.4727752715019784e-06,
+      -1.740257947074824e-06
+    ],
+    "maxAdjacentStep": 0.046194760128855705,
+    "stepOfPeak": 0.144417566241276,
+    "energyAbove5kHzFraction": 4.0610542960623394e-07,
+    "crossfadePeakDbfs": -10.709471165470845,
+    "checks": {
+      "finite": true,
+      "noClipping": true,
+      "headroom": true,
+      "quietRms": true,
+      "dc": true,
+      "noAbruptSteps": true,
+      "restrainedHighs": true,
+      "crossfadeHeadroom": true,
+      "crossfadeNoAbruptSteps": true
+    },
+    "passed": true
+  },
+  {
+    "file": "public/audio/originals/floating-garden-v2.m4a",
+    "durationSec": 600.0,
+    "peakDbfs": -11.570715486417559,
+    "rmsDbfs": -28.02388736535908,
+    "dc": [
+      -9.456924011933471e-08,
+      -1.7185859135774532e-07
+    ],
+    "maxAdjacentStep": 0.048979983665049076,
+    "stepOfPeak": 0.18558993098768553,
+    "energyAbove5kHzFraction": 8.163073951332432e-07,
+    "crossfadePeakDbfs": -14.105987513159537,
+    "checks": {
+      "finite": true,
+      "noClipping": true,
+      "headroom": true,
+      "quietRms": true,
+      "dc": true,
+      "noAbruptSteps": true,
+      "restrainedHighs": true,
+      "crossfadeHeadroom": true,
+      "crossfadeNoAbruptSteps": true
+    },
+    "passed": true
+  },
+  {
+    "file": "public/audio/originals/floating-garden-v2.webm",
+    "durationSec": 600.0,
+    "peakDbfs": -11.561385801091816,
+    "rmsDbfs": -28.00119134049463,
+    "dc": [
+      -7.544040454600407e-08,
+      6.511466577586109e-07
+    ],
+    "maxAdjacentStep": 0.049143304815515876,
+    "stepOfPeak": 0.18600886760863292,
+    "energyAbove5kHzFraction": 7.880133179813079e-07,
+    "crossfadePeakDbfs": -14.22570876011699,
+    "checks": {
+      "finite": true,
+      "noClipping": true,
+      "headroom": true,
+      "quietRms": true,
+      "dc": true,
+      "noAbruptSteps": true,
+      "restrainedHighs": true,
+      "crossfadeHeadroom": true,
+      "crossfadeNoAbruptSteps": true
+    },
+    "passed": true
+  },
+  {
+    "file": "public/audio/originals/open-window-v2.m4a",
+    "durationSec": 600.0,
+    "peakDbfs": -10.736962758466236,
+    "rmsDbfs": -28.024844269311675,
+    "dc": [
+      -2.3161394296354368e-07,
+      -7.442335576031088e-08
+    ],
+    "maxAdjacentStep": 0.040685831336304545,
+    "stepOfPeak": 0.14005265051359342,
+    "energyAbove5kHzFraction": 1.6519349223383435e-07,
+    "crossfadePeakDbfs": -13.354905229533887,
+    "checks": {
+      "finite": true,
+      "noClipping": true,
+      "headroom": true,
+      "quietRms": true,
+      "dc": true,
+      "noAbruptSteps": true,
+      "restrainedHighs": true,
+      "crossfadeHeadroom": true,
+      "crossfadeNoAbruptSteps": true
+    },
+    "passed": true
+  },
+  {
+    "file": "public/audio/originals/open-window-v2.webm",
+    "durationSec": 600.0,
+    "peakDbfs": -10.664951640109397,
+    "rmsDbfs": -28.00081306243223,
+    "dc": [
+      -3.399080252651281e-06,
+      -1.9638619271379444e-06
+    ],
+    "maxAdjacentStep": 0.04028981924057007,
+    "stepOfPeak": 0.1375443961297166,
+    "energyAbove5kHzFraction": 1.7699460185350318e-07,
+    "crossfadePeakDbfs": -13.422978797609257,
+    "checks": {
+      "finite": true,
+      "noClipping": true,
+      "headroom": true,
+      "quietRms": true,
+      "dc": true,
+      "noAbruptSteps": true,
+      "restrainedHighs": true,
+      "crossfadeHeadroom": true,
+      "crossfadeNoAbruptSteps": true
+    },
+    "passed": true
+  },
+  {
+    "file": "public/audio/originals/quiet-piano-v2.m4a",
+    "durationSec": 600.0,
+    "peakDbfs": -12.297586102488285,
+    "rmsDbfs": -28.03218609909779,
+    "dc": [
+      -9.279927373438261e-08,
+      1.0225623963473771e-07
+    ],
+    "maxAdjacentStep": 0.03899911558255553,
+    "stepOfPeak": 0.16066972982027206,
+    "energyAbove5kHzFraction": 4.1593826783333994e-07,
+    "crossfadePeakDbfs": -16.687425259882684,
+    "checks": {
+      "finite": true,
+      "noClipping": true,
+      "headroom": true,
+      "quietRms": true,
+      "dc": true,
+      "noAbruptSteps": true,
+      "restrainedHighs": true,
+      "crossfadeHeadroom": true,
+      "crossfadeNoAbruptSteps": true
+    },
+    "passed": true
+  },
+  {
+    "file": "public/audio/originals/quiet-piano-v2.webm",
+    "durationSec": 600.0,
+    "peakDbfs": -12.13952451960932,
+    "rmsDbfs": -27.998547792046384,
+    "dc": [
+      3.834430192223286e-06,
+      2.8246408033422385e-06
+    ],
+    "maxAdjacentStep": 0.038796160370111465,
+    "stepOfPeak": 0.15695131974405196,
+    "energyAbove5kHzFraction": 4.46926345465326e-07,
+    "crossfadePeakDbfs": -16.71376636331767,
+    "checks": {
+      "finite": true,
+      "noClipping": true,
+      "headroom": true,
+      "quietRms": true,
+      "dc": true,
+      "noAbruptSteps": true,
+      "restrainedHighs": true,
+      "crossfadeHeadroom": true,
+      "crossfadeNoAbruptSteps": true
+    },
+    "passed": true
+  },
+  {
+    "file": "public/audio/originals/soft-amber-v2.m4a",
+    "durationSec": 600.0,
+    "peakDbfs": -9.994513989392303,
+    "rmsDbfs": -28.753423377715883,
+    "dc": [
+      3.3239424105723143e-07,
+      -6.799362315793459e-08
+    ],
+    "maxAdjacentStep": 0.04457496851682663,
+    "stepOfPeak": 0.14086942586644544,
+    "energyAbove5kHzFraction": 4.517013282237353e-07,
+    "crossfadePeakDbfs": -12.065465015902348,
+    "checks": {
+      "finite": true,
+      "noClipping": true,
+      "headroom": true,
+      "quietRms": true,
+      "dc": true,
+      "noAbruptSteps": true,
+      "restrainedHighs": true,
+      "crossfadeHeadroom": true,
+      "crossfadeNoAbruptSteps": true
+    },
+    "passed": true
+  },
+  {
+    "file": "public/audio/originals/soft-amber-v2.webm",
+    "durationSec": 600.0,
+    "peakDbfs": -9.83980421206368,
+    "rmsDbfs": -28.732289695914602,
+    "dc": [
+      5.456765659412332e-07,
+      -2.9783515740565136e-06
+    ],
+    "maxAdjacentStep": 0.039922188967466354,
+    "stepOfPeak": 0.12393802082962285,
+    "energyAbove5kHzFraction": 4.340642123961783e-07,
+    "crossfadePeakDbfs": -12.265154110200926,
+    "checks": {
+      "finite": true,
+      "noClipping": true,
+      "headroom": true,
+      "quietRms": true,
+      "dc": true,
+      "noAbruptSteps": true,
+      "restrainedHighs": true,
+      "crossfadeHeadroom": true,
+      "crossfadeNoAbruptSteps": true
+    },
+    "passed": true
+  },
+  {
+    "file": "public/audio/originals/still-blue-v2.m4a",
+    "durationSec": 600.0,
+    "peakDbfs": -10.976302649962427,
+    "rmsDbfs": -28.032995369707724,
+    "dc": [
+      -3.5484568009322363e-07,
+      4.065272428897498e-07
+    ],
+    "maxAdjacentStep": 0.03289785236120224,
+    "stepOfPeak": 0.11640796034066031,
+    "energyAbove5kHzFraction": 8.077609059608521e-08,
+    "crossfadePeakDbfs": -14.167468402300873,
+    "checks": {
+      "finite": true,
+      "noClipping": true,
+      "headroom": true,
+      "quietRms": true,
+      "dc": true,
+      "noAbruptSteps": true,
+      "restrainedHighs": true,
+      "crossfadeHeadroom": true,
+      "crossfadeNoAbruptSteps": true
+    },
+    "passed": true
+  },
+  {
+    "file": "public/audio/originals/still-blue-v2.webm",
+    "durationSec": 600.0,
+    "peakDbfs": -10.648194030106259,
+    "rmsDbfs": -28.000592754300847,
+    "dc": [
+      7.2158079048807934e-06,
+      -1.773994019576949e-07
+    ],
+    "maxAdjacentStep": 0.0330005526811874,
+    "stepOfPeak": 0.112442609229058,
+    "energyAbove5kHzFraction": 8.508748863012165e-08,
+    "crossfadePeakDbfs": -13.952242429995236,
+    "checks": {
+      "finite": true,
+      "noClipping": true,
+      "headroom": true,
+      "quietRms": true,
+      "dc": true,
+      "noAbruptSteps": true,
+      "restrainedHighs": true,
+      "crossfadeHeadroom": true,
+      "crossfadeNoAbruptSteps": true
+    },
+    "passed": true
+  },
+  {
+    "file": "public/audio/originals/velvet-horizon-v2.m4a",
+    "durationSec": 600.0,
+    "peakDbfs": -11.358011559114761,
+    "rmsDbfs": -28.030549252806853,
+    "dc": [
+      -1.1599060553514524e-07,
+      -5.426806285728361e-08
+    ],
+    "maxAdjacentStep": 0.0324367661960423,
+    "stepOfPeak": 0.11993284290752586,
+    "energyAbove5kHzFraction": 4.7247214973945723e-07,
+    "crossfadePeakDbfs": -15.363797754448125,
+    "checks": {
+      "finite": true,
+      "noClipping": true,
+      "headroom": true,
+      "quietRms": true,
+      "dc": true,
+      "noAbruptSteps": true,
+      "restrainedHighs": true,
+      "crossfadeHeadroom": true,
+      "crossfadeNoAbruptSteps": true
+    },
+    "passed": true
+  },
+  {
+    "file": "public/audio/originals/velvet-horizon-v2.webm",
+    "durationSec": 600.0,
+    "peakDbfs": -11.18701514431661,
+    "rmsDbfs": -28.001505943517017,
+    "dc": [
+      -1.021661099480374e-06,
+      2.1528353523698145e-06
+    ],
+    "maxAdjacentStep": 0.03225298039615154,
+    "stepOfPeak": 0.11692856229884899,
+    "energyAbove5kHzFraction": 4.5985375972988793e-07,
+    "crossfadePeakDbfs": -15.385583637999753,
+    "checks": {
+      "finite": true,
+      "noClipping": true,
+      "headroom": true,
+      "quietRms": true,
+      "dc": true,
+      "noAbruptSteps": true,
+      "restrainedHighs": true,
+      "crossfadeHeadroom": true,
+      "crossfadeNoAbruptSteps": true
+    },
+    "passed": true
+  }
+]

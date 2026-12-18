@@ -1,0 +1,1085 @@
+[
+  {
+    "id": "AS-wl-white",
+    "subjectId": "wl-white-noise",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "colored-noise",
+    "sampleRateReference": 48000,
+    "parameters": {
+      "spectralSlopeDbPerOctave": 0,
+      "slopeToleranceDb": 0.35,
+      "bandwidthHz": [
+        5,
+        "Nyquist"
+      ],
+      "subsonicProtection": "1st-order DC blocker at 5 Hz",
+      "levelBehaviour": "fixed calibrated gain, nominal -20 dBFS RMS, no adaptive gain",
+      "stereo": "independent L/R generators (decorrelated)",
+      "prng": "xoshiro128** (period 2^128)",
+      "therapeuticFrequencyHz": "not applicable"
+    },
+    "evidenceSource": "engineering-definition",
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-pink",
+    "subjectId": "wl-pink-noise",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "colored-noise",
+    "sampleRateReference": 48000,
+    "parameters": {
+      "spectralSlopeDbPerOctave": -3.01,
+      "slopeToleranceDb": 0.45,
+      "bandwidthHz": [
+        20,
+        "Nyquist"
+      ],
+      "subsonicProtection": "4th-order Butterworth high-pass at 20 Hz",
+      "levelBehaviour": "fixed calibrated gain, nominal -20 dBFS RMS, no adaptive gain",
+      "stereo": "independent L/R generators (decorrelated)",
+      "prng": "xoshiro128** (period 2^128)",
+      "therapeuticFrequencyHz": "not applicable"
+    },
+    "evidenceSource": "engineering-definition",
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-brown",
+    "subjectId": "wl-brown-noise",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "colored-noise",
+    "sampleRateReference": 48000,
+    "parameters": {
+      "spectralSlopeDbPerOctave": -6.02,
+      "slopeToleranceDb": 0.6,
+      "bandwidthHz": [
+        20,
+        "Nyquist"
+      ],
+      "subsonicProtection": "4th-order Butterworth high-pass at 20 Hz",
+      "levelBehaviour": "fixed calibrated gain, nominal -20 dBFS RMS, no adaptive gain",
+      "stereo": "independent L/R generators (decorrelated)",
+      "prng": "xoshiro128** (period 2^128)",
+      "therapeuticFrequencyHz": "not applicable"
+    },
+    "evidenceSource": "engineering-definition",
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-cover",
+    "subjectId": "wl-steady-cover",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "shaped-noise",
+    "sampleRateReference": 48000,
+    "parameters": {
+      "spectralSlopeDbPerOctave": -3.01,
+      "slopeToleranceDb": 0.45,
+      "bandwidthHz": [
+        20,
+        "Nyquist"
+      ],
+      "subsonicProtection": "4th-order Butterworth high-pass at 20 Hz",
+      "levelBehaviour": "fixed calibrated gain, nominal -20 dBFS RMS, no adaptive gain",
+      "stereo": "independent L/R generators (decorrelated)",
+      "prng": "xoshiro128** (period 2^128)",
+      "therapeuticFrequencyHz": "not applicable",
+      "lowpass": "2nd-order Butterworth low-pass at 6000 Hz (BiquadFilterNode, Q 0.707)"
+    },
+    "evidenceSource": "engineering-definition",
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-rain",
+    "subjectId": "wl-gentle-rain",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "nature-synthesized",
+    "sampleRateReference": 48000,
+    "evidenceSource": "engineering-definition",
+    "parameters": {
+      "bed": "white noise, 1-pole LP 5 kHz, 1-pole HP 250 Hz, independent L/R",
+      "events": "Poisson droplets, mean 18/s, 3–15 ms exponential decay, random amplitude and equal-power pan",
+      "intensityDrift": "bounded random walk 0.8–1.1, targets every 5–15 s",
+      "repetition": "none (continuous PRNG)",
+      "level": "nominal -20 dBFS RMS",
+      "recordedSource": "none (interim synthesized texture; field recording preferred per mandate)"
+    },
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-surf",
+    "subjectId": "wl-soft-surf",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "nature-synthesized",
+    "sampleRateReference": 48000,
+    "evidenceSource": "engineering-definition",
+    "parameters": {
+      "bed": "brown-like low band + 2.5 kHz LP broadband wash, 4th-order HP 25 Hz",
+      "swells": "rise 3–5.5 s to 0.75–1.0, decay 5–10 s to 0.45–0.55, random pan 0.3–0.7; no fixed period",
+      "repetition": "none; ACF shows no secondary peak (tests/audio/soundscape.test.ts)",
+      "level": "nominal -20 dBFS RMS",
+      "recordedSource": "none (interim synthesized texture)"
+    },
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-eng-white",
+    "subjectId": "eng-white-noise",
+    "stimulusClass": "engineering",
+    "modality": "colored-noise",
+    "sampleRateReference": 48000,
+    "parameters": {
+      "spectralSlopeDbPerOctave": 0,
+      "slopeToleranceDb": 0.35,
+      "bandwidthHz": [
+        5,
+        "Nyquist"
+      ],
+      "subsonicProtection": "1st-order DC blocker at 5 Hz",
+      "levelBehaviour": "fixed calibrated gain, nominal -20 dBFS RMS, no adaptive gain",
+      "stereo": "independent L/R generators (decorrelated)",
+      "prng": "xoshiro128** (period 2^128)",
+      "therapeuticFrequencyHz": "not applicable"
+    },
+    "evidenceSource": "engineering-definition",
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-eng-pink",
+    "subjectId": "eng-pink-noise",
+    "stimulusClass": "engineering",
+    "modality": "colored-noise",
+    "sampleRateReference": 48000,
+    "parameters": {
+      "spectralSlopeDbPerOctave": -3.01,
+      "slopeToleranceDb": 0.45,
+      "bandwidthHz": [
+        20,
+        "Nyquist"
+      ],
+      "subsonicProtection": "4th-order Butterworth high-pass at 20 Hz",
+      "levelBehaviour": "fixed calibrated gain, nominal -20 dBFS RMS, no adaptive gain",
+      "stereo": "independent L/R generators (decorrelated)",
+      "prng": "xoshiro128** (period 2^128)",
+      "therapeuticFrequencyHz": "not applicable"
+    },
+    "evidenceSource": "engineering-definition",
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-eng-brown",
+    "subjectId": "eng-brown-noise",
+    "stimulusClass": "engineering",
+    "modality": "colored-noise",
+    "sampleRateReference": 48000,
+    "parameters": {
+      "spectralSlopeDbPerOctave": -6.02,
+      "slopeToleranceDb": 0.6,
+      "bandwidthHz": [
+        20,
+        "Nyquist"
+      ],
+      "subsonicProtection": "4th-order Butterworth high-pass at 20 Hz",
+      "levelBehaviour": "fixed calibrated gain, nominal -20 dBFS RMS, no adaptive gain",
+      "stereo": "independent L/R generators (decorrelated)",
+      "prng": "xoshiro128** (period 2^128)",
+      "therapeuticFrequencyHz": "not applicable"
+    },
+    "evidenceSource": "engineering-definition",
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-calm-rain",
+    "subjectId": "wl-calm-rain",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "nature-recording",
+    "sampleRateReference": 48000,
+    "evidenceSource": "engineering-definition",
+    "parameters": {
+      "source": "field recording, provenance PV-rain-calm",
+      "delivery": "AAC-LC 192 kb/s, 48 kHz stereo, streamed via media element",
+      "loudness": "-24 LUFS target (master measured) with engine trim 0 dB",
+      "peakCeiling": "-3 dBFS sample peak in master",
+      "longSessionConstruction": "two-voice equal-power crossfade (8 s) at random offsets; no fixed loop point",
+      "temporalVariability": "natural; see audio/qa/prescreen results",
+      "therapeuticFrequencyHz": "not applicable"
+    },
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-mountain-stream",
+    "subjectId": "wl-mountain-stream",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "nature-recording",
+    "sampleRateReference": 48000,
+    "evidenceSource": "engineering-definition",
+    "parameters": {
+      "source": "field recording, provenance PV-stream-slatna",
+      "delivery": "AAC-LC 192 kb/s, 48 kHz stereo, streamed via media element",
+      "loudness": "-24 LUFS target (master measured) with engine trim -3.5 dB",
+      "peakCeiling": "-3 dBFS sample peak in master",
+      "longSessionConstruction": "two-voice equal-power crossfade (6 s) at random offsets; no fixed loop point",
+      "temporalVariability": "natural; see audio/qa/prescreen results",
+      "therapeuticFrequencyHz": "not applicable"
+    },
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-quiet-classical",
+    "subjectId": "wl-quiet-classical",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "music",
+    "sampleRateReference": 48000,
+    "evidenceSource": "engineering-definition",
+    "parameters": {
+      "selection": "slow tempo (~50-80 BPM or rubato), instrumental, no sudden loud passages; LRA 6.9-13.4 LU; rejected tracks with 1 s jumps > 12 dB or clipping",
+      "loudness": "-24 LUFS integrated per track, static gain only (no compression/limiting)",
+      "playback": "ordered playlist, 3 s equal-power crossfades, streamed",
+      "therapeuticFrequencyHz": "not applicable; no special tunings",
+      "evidenceNote": "perioperative studies concern patient-preferred music in clinical settings; no claim made here"
+    },
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-ocean-waves",
+    "subjectId": "wl-ocean-waves",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "nature-recording",
+    "sampleRateReference": 48000,
+    "evidenceSource": "engineering-definition",
+    "parameters": {
+      "source": "field recording, provenance FS-ocean-gylly-gentle",
+      "delivery": "AAC 192k + Opus 160k, 48 kHz stereo, streamed",
+      "loudness": "master -24.0 LUFS, engine trim 0 dB",
+      "longSessionConstruction": "two-voice equal-power crossfade (8 s) at random offsets",
+      "therapeuticFrequencyHz": "not applicable"
+    },
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-woodland-birdsong",
+    "subjectId": "wl-woodland-birdsong",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "nature-recording",
+    "sampleRateReference": 48000,
+    "evidenceSource": "engineering-definition",
+    "parameters": {
+      "source": "field recording, provenance FS-birds-duddingston-woodland",
+      "delivery": "AAC 192k + Opus 160k, 48 kHz stereo, streamed",
+      "loudness": "master -24.0 LUFS, engine trim 0 dB",
+      "longSessionConstruction": "two-voice equal-power crossfade (8 s) at random offsets",
+      "therapeuticFrequencyHz": "not applicable"
+    },
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-wind-trees",
+    "subjectId": "wl-wind-trees",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "nature-recording",
+    "sampleRateReference": 48000,
+    "evidenceSource": "engineering-definition",
+    "parameters": {
+      "source": "field recording, provenance FS-wind-larzac-tree",
+      "delivery": "AAC 192k + Opus 160k, 48 kHz stereo, streamed",
+      "loudness": "master -24.0 LUFS, engine trim 0 dB",
+      "longSessionConstruction": "two-voice equal-power crossfade (8 s) at random offsets",
+      "therapeuticFrequencyHz": "not applicable"
+    },
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-night-insects",
+    "subjectId": "wl-night-insects",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "nature-recording",
+    "sampleRateReference": 48000,
+    "evidenceSource": "engineering-definition",
+    "parameters": {
+      "source": "field recording, provenance FS-night-insects-siankaan",
+      "delivery": "AAC 192k + Opus 160k, 48 kHz stereo, streamed",
+      "loudness": "master -24.0 LUFS, engine trim 0 dB",
+      "longSessionConstruction": "two-voice equal-power crossfade (8 s) at random offsets",
+      "therapeuticFrequencyHz": "not applicable"
+    },
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-stream-stones",
+    "subjectId": "wl-stream-stones",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "nature-recording",
+    "sampleRateReference": 48000,
+    "evidenceSource": "engineering-definition",
+    "parameters": {
+      "source": "field recording, provenance FS-stream-stones-field",
+      "delivery": "AAC 192k + Opus 160k, 48 kHz stereo, streamed",
+      "loudness": "master -24.0 LUFS, engine trim 0 dB",
+      "longSessionConstruction": "two-voice equal-power crossfade (8 s) at random offsets",
+      "therapeuticFrequencyHz": "not applicable"
+    },
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-rain-forest-leaves",
+    "subjectId": "wl-rain-forest-leaves",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "nature-recording",
+    "sampleRateReference": 48000,
+    "evidenceSource": "engineering-definition",
+    "parameters": {
+      "source": "field recording, provenance FS-rain-cold-forest-leaves",
+      "delivery": "AAC 192k + Opus 160k, 48 kHz stereo, streamed",
+      "loudness": "master -25.0 LUFS, engine trim 0 dB",
+      "longSessionConstruction": "two-voice equal-power crossfade (8 s) at random offsets",
+      "therapeuticFrequencyHz": "not applicable"
+    },
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-fireplace",
+    "subjectId": "wl-fireplace",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "nature-recording",
+    "sampleRateReference": 48000,
+    "evidenceSource": "engineering-definition",
+    "parameters": {
+      "source": "field recording, provenance FS-fireplace-crackle",
+      "delivery": "AAC 192k + Opus 160k, 48 kHz stereo, streamed",
+      "loudness": "master -28.2 LUFS, engine trim 0 dB",
+      "longSessionConstruction": "two-voice equal-power crossfade (8 s) at random offsets",
+      "therapeuticFrequencyHz": "not applicable"
+    },
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-waterfall-valley",
+    "subjectId": "wl-waterfall-valley",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "nature-recording",
+    "sampleRateReference": 48000,
+    "evidenceSource": "engineering-definition",
+    "parameters": {
+      "source": "field recording, provenance FS-waterfall-distant",
+      "delivery": "AAC 192k + Opus 160k, 48 kHz stereo, streamed",
+      "loudness": "master -24.0 LUFS, engine trim 0 dB",
+      "longSessionConstruction": "two-voice equal-power crossfade (8 s) at random offsets",
+      "therapeuticFrequencyHz": "not applicable"
+    },
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-rain-roof",
+    "subjectId": "wl-rain-roof",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "nature-recording",
+    "sampleRateReference": 48000,
+    "evidenceSource": "engineering-definition",
+    "parameters": {
+      "source": "field recording, provenance FS-heavy-rain-roof",
+      "delivery": "AAC 192k + Opus 160k, 48 kHz stereo, streamed",
+      "loudness": "master -24.0 LUFS, engine trim 0 dB",
+      "longSessionConstruction": "two-voice equal-power crossfade (8 s) at random offsets",
+      "therapeuticFrequencyHz": "not applicable"
+    },
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-forest-storm",
+    "subjectId": "wl-forest-storm",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "nature-recording",
+    "sampleRateReference": 48000,
+    "evidenceSource": "engineering-definition",
+    "parameters": {
+      "source": "field recording, provenance FS-distant-thunder-rain",
+      "delivery": "AAC 192k + Opus 160k, 48 kHz stereo, streamed",
+      "loudness": "master -24.0 LUFS, engine trim 0 dB",
+      "longSessionConstruction": "two-voice equal-power crossfade (8 s) at random offsets",
+      "therapeuticFrequencyHz": "not applicable"
+    },
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-lake-shore",
+    "subjectId": "wl-lake-shore",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "nature-recording",
+    "sampleRateReference": 48000,
+    "evidenceSource": "engineering-definition",
+    "parameters": {
+      "source": "field recording, provenance FS-lake-shore",
+      "delivery": "AAC 192k + Opus 160k, 48 kHz stereo, streamed",
+      "loudness": "master -32.5 LUFS, engine trim 0 dB",
+      "longSessionConstruction": "two-voice equal-power crossfade (8 s) at random offsets",
+      "therapeuticFrequencyHz": "not applicable"
+    },
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-ocean-dusk",
+    "subjectId": "wl-ocean-dusk",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "nature-recording",
+    "sampleRateReference": 48000,
+    "evidenceSource": "engineering-definition",
+    "parameters": {
+      "source": "field recording, provenance FS-ocean-gylly-gentle",
+      "delivery": "AAC 192k + Opus 160k, 48 kHz stereo, streamed",
+      "loudness": "master -24.0 LUFS, engine trim 0 dB",
+      "longSessionConstruction": "two-voice equal-power crossfade (8 s) at random offsets",
+      "therapeuticFrequencyHz": "not applicable"
+    },
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-underwater-calm",
+    "subjectId": "wl-underwater-calm",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "colored-noise",
+    "sampleRateReference": 48000,
+    "parameters": {
+      "spectralSlopeDbPerOctave": -6.02,
+      "slopeToleranceDb": 0.6,
+      "bandwidthHz": [
+        20,
+        "Nyquist"
+      ],
+      "subsonicProtection": "4th-order Butterworth high-pass at 20 Hz",
+      "levelBehaviour": "fixed calibrated gain, nominal -20 dBFS RMS, no adaptive gain",
+      "stereo": "independent L/R generators (decorrelated)",
+      "prng": "xoshiro128** (period 2^128)",
+      "therapeuticFrequencyHz": "not applicable",
+      "filter": "Low-pass at 1000 Hz, nonclinical ambience",
+      "visual": "Real underwater footage; synthesized sound, not a hydrophone recording"
+    },
+    "evidenceSource": "engineering-definition",
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-fireside-rain",
+    "subjectId": "wl-fireside-rain",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "nature-recording",
+    "parameters": {
+      "sources": [
+        "FS-fireplace-crackle",
+        "FS-heavy-rain-roof"
+      ],
+      "defaultLinearGains": [
+        0.65,
+        0.25
+      ],
+      "levelBehaviour": "attenuation-only normalized sum <= 1; 80 ms gain ramps; shared session fades and safety limiter",
+      "looping": "independent crossfaded field recordings",
+      "therapeuticFrequencyHz": "not applicable"
+    },
+    "evidenceSource": "engineering-definition",
+    "validation": {
+      "independentAnalyzer": "pending",
+      "humanListening": "pending"
+    },
+    "sampleRateReference": 48000
+  },
+  {
+    "id": "AS-wl-forest-stream-birds",
+    "subjectId": "wl-forest-stream-birds",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "nature-recording",
+    "parameters": {
+      "sources": [
+        "PV-stream-slatna",
+        "FS-birds-duddingston-woodland"
+      ],
+      "defaultLinearGains": [
+        0.65,
+        0.25
+      ],
+      "levelBehaviour": "attenuation-only normalized sum <= 1; 80 ms gain ramps; shared session fades and safety limiter",
+      "looping": "independent crossfaded field recordings",
+      "therapeuticFrequencyHz": "not applicable"
+    },
+    "evidenceSource": "engineering-definition",
+    "validation": {
+      "independentAnalyzer": "pending",
+      "humanListening": "pending"
+    },
+    "sampleRateReference": 48000
+  },
+  {
+    "id": "AS-wl-canopy-breeze",
+    "subjectId": "wl-canopy-breeze",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "nature-recording",
+    "parameters": {
+      "sources": [
+        "FS-wind-larzac-tree",
+        "FS-birds-duddingston-woodland"
+      ],
+      "defaultLinearGains": [
+        0.65,
+        0.25
+      ],
+      "levelBehaviour": "attenuation-only normalized sum <= 1; 80 ms gain ramps; shared session fades and safety limiter",
+      "looping": "independent crossfaded field recordings",
+      "therapeuticFrequencyHz": "not applicable"
+    },
+    "evidenceSource": "engineering-definition",
+    "validation": {
+      "independentAnalyzer": "pending",
+      "humanListening": "pending"
+    },
+    "sampleRateReference": 48000
+  },
+  {
+    "id": "AS-wl-rainwater-retreat",
+    "subjectId": "wl-rainwater-retreat",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "nature-recording",
+    "parameters": {
+      "sources": [
+        "FS-rain-cold-forest-leaves",
+        "FS-stream-stones-field"
+      ],
+      "defaultLinearGains": [
+        0.65,
+        0.25
+      ],
+      "levelBehaviour": "attenuation-only normalized sum <= 1; 80 ms gain ramps; shared session fades and safety limiter",
+      "looping": "independent crossfaded field recordings",
+      "therapeuticFrequencyHz": "not applicable"
+    },
+    "evidenceSource": "engineering-definition",
+    "validation": {
+      "independentAnalyzer": "pending",
+      "humanListening": "pending"
+    },
+    "sampleRateReference": 48000
+  },
+  {
+    "id": "AS-wl-lake-at-night",
+    "subjectId": "wl-lake-at-night",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "nature-recording",
+    "parameters": {
+      "sources": [
+        "FS-lake-shore",
+        "FS-night-insects-siankaan"
+      ],
+      "defaultLinearGains": [
+        0.65,
+        0.25
+      ],
+      "levelBehaviour": "attenuation-only normalized sum <= 1; 80 ms gain ramps; shared session fades and safety limiter",
+      "looping": "independent crossfaded field recordings",
+      "therapeuticFrequencyHz": "not applicable"
+    },
+    "evidenceSource": "engineering-definition",
+    "validation": {
+      "independentAnalyzer": "pending",
+      "humanListening": "pending"
+    },
+    "sampleRateReference": 48000
+  },
+  {
+    "id": "AS-wl-original-velvet-horizon",
+    "subjectId": "wl-original-velvet-horizon",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "music",
+    "sampleRateReference": 48000,
+    "evidenceSource": "engineering-definition",
+    "parameters": {
+      "source": "PV-original-velvet-horizon",
+      "compositionScript": "scripts/composition/render-scores.py",
+      "durationSec": 600,
+      "crossfadeSec": 8,
+      "tuningReference": "A4 = 440 Hz, musical convention only",
+      "rhythm": "No metronome, gait cueing or prescribed breathing pace",
+      "stereo": "Static amplitude panning; no interaural frequency differences",
+      "mastering": "Static RMS <= -28 dBFS, peak <= -10 dBFS",
+      "therapeuticFrequencyHz": "not applicable",
+      "sessionDuration": "User preference, not a therapeutic dose"
+    },
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-original-quiet-piano",
+    "subjectId": "wl-original-quiet-piano",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "music",
+    "sampleRateReference": 48000,
+    "evidenceSource": "engineering-definition",
+    "parameters": {
+      "source": "PV-original-quiet-piano",
+      "compositionScript": "scripts/composition/render-scores.py",
+      "durationSec": 600,
+      "crossfadeSec": 8,
+      "tuningReference": "A4 = 440 Hz, musical convention only",
+      "rhythm": "No metronome, gait cueing or prescribed breathing pace",
+      "stereo": "Static amplitude panning; no interaural frequency differences",
+      "mastering": "Static RMS <= -28 dBFS, peak <= -10 dBFS",
+      "therapeuticFrequencyHz": "not applicable",
+      "sessionDuration": "User preference, not a therapeutic dose"
+    },
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-original-floating-garden",
+    "subjectId": "wl-original-floating-garden",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "music",
+    "sampleRateReference": 48000,
+    "evidenceSource": "engineering-definition",
+    "parameters": {
+      "source": "PV-original-floating-garden",
+      "compositionScript": "scripts/composition/render-scores.py",
+      "durationSec": 600,
+      "crossfadeSec": 8,
+      "tuningReference": "A4 = 440 Hz, musical convention only",
+      "rhythm": "No metronome, gait cueing or prescribed breathing pace",
+      "stereo": "Static amplitude panning; no interaural frequency differences",
+      "mastering": "Static RMS <= -28 dBFS, peak <= -10 dBFS",
+      "therapeuticFrequencyHz": "not applicable",
+      "sessionDuration": "User preference, not a therapeutic dose"
+    },
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-original-soft-amber",
+    "subjectId": "wl-original-soft-amber",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "music",
+    "sampleRateReference": 48000,
+    "evidenceSource": "engineering-definition",
+    "parameters": {
+      "source": "PV-original-soft-amber",
+      "compositionScript": "scripts/composition/render-scores.py",
+      "durationSec": 600,
+      "crossfadeSec": 8,
+      "tuningReference": "A4 = 440 Hz, musical convention only",
+      "rhythm": "No metronome, gait cueing or prescribed breathing pace",
+      "stereo": "Static amplitude panning; no interaural frequency differences",
+      "mastering": "Static RMS <= -28 dBFS, peak <= -10 dBFS",
+      "therapeuticFrequencyHz": "not applicable",
+      "sessionDuration": "User preference, not a therapeutic dose"
+    },
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-original-still-blue",
+    "subjectId": "wl-original-still-blue",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "music",
+    "sampleRateReference": 48000,
+    "evidenceSource": "engineering-definition",
+    "parameters": {
+      "source": "PV-original-still-blue",
+      "compositionScript": "scripts/composition/render-scores.py",
+      "durationSec": 600,
+      "crossfadeSec": 8,
+      "tuningReference": "A4 = 440 Hz, musical convention only",
+      "rhythm": "No metronome, gait cueing or prescribed breathing pace",
+      "stereo": "Static amplitude panning; no interaural frequency differences",
+      "mastering": "Static RMS <= -28 dBFS, peak <= -10 dBFS",
+      "therapeuticFrequencyHz": "not applicable",
+      "sessionDuration": "User preference, not a therapeutic dose"
+    },
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-original-distant-lanterns",
+    "subjectId": "wl-original-distant-lanterns",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "music",
+    "sampleRateReference": 48000,
+    "evidenceSource": "engineering-definition",
+    "parameters": {
+      "source": "PV-original-distant-lanterns",
+      "compositionScript": "scripts/composition/render-scores.py",
+      "durationSec": 600,
+      "crossfadeSec": 8,
+      "tuningReference": "A4 = 440 Hz, musical convention only",
+      "rhythm": "No metronome, gait cueing or prescribed breathing pace",
+      "stereo": "Static amplitude panning; no interaural frequency differences",
+      "mastering": "Static RMS <= -28 dBFS, peak <= -10 dBFS",
+      "therapeuticFrequencyHz": "not applicable",
+      "sessionDuration": "User preference, not a therapeutic dose"
+    },
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-original-open-window",
+    "subjectId": "wl-original-open-window",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "music",
+    "sampleRateReference": 48000,
+    "evidenceSource": "engineering-definition",
+    "parameters": {
+      "source": "PV-original-open-window",
+      "compositionScript": "scripts/composition/render-scores.py",
+      "durationSec": 600,
+      "crossfadeSec": 8,
+      "tuningReference": "A4 = 440 Hz, musical convention only",
+      "rhythm": "No metronome, gait cueing or prescribed breathing pace",
+      "stereo": "Static amplitude panning; no interaural frequency differences",
+      "mastering": "Static RMS <= -28 dBFS, peak <= -10 dBFS",
+      "therapeuticFrequencyHz": "not applicable",
+      "sessionDuration": "User preference, not a therapeutic dose"
+    },
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-original-evening-cello",
+    "subjectId": "wl-original-evening-cello",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "music",
+    "sampleRateReference": 48000,
+    "evidenceSource": "engineering-definition",
+    "parameters": {
+      "source": "PV-original-evening-cello",
+      "compositionScript": "scripts/composition/render-scores.py",
+      "durationSec": 600,
+      "crossfadeSec": 8,
+      "tuningReference": "A4 = 440 Hz, musical convention only",
+      "rhythm": "No metronome, gait cueing or prescribed breathing pace",
+      "stereo": "Static amplitude panning; no interaural frequency differences",
+      "mastering": "Static RMS <= -28 dBFS, peak <= -10 dBFS",
+      "therapeuticFrequencyHz": "not applicable",
+      "sessionDuration": "User preference, not a therapeutic dose"
+    },
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-deep-forest",
+    "subjectId": "wl-deep-forest",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "nature-recording",
+    "sampleRateReference": 48000,
+    "evidenceSource": "engineering-definition",
+    "parameters": {
+      "source": "field recording, provenance FS-forest-gergueil",
+      "delivery": "AAC 192k + Opus 160k, 48 kHz stereo, streamed",
+      "loudness": "master -24.0 LUFS, engine trim 0 dB",
+      "longSessionConstruction": "two-voice equal-power crossfade (8 s) at random offsets",
+      "therapeuticFrequencyHz": "not applicable"
+    },
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-gentle-shore",
+    "subjectId": "wl-gentle-shore",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "nature-recording",
+    "sampleRateReference": 48000,
+    "evidenceSource": "engineering-definition",
+    "parameters": {
+      "source": "field recording, provenance FS-surf-shore",
+      "delivery": "AAC 192k + Opus 160k, 48 kHz stereo, streamed",
+      "loudness": "master -24.0 LUFS, engine trim 0 dB",
+      "longSessionConstruction": "two-voice equal-power crossfade (8 s) at random offsets",
+      "therapeuticFrequencyHz": "not applicable"
+    },
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-night-piano",
+    "subjectId": "wl-night-piano",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "music",
+    "sampleRateReference": 48000,
+    "evidenceSource": "engineering-definition",
+    "parameters": {
+      "selection": "slow tempo (~50-80 BPM or rubato), instrumental, no sudden loud passages; LRA 6.9-13.4 LU; rejected tracks with 1 s jumps > 12 dB or clipping",
+      "loudness": "-24 LUFS integrated per track, static gain only (no compression/limiting)",
+      "playback": "ordered playlist, 3 s equal-power crossfades, streamed",
+      "therapeuticFrequencyHz": "not applicable; no special tunings",
+      "evidenceNote": "perioperative studies concern patient-preferred music in clinical settings; no claim made here"
+    },
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-evening-strings",
+    "subjectId": "wl-evening-strings",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "music",
+    "sampleRateReference": 48000,
+    "evidenceSource": "engineering-definition",
+    "parameters": {
+      "selection": "slow tempo (~50-80 BPM or rubato), instrumental, no sudden loud passages; LRA 6.9-13.4 LU; rejected tracks with 1 s jumps > 12 dB or clipping",
+      "loudness": "-24 LUFS integrated per track, static gain only (no compression/limiting)",
+      "playback": "ordered playlist, 3 s equal-power crossfades, streamed",
+      "therapeuticFrequencyHz": "not applicable; no special tunings",
+      "evidenceNote": "perioperative studies concern patient-preferred music in clinical settings; no claim made here"
+    },
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-tone-dream-drift",
+    "subjectId": "wl-tone-dream-drift",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "music",
+    "sampleRateReference": 48000,
+    "evidenceSource": "engineering-definition",
+    "parameters": {
+      "selection": "slow tempo (~50-80 BPM or rubato), instrumental, no sudden loud passages; LRA 6.9-13.4 LU; rejected tracks with 1 s jumps > 12 dB or clipping",
+      "loudness": "-24 LUFS integrated per track, static gain only (no compression/limiting)",
+      "playback": "ordered playlist, 3 s equal-power crossfades, streamed",
+      "therapeuticFrequencyHz": "not applicable; no special tunings",
+      "evidenceNote": "perioperative studies concern patient-preferred music in clinical settings; no claim made here"
+    },
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-tone-calm-focus",
+    "subjectId": "wl-tone-calm-focus",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "music",
+    "sampleRateReference": 48000,
+    "evidenceSource": "engineering-definition",
+    "parameters": {
+      "selection": "slow tempo (~50-80 BPM or rubato), instrumental, no sudden loud passages; LRA 6.9-13.4 LU; rejected tracks with 1 s jumps > 12 dB or clipping",
+      "loudness": "-24 LUFS integrated per track, static gain only (no compression/limiting)",
+      "playback": "ordered playlist, 3 s equal-power crossfades, streamed",
+      "therapeuticFrequencyHz": "not applicable; no special tunings",
+      "evidenceNote": "perioperative studies concern patient-preferred music in clinical settings; no claim made here"
+    },
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-tone-432",
+    "subjectId": "wl-tone-432",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "music",
+    "sampleRateReference": 48000,
+    "evidenceSource": "engineering-definition",
+    "parameters": {
+      "selection": "slow tempo (~50-80 BPM or rubato), instrumental, no sudden loud passages; LRA 6.9-13.4 LU; rejected tracks with 1 s jumps > 12 dB or clipping",
+      "loudness": "-24 LUFS integrated per track, static gain only (no compression/limiting)",
+      "playback": "ordered playlist, 3 s equal-power crossfades, streamed",
+      "therapeuticFrequencyHz": "not applicable; no special tunings",
+      "evidenceNote": "perioperative studies concern patient-preferred music in clinical settings; no claim made here"
+    },
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-tone-528",
+    "subjectId": "wl-tone-528",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "music",
+    "sampleRateReference": 48000,
+    "evidenceSource": "engineering-definition",
+    "parameters": {
+      "selection": "slow tempo (~50-80 BPM or rubato), instrumental, no sudden loud passages; LRA 6.9-13.4 LU; rejected tracks with 1 s jumps > 12 dB or clipping",
+      "loudness": "-24 LUFS integrated per track, static gain only (no compression/limiting)",
+      "playback": "ordered playlist, 3 s equal-power crossfades, streamed",
+      "therapeuticFrequencyHz": "not applicable; no special tunings",
+      "evidenceNote": "perioperative studies concern patient-preferred music in clinical settings; no claim made here"
+    },
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-tone-om",
+    "subjectId": "wl-tone-om",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "music",
+    "sampleRateReference": 48000,
+    "evidenceSource": "engineering-definition",
+    "parameters": {
+      "selection": "slow tempo (~50-80 BPM or rubato), instrumental, no sudden loud passages; LRA 6.9-13.4 LU; rejected tracks with 1 s jumps > 12 dB or clipping",
+      "loudness": "-24 LUFS integrated per track, static gain only (no compression/limiting)",
+      "playback": "ordered playlist, 3 s equal-power crossfades, streamed",
+      "therapeuticFrequencyHz": "not applicable; no special tunings",
+      "evidenceNote": "perioperative studies concern patient-preferred music in clinical settings; no claim made here"
+    },
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-tone-deep-rest",
+    "subjectId": "wl-tone-deep-rest",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "music",
+    "sampleRateReference": 48000,
+    "evidenceSource": "engineering-definition",
+    "parameters": {
+      "selection": "slow tempo (~50-80 BPM or rubato), instrumental, no sudden loud passages; LRA 6.9-13.4 LU; rejected tracks with 1 s jumps > 12 dB or clipping",
+      "loudness": "-24 LUFS integrated per track, static gain only (no compression/limiting)",
+      "playback": "ordered playlist, 3 s equal-power crossfades, streamed",
+      "therapeuticFrequencyHz": "not applicable; no special tunings",
+      "evidenceNote": "perioperative studies concern patient-preferred music in clinical settings; no claim made here"
+    },
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-wind-chimes",
+    "subjectId": "wl-wind-chimes",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "nature-recording",
+    "sampleRateReference": 48000,
+    "evidenceSource": "engineering-definition",
+    "parameters": {
+      "source": "original procedural composition, provenance PV-original-wind-chimes",
+      "delivery": "AAC 192k + Opus 160k, 48 kHz stereo, streamed",
+      "loudness": "master -24.8 LUFS, peak -3.6 dBFS, engine trim 0 dB",
+      "longSessionConstruction": "two-voice equal-power crossfade (8 s) at random offsets",
+      "therapeuticFrequencyHz": "not applicable"
+    },
+    "validation": {
+      "independentAnalyzer": "passed",
+      "humanListening": "pending"
+    }
+  },
+  {
+    "id": "AS-wl-moonlit-meadow",
+    "subjectId": "wl-moonlit-meadow",
+    "stimulusClass": "nonclinical-soundscape",
+    "modality": "nature-recording",
+    "parameters": {
+      "sources": [
+        "FS-fireplace-crackle",
+        "FS-heavy-rain-roof"
+      ],
+      "defaultLinearGains": [
+        0.65,
+        0.25
+      ],
+      "levelBehaviour": "attenuation-only normalized sum <= 1; 80 ms gain ramps; shared session fades and safety limiter",
+      "looping": "independent crossfaded field recordings",
+      "therapeuticFrequencyHz": "not applicable",
+      "source": "blend of PV-original-wind-chimes, FS-wind-larzac-tree, FS-night-insects-siankaan"
+    },
+    "evidenceSource": "engineering-definition",
+    "validation": {
+      "independentAnalyzer": "pending",
+      "humanListening": "pending"
+    },
+    "sampleRateReference": 48000
+  }
+]

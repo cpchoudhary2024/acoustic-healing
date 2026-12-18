@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ProtocolRecord",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "indication",
+    "modality",
+    "evidenceIds",
+    "claimIds",
+    "allowedDurationsMin",
+    "delivery",
+    "status"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "indication": {
+      "type": "string"
+    },
+    "modality": {
+      "type": "string"
+    },
+    "evidenceIds": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "claimIds": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "allowedDurationsMin": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      }
+    },
+    "continuousAllowed": {
+      "type": "boolean"
+    },
+    "delivery": {
+      "enum": [
+        "speakers",
+        "headphones",
+        "either",
+        "external-vibroacoustic-hardware"
+      ]
+    },
+    "parameters": {
+      "type": "object"
+    },
+    "personalizationBounds": {
+      "type": "object"
+    },
+    "contraindications": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "cautions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "stopCriteria": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "evidence-review",
+        "clinical-review",
+        "approved",
+        "experimental",
+        "retired"
+      ]
+    },
+    "version": {
+      "type": "string"
+    }
+  }
+}

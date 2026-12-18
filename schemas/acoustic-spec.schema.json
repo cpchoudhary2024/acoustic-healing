@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AcousticSpec",
+  "description": "Per-modality acoustic description (ACOUSTIC_QUALITY_MANDATE §3). Any parameter the evidence does not report must be the string \"UNKNOWN\", never a guess.",
+  "type": "object",
+  "required": ["id", "subjectId", "stimulusClass", "modality", "sampleRateReference", "validation"],
+  "properties": {
+    "id": { "type": "string" },
+    "subjectId": { "type": "string", "description": "Wellness environment, protocol or engineering signal id" },
+    "stimulusClass": { "enum": ["protocol-critical", "nonclinical-soundscape", "engineering"] },
+    "modality": { "enum": ["colored-noise", "shaped-noise", "binaural", "amplitude-modulated", "frequency-modulated", "rhythmic-cue", "nature-recording", "nature-synthesized", "music", "vibroacoustic"] },
+    "sampleRateReference": { "const": 48000 },
+    "parameters": { "type": "object" },
+    "evidenceSource": { "type": "string", "description": "Evidence id, or 'engineering-definition' for non-therapeutic sounds" },
+    "validation": {
+      "type": "object",
+      "required": ["independentAnalyzer", "humanListening"],
+      "properties": {
+        "independentAnalyzer": { "enum": ["pending", "passed", "failed"] },
+        "humanListening": { "enum": ["pending", "passed", "failed"] }
+      }
+    }
+  }
+}

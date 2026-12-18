@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ClaimRecord",
+  "type": "object",
+  "required": [
+    "id",
+    "approvedWording",
+    "claimType",
+    "evidenceIds",
+    "status"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "approvedWording": {
+      "type": "string"
+    },
+    "claimType": {
+      "enum": [
+        "wellness",
+        "symptom-support",
+        "disease-treatment",
+        "experimental"
+      ]
+    },
+    "population": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "outcome": {
+      "type": "string"
+    },
+    "evidenceIds": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "prohibitedWording": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "regulatoryRisk": {
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "clinical-review",
+        "legal-review",
+        "approved",
+        "retired"
+      ]
+    },
+    "lastReviewed": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AudioAsset",
+  "type": "object",
+  "required": [
+    "id",
+    "protocolId",
+    "kind",
+    "version",
+    "qaStatus"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "protocolId": {
+      "type": "string"
+    },
+    "kind": {
+      "enum": [
+        "procedural",
+        "recorded",
+        "hybrid",
+        "rhythmic-cue",
+        "binaural",
+        "amplitude-modulated"
+      ]
+    },
+    "sourceProvenance": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "license": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "sampleRate": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "dspParameters": {
+      "type": "object"
+    },
+    "masteringNotes": {
+      "type": "string"
+    },
+    "qaStatus": {
+      "enum": [
+        "unverified",
+        "testing",
+        "passed",
+        "failed"
+      ]
+    },
+    "qaResults": {
+      "type": "object"
+    },
+    "version": {
+      "type": "string"
+    }
+  }
+}

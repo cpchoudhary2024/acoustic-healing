@@ -1,0 +1,119 @@
+[
+  {
+    "id": "PR-B-TINNITUS-ENRICHMENT-CANDIDATE",
+    "family": "B",
+    "name": "Tinnitus sound enrichment (candidate)",
+    "indication": "Tinnitus-related distress in adults (adjunct to professional care)",
+    "modality": "broadband or nature-like sound enrichment",
+    "evidenceIds": [
+      "EV-B-PARK2026",
+      "EV-B-SEREDA2018",
+      "EV-B-VADOD2025"
+    ],
+    "claimIds": [
+      "CL-B-TINNITUS-DISTRESS"
+    ],
+    "allowedDurationsMin": [],
+    "continuousAllowed": false,
+    "delivery": "either",
+    "parameters": {
+      "spectrum": "UNRESOLVED: guidelines must be read for any recommended characteristics",
+      "level": "UNRESOLVED: clinical practice commonly sets relative to tinnitus audibility; cannot be calibrated in a browser"
+    },
+    "contraindications": [],
+    "cautions": [
+      "UNRESOLVED: requires clinician wording (pulsatile, sudden-onset, unilateral tinnitus red flags)"
+    ],
+    "stopCriteria": [
+      "Discomfort or worsening tinnitus (wording requires clinical review)"
+    ],
+    "status": "evidence-review",
+    "version": "0.0.1-draft",
+    "reviewFlags": [
+      "RESEARCH_ONLY",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_ACOUSTIC_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "blockingQuestions": [
+      "Is unsupervised web sound enrichment an acceptable adjunct, or must it follow audiological assessment?",
+      "Which duration guidance (if any) do the guidelines give?"
+    ]
+  },
+  {
+    "id": "PR-C-PD-CUEING-CANDIDATE",
+    "family": "C",
+    "name": "Parkinson's walking cues (candidate, clinician-set)",
+    "indication": "Walking practice in ambulatory adults with Parkinson's disease under a physiotherapy program",
+    "modality": "rhythmic auditory cueing",
+    "evidenceIds": [
+      "EV-C-NASCIMENTO2024",
+      "EV-C-HARRISON2023",
+      "EV-C-STONSAOVAPAK2026"
+    ],
+    "claimIds": [
+      "CL-C-PD-GAIT"
+    ],
+    "allowedDurationsMin": [],
+    "continuousAllowed": false,
+    "delivery": "either",
+    "parameters": {
+      "tempoBpm": "UNRESOLVED: must be clinician-set relative to measured baseline cadence; no self-serve slider (Constitution §14E.6)",
+      "cueSound": "UNRESOLVED",
+      "timingTolerance": "UNRESOLVED: requires acoustic/rehab review"
+    },
+    "personalizationBounds": {
+      "tempoAdjustment": "clinician only"
+    },
+    "contraindications": [],
+    "cautions": [
+      "Fall risk (wording requires clinical review)",
+      "Cue rates below preferred cadence may increase gait variability (EV-C-HARRISON2023)"
+    ],
+    "stopCriteria": [
+      "UNRESOLVED: requires physiotherapist wording"
+    ],
+    "status": "draft",
+    "version": "0.0.1-draft",
+    "reviewFlags": [
+      "RESEARCH_ONLY",
+      "REQUIRES_CLINICAL_REVIEW",
+      "REQUIRES_PHYSIOTHERAPY_REVIEW",
+      "REQUIRES_REGULATORY_REVIEW"
+    ],
+    "blockingQuestions": [
+      "Can a consumer web product safely support this without a clinician-configuration pathway?"
+    ]
+  },
+  {
+    "id": "PR-E-BINAURAL-RESEARCH",
+    "family": "E",
+    "name": "Binaural beats (research lane, not for publication)",
+    "indication": "None (experimental)",
+    "modality": "binaural beats",
+    "evidenceIds": [
+      "EV-E-INGENDOH2023",
+      "EV-E-XIONG2025"
+    ],
+    "claimIds": [
+      "CL-E-BINAURAL-EXPERIMENTAL"
+    ],
+    "allowedDurationsMin": [],
+    "continuousAllowed": false,
+    "delivery": "headphones",
+    "parameters": {
+      "carrierHz": "UNRESOLVED: not reported in abstracts",
+      "beatHz": "UNRESOLVED",
+      "stereoTest": "required before first use (engine requirement)"
+    },
+    "contraindications": [],
+    "cautions": [],
+    "stopCriteria": [],
+    "status": "draft",
+    "version": "0.0.1-draft",
+    "reviewFlags": [
+      "RESEARCH_ONLY",
+      "DO_NOT_PUBLISH_WITHOUT_EXPERIMENTAL_LANE_DECISION"
+    ]
+  }
+]
